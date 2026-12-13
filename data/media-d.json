@@ -1,0 +1,322 @@
+{
+  "superman_lois_s1": {
+    "tmdb_id": "tv/95057",
+    "poster_url": "https://image.tmdb.org/t/p/w500/lHFDWCjneORKeJbqhTwlZwrdLEx.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 1 (tv/95057/season/1); tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "zack_snyders_justice_league": {
+    "tmdb_id": "movie/791373",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6mdqlrs1aYmX3f2G0fJeVPYlAw1.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "supergirl_s6": {
+    "tmdb_id": "tv/62688",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gg8vBOPSGfxUpHYZkg1Wp6iHsoc.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 6 (tv/62688/season/6); tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "legends_s6": {
+    "tmdb_id": "tv/62643",
+    "poster_url": "https://image.tmdb.org/t/p/w500/eaTTHN5bHWrU4UOWdUtADF95fzK.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 6 (tv/62643/season/6); season release rated 12-16; highest = 16; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "the_suicide_squad": {
+    "tmdb_id": "movie/436969",
+    "poster_url": "https://image.tmdb.org/t/p/w500/zNrFrmShSsu0bZfa6paQ2Dhv7En.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "stargirl_s2": {
+    "tmdb_id": "tv/80986",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rbkGgrEHOPyAEZqPk609QN1Ird6.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; season 2 (tv/80986/season/2); tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "titans_s3": {
+    "tmdb_id": "tv/75450",
+    "poster_url": "https://image.tmdb.org/t/p/w500/xKnUNWFsAOaKIviIYBLei02Bauu.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; season 3 (tv/75450/season/3); season 3 not in FSK database (only S1/S2, both 16); de.wikipedia has no rating; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "doom_patrol_s3": {
+    "tmdb_id": "tv/79501",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kOAn06LmRCg4YiSStwrGL6UOQ3a.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; season 3 (tv/79501/season/3); tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "batwoman_s3": {
+    "tmdb_id": "tv/89247",
+    "poster_url": "https://image.tmdb.org/t/p/w500/pBpxKiitMuYXvtsXNSzya8DKKzV.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; season 3 (tv/89247/season/3); tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "legends_s7": {
+    "tmdb_id": "tv/62643",
+    "poster_url": "https://image.tmdb.org/t/p/w500/zX8GiRQt4MHadky2ajyfHQCqifF.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 7 (tv/62643/season/7); season release rated 12-16; highest = 16; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "flash_s8": {
+    "tmdb_id": "tv/60735",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6hllo3x4QXG4T3cBwrAbQ30vBC3.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 8 (tv/60735/season/8); tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "naomi": {
+    "tmdb_id": "tv/125474",
+    "poster_url": "https://image.tmdb.org/t/p/w500/xwS6ggTI8hTkVTz1I4U6BZ48pgZ.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; not in FSK database; de.wikipedia has no rating; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "superman_lois_s2": {
+    "tmdb_id": "tv/95057",
+    "poster_url": "https://image.tmdb.org/t/p/w500/utpXq61UIlfNUuviz2hRmCEYdYr.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; season 2 (tv/95057/season/2); tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "peacemaker_s1": {
+    "tmdb_id": "tv/110492",
+    "poster_url": "https://image.tmdb.org/t/p/w500/hE3LRZAY84fG19a18pzpkZERjTE.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; season 1 (tv/110492/season/1); tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "the_batman_2022": {
+    "tmdb_id": "movie/414906",
+    "poster_url": "https://image.tmdb.org/t/p/w500/6zm78OqO4jWCpuaZ7q6Mb5j1beM.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "stargirl_s3": {
+    "tmdb_id": "tv/80986",
+    "poster_url": "https://image.tmdb.org/t/p/w500/xMPAeSQZIMBV0vExAt0Duu2DjLT.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; season 3 (tv/80986/season/3); tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "titans_s4": {
+    "tmdb_id": "tv/75450",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8e6QiSexmYKaiHGPvbhaFMmQEhc.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; season 4 (tv/75450/season/4); season 4 not in FSK database (only S1/S2, both 16); de.wikipedia has no rating; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "doom_patrol_s4": {
+    "tmdb_id": "tv/79501",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iawdgArAEdPhlSTerqZi9jadEGP.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; season 4 (tv/79501/season/4); season 4 not in FSK database (S1-S3 rated 12-16); tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "flash_s9": {
+    "tmdb_id": "tv/60735",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rg8N7x27Ef6PvlIiioLStf9ZaIO.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; season 9 (tv/60735/season/9); season release rated 12-16; highest = 16; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "superman_lois_s3": {
+    "tmdb_id": "tv/95057",
+    "poster_url": "https://image.tmdb.org/t/p/w500/s0MWhk5memHJd1qw938q6vWFD2r.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; season 3 (tv/95057/season/3); season 3 not in FSK database; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "shazam_fury_of_the_gods": {
+    "tmdb_id": "movie/594767",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bXzmoW96LElKeNEEZElVlDAC1wF.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "flash_2023": {
+    "tmdb_id": "movie/298618",
+    "poster_url": "https://image.tmdb.org/t/p/w500/tuPAjzS42xDG0LHxTTr4Kma0KOo.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "blue_beetle": {
+    "tmdb_id": "movie/565770",
+    "poster_url": "https://image.tmdb.org/t/p/w500/h4BoV9d1rNIWfjlTwZtNbaCkGwn.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "aquaman_lost_kingdom": {
+    "tmdb_id": "movie/572802",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ikjyfLWdRT9pY73rI44sqs0JyBO.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "the_penguin": {
+    "tmdb_id": "tv/194764",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fxFYHRGfTQeTU6G99EZeQHM0jrt.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "joker_folie_a_deux": {
+    "tmdb_id": "movie/889737",
+    "poster_url": "https://image.tmdb.org/t/p/w500/azZ8gefrb8G0q3d0S9B54wnGIyh.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "superman_lois_s4": {
+    "tmdb_id": "tv/95057",
+    "poster_url": "https://image.tmdb.org/t/p/w500/hoWkpACsrLgv4QMT4XCDrzoPdWN.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; season 4 (tv/95057/season/4); season 4 not in FSK database; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "creature_commandos_s1": {
+    "tmdb_id": "tv/219543",
+    "poster_url": "https://image.tmdb.org/t/p/w500/bB3G6Ug1jfsOUptb0RJsqrgMVta.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; season 1 (tv/219543/season/1); not in FSK database; de.wikipedia has no rating; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "superman_2025": {
+    "tmdb_id": "movie/1061474",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fJKSDmkXDLZ0qDmAZ5lXEaToN3L.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "peacemaker_s2": {
+    "tmdb_id": "tv/110492",
+    "poster_url": "https://image.tmdb.org/t/p/w500/2Wv0Zinc9nQ6ktL10Z9ckk2wjyZ.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; season 2 (tv/110492/season/2); tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "supergirl_2026": {
+    "tmdb_id": "movie/1081003",
+    "poster_url": "https://image.tmdb.org/t/p/w500/miYhb9ohxb9gfFcH5EtbSBYJIWF.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "lanterns_s1": {
+    "tmdb_id": "tv/95350",
+    "poster_url": "https://image.tmdb.org/t/p/w500/j9PTWG0Xn0NeIRhGGFJbciNYWvS.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; season 1 (tv/95350/season/1); season release rated 12-16; highest = 16; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "clayface": {
+    "tmdb_id": "movie/1400940",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gbqVKm1uN9nfJlZE4jbHapKIjqI.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "the_batman_part_ii": {
+    "tmdb_id": "movie/806704",
+    "poster_url": "https://image.tmdb.org/t/p/w500/r5fl4aMsmTjgc8DdDqQaM84roWp.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; unreleased (2028-02-18); not yet rated; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "adventures_of_superman": {
+    "tmdb_id": "tv/12662",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3eKmwXE2A394l3GB9eIOy7kYm25.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; not in FSK database (fsk.de ReleaseSearch serial/single search); de.wikipedia has no rating; tmdb_id via Wikidata (P4983)"
+  },
+  "shazam_1974": {
+    "tmdb_id": "tv/10444",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iXNoY4ThylStpcDKrGJ3LIYiasE.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; not in FSK database (fsk.de ReleaseSearch serial/single search); de.wikipedia has no rating; tmdb_id via Wikidata (P4983)"
+  },
+  "wonder_woman_1975": {
+    "tmdb_id": "tv/4331",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7vHxWO6ahByDWzWufFL48MXaktT.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; not in FSK database (fsk.de ReleaseSearch serial/single search); de.wikipedia has no rating; tmdb_id via Wikidata (P4983)"
+  },
+  "superboy_1988": {
+    "tmdb_id": "tv/4532",
+    "poster_url": "https://image.tmdb.org/t/p/w500/g8QxvkOSGiGRk0nW6U8QLX0Y8NV.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; not in FSK database (fsk.de ReleaseSearch serial/single search); de.wikipedia has no rating; tmdb_id via Wikidata (P4983)"
+  },
+  "swamp_thing_1990": {
+    "tmdb_id": "tv/13989",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nmN2QTdgHQuOHbqKutscvflttdL.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; not in FSK database (fsk.de ReleaseSearch serial/single search); de.wikipedia has no rating; tmdb_id via Wikidata (P4983)"
+  },
+  "v_for_vendetta": {
+    "tmdb_id": "movie/752",
+    "poster_url": "https://image.tmdb.org/t/p/w500/hP6eVuYzqwk14YkIJay9rfHYaGt.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "home video (DVD) rated 16; matches de.wikipedia and Wikidata"
+  }
+}

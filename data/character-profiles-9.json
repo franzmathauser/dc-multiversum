@@ -1,0 +1,110 @@
+{
+  "kate_kane_day": {
+    "abilities": "Ausgebildete Kämpferin und Ermittlerin, die als Batwoman mit Batsuit und Gadgets aus Bruce Waynes Arsenal Gothams Verbrecher jagt.",
+    "weaknesses": "Ohne Superkräfte; nach traumatischen Ereignissen in ihrer Identität erschüttert.",
+    "confidence": "medium",
+    "source": null
+  },
+  "john_diggle_ramsey_sl": {
+    "abilities": "Erfahrener Ex-Soldat und Vigilant, stark im Nahkampf und mit Schusswaffen; arbeitet auf der Superman-&-Lois-Erde als Militärausbilder und Sicherheitsexperte.",
+    "weaknesses": "Ohne Superkräfte.",
+    "confidence": "medium",
+    "source": null
+  },
+  "clark_kent_george_reeves": {
+    "abilities": "Kryptonier mit übermenschlicher Kraft, Unverwundbarkeit, Flug, Supergeschwindigkeit und Röntgenblick; tarnt sich als Reporter des Daily Planet.",
+    "weaknesses": "Kryptonit schwächt ihn und macht ihn verwundbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "lois_lane_coates": {
+    "abilities": "Hartnäckige Starreporterin des Daily Planet, die mutig und neugierig Kriminalfällen auf den Grund geht.",
+    "weaknesses": "Keine Kräfte; ihr Spürsinn bringt sie oft in Gefahr, aus der Superman sie retten muss.",
+    "confidence": "high",
+    "source": null
+  },
+  "jimmy_olsen_larson": {
+    "abilities": "Junger, eifriger Fotograf und Reporter des Daily Planet, der mit Lois und Clark Geschichten verfolgt.",
+    "weaknesses": "Naiv und leichtsinnig; gerät häufig in Gefahr und muss gerettet werden.",
+    "confidence": "high",
+    "source": null
+  },
+  "billy_batson_gray": {
+    "abilities": "Junger Radioreporter, der durch das Zauberwort „Shazam!“ zum mächtigen Captain Marvel wird; reist mit Mentor durchs Land und hilft Menschen in Not.",
+    "weaknesses": "Als Billy ein gewöhnlicher Jugendlicher ohne Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "captain_marvel_bostwick": {
+    "abilities": "Billys verwandelte Heldengestalt mit Superkraft, Flug, Unverwundbarkeit und Supergeschwindigkeit, verliehen von den Kräften der alten Götter und Helden.",
+    "weaknesses": "Verschwindet, sobald Billy das Zauberwort erneut spricht.",
+    "confidence": "high",
+    "source": null
+  },
+  "mentor_tremayne": {
+    "abilities": "Weiser, älterer Begleiter und Ratgeber Billys, der mit ihm im Wohnmobil reist und ihn mit Erfahrung unterstützt.",
+    "weaknesses": "Keine Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "diana_prince_carter": {
+    "abilities": "Amazonenprinzessin von Paradise Island mit übermenschlicher Kraft und Schnelligkeit; wehrt Kugeln mit ihren Armreifen ab und zwingt mit dem Lasso der Wahrheit zur Ehrlichkeit.",
+    "weaknesses": "Verliert ihre Kräfte, wenn ihr der Zaubergürtel abgenommen wird.",
+    "confidence": "high",
+    "source": null
+  },
+  "steve_trevor_waggoner": {
+    "abilities": "Pilot und Geheimdienstoffizier – im Zweiten Weltkrieg Major Steve Trevor, in den 1970ern sein gleichnamiger Sohn als Agent der IADC; mutig und militärisch versiert.",
+    "weaknesses": "Ohne Superkräfte; gerät oft in Gefangenschaft und muss von Wonder Woman befreit werden.",
+    "confidence": "high",
+    "source": null
+  },
+  "etta_candy_colen": {
+    "abilities": "Fröhliche, loyale Sekretärin im Kriegsministerium, die Diana Prince und Steve Trevor im Büroalltag unterstützt.",
+    "weaknesses": "Keine Kräfte; ahnt nichts von Dianas Doppelidentität.",
+    "confidence": "high",
+    "source": null
+  },
+  "clark_kent_newton": {
+    "abilities": "Junger Kryptonier mit Superkraft, Flug, Unverwundbarkeit, Hitze- und Röntgenblick; studiert Journalismus und schützt als Superboy die Menschen.",
+    "weaknesses": "Kryptonit schwächt ihn; seine Doppelidentität muss er streng geheim halten.",
+    "confidence": "high",
+    "source": null
+  },
+  "lana_lang_haiduk": {
+    "abilities": "Clarks Jugendfreundin und Mitstudentin, später Reporterin; mutig, neugierig und Superboys enge Vertraute.",
+    "weaknesses": "Keine Kräfte; wird häufig Ziel von Schurken.",
+    "confidence": "high",
+    "source": null
+  },
+  "lex_luthor_wells": {
+    "abilities": "Genialer, skrupelloser Wissenschaftler und Unternehmer, der mit Erfindungen und Intrigen gegen Superboy kämpft.",
+    "weaknesses": "Keine Superkräfte; sein Größenwahn und Hass auf Superboy treiben ihn zu riskanten Fehlern.",
+    "confidence": "high",
+    "source": null
+  },
+  "v_weaving": {
+    "abilities": "Maskierter Anarchist mit Guy-Fawkes-Maske, meisterhafter Messerkämpfer, Sprengstoffexperte und brillanter Stratege mit großer Bildung und Theatralik.",
+    "weaknesses": "Kein Übermensch; getrieben von einer persönlichen Rachsucht.",
+    "confidence": "high",
+    "source": null
+  },
+  "evey_hammond_portman": {
+    "abilities": "Junge Fernsehangestellte, die durch V in den Widerstand gegen das Norsefire-Regime gerät und dabei großen inneren Mut entwickelt.",
+    "weaknesses": "Keine Kampferfahrung; anfangs von Angst bestimmt.",
+    "confidence": "high",
+    "source": null
+  },
+  "eric_finch_rea": {
+    "abilities": "Erfahrener, scharfsinniger Chefinspektor von Scotland Yard, der als Ermittler methodisch Vs Spur verfolgt.",
+    "weaknesses": "Als Teil des Regimes an Befehle von oben gebunden.",
+    "confidence": "high",
+    "source": null
+  },
+  "adam_sutler_hurt": {
+    "abilities": "Hochkanzler des faschistischen Norsefire-Regimes, der Großbritannien mit Überwachung, Propaganda und Geheimpolizei kontrolliert.",
+    "weaknesses": "Abhängig von seinem Machtapparat und paranoid gegenüber Bedrohungen seiner Herrschaft.",
+    "confidence": "high",
+    "source": null
+  }
+}

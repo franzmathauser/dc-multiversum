@@ -1,0 +1,56 @@
+{
+  "adventures_of_superman": {
+    "imdb_id": "tt0044231",
+    "imdb_url": "https://www.imdb.com/title/tt0044231/",
+    "trailer_url": null,
+    "trailer_lang": null,
+    "trailer_channel": null,
+    "verified": false,
+    "note": "IMDb: series page; no trailer for the series found; third-party upload titled \"Adventures of Superman (1951) Trailer\" (may be the 1951 pilot film Superman and the Mole Men): https://www.youtube.com/watch?v=JsI5UImaXS0"
+  },
+  "shazam_1974": {
+    "imdb_id": "tt0071050",
+    "imdb_url": "https://www.imdb.com/title/tt0071050/",
+    "trailer_url": "https://www.youtube.com/watch?v=fX6SeVhU2M0",
+    "trailer_lang": "en",
+    "trailer_channel": "Warner Bros. Classics",
+    "verified": false,
+    "note": "IMDb: series page; no trailer exists; official Warner Archive preview clip titled \"Preview Clip | Shazam! | Warner Archive\", not checked that it is the 1974 live-action series"
+  },
+  "wonder_woman_1975": {
+    "imdb_id": "tt0074074",
+    "imdb_url": "https://www.imdb.com/title/tt0074074/",
+    "trailer_url": "https://www.youtube.com/watch?v=DelOvXXuojY",
+    "trailer_lang": "en",
+    "trailer_channel": "Devoted to Disney Downunder",
+    "verified": true,
+    "note": "IMDb: series page; no official or German upload found; third-party upload of a 1975 TV trailer"
+  },
+  "superboy_1988": {
+    "imdb_id": "tt0094559",
+    "imdb_url": "https://www.imdb.com/title/tt0094559/",
+    "trailer_url": null,
+    "trailer_lang": null,
+    "trailer_channel": null,
+    "verified": false,
+    "note": "IMDb: series page; no trailer found; official Warner Archive theme song: https://www.youtube.com/watch?v=CQd9OI10Yx0"
+  },
+  "swamp_thing_1990": {
+    "imdb_id": "tt0098919",
+    "imdb_url": "https://www.imdb.com/title/tt0098919/",
+    "trailer_url": "https://www.youtube.com/watch?v=tpUGj8dVs_I",
+    "trailer_lang": "en",
+    "trailer_channel": "HungryGameMan",
+    "verified": true,
+    "note": "IMDb: series page; no official or German upload found; third-party upload titled \"DC: Swamp Thing The Series [1990-1993] Trailer\""
+  },
+  "v_for_vendetta": {
+    "imdb_id": "tt0434409",
+    "imdb_url": "https://www.imdb.com/title/tt0434409/",
+    "trailer_url": "https://www.youtube.com/watch?v=hgEqogQaoWQ",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  }
+}
