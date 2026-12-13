@@ -1,0 +1,1283 @@
+{
+ "part": "dceu-elseworlds",
+ "universes": [
+  {
+   "id": "dceu",
+   "label": "DCEU",
+   "description": "DC Extended Universe 2013–2023 (Snyder-Ära bis Aquaman 2)",
+   "color": null,
+   "designation": null,
+   "number": null,
+   "designation_source": null,
+   "kind": "universe",
+   "note": "Keine offizielle Erd-Nummer; in Crisis on Infinite Earths (2020) nur als Welt des Ezra-Miller-Flash gezeigt. Peacemaker S1 und Teile von The Suicide Squad gelten laut James Gunn weitgehend als DCU-Kanon.",
+   "ends_at": "aquaman_lost_kingdom"
+  },
+  {
+   "id": "flashpoint",
+   "label": "Flashpoint-Zeitlinie (2023)",
+   "description": "Veränderte Zeitlinie aus The Flash (2023)",
+   "color": null,
+   "designation": null,
+   "number": null,
+   "designation_source": null,
+   "kind": "timeline",
+   "note": "Entsteht, weil Barry die Vergangenheit ändert; hier leben Keatons Batman und Kara Zor-El. Bricht im Film wieder zusammen.",
+   "branch": {
+    "from_universe": "dceu",
+    "at_title": "flash_2023",
+    "event": "Barry rettet seine Mutter und verändert damit die Zeitlinie"
+   },
+   "ends_at": "flash_2023"
+  },
+  {
+   "id": "e89",
+   "label": "Erde-89",
+   "description": "Burton-Batman (Keaton) und Folgefilme",
+   "color": null,
+   "designation": "Erde-89",
+   "number": 89,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Nummer aus Crisis on Infinite Earths (2019/20). Keatons Batman kehrt in The Flash (2023) zurück; ob dessen Welt identisch mit Erde-89 ist, bleibt offen."
+  },
+  {
+   "id": "e96",
+   "label": "Erde-96",
+   "description": "Reeve-Superman-Filme und Superman Returns",
+   "color": null,
+   "designation": "Erde-96",
+   "number": 96,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Nummer aus Crisis on Infinite Earths (2019/20, Brandon Routh). In The Flash (2023) als Chronobowl-Cameo (Reeve, Helen Slater)."
+  },
+  {
+   "id": "e66",
+   "label": "Erde-66",
+   "description": "Batman 1966 (Adam West)",
+   "color": null,
+   "designation": "Erde-66",
+   "number": 66,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Nummer aus Crisis on Infinite Earths (2019/20, Burt Ward). Adam Wests Batman als kurzer Cameo in The Flash (2023)."
+  },
+  {
+   "id": "joker",
+   "label": "Joker-Filme",
+   "description": "Todd Phillips' Joker-Dilogie",
+   "color": null,
+   "designation": null,
+   "number": null,
+   "designation_source": null,
+   "kind": "universe",
+   "note": "Eigenständige Welt ohne Verbindung zu anderen DC-Filmen."
+  },
+  {
+   "id": "reeves",
+   "label": "The Batman (Reeves)",
+   "description": "Matt Reeves' Batman-Welt (The Batman, The Penguin)",
+   "color": null,
+   "designation": null,
+   "number": null,
+   "designation_source": null,
+   "kind": "universe",
+   "note": "Eigenständig, läuft unter dem Label „DC Elseworlds“ neben dem DCU."
+  },
+  {
+   "id": "dcu",
+   "label": "DCU",
+   "description": "Neues DC Universe ab 2024 (James Gunn/Peter Safran)",
+   "color": null,
+   "designation": null,
+   "number": null,
+   "designation_source": null,
+   "kind": "universe",
+   "note": "Hier nur referenziert (Peacemaker S1 gilt weitgehend als DCU-Kanon); Definition im Teil dcu."
+  }
+ ],
+ "titles": [
+  {
+   "id": "man_of_steel",
+   "order": null,
+   "sort_date": "2013-06-14",
+   "title_de": "Man of Steel",
+   "title_original": "Man of Steel",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "Warner Bros. Pictures / DC Films",
+   "platform": "cinema",
+   "release_year": 2013,
+   "release_date": "2013-06-14",
+   "status": "released",
+   "setting": {
+    "label": "2013",
+    "year_from": 2013,
+    "year_to": 2013
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Start des DCEU",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "batman_v_superman",
+   "order": null,
+   "sort_date": "2016-03-25",
+   "title_de": "Batman v Superman: Dawn of Justice",
+   "title_original": "Batman v Superman: Dawn of Justice",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "Warner Bros. Pictures / DC Films",
+   "platform": "cinema",
+   "release_year": 2016,
+   "release_date": "2016-03-25",
+   "status": "released",
+   "setting": {
+    "label": "2015",
+    "year_from": 2015,
+    "year_to": 2015
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Erster Auftritt von Afflecks Batman und Gadots Wonder Woman",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "suicide_squad_2016",
+   "order": null,
+   "sort_date": "2016-08-05",
+   "title_de": "Suicide Squad",
+   "title_original": "Suicide Squad",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "Warner Bros. Pictures / DC Films",
+   "platform": "cinema",
+   "release_year": 2016,
+   "release_date": "2016-08-05",
+   "status": "released",
+   "setting": {
+    "label": "2016",
+    "year_from": 2016,
+    "year_to": 2016
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false
+  },
+  {
+   "id": "wonder_woman_2017",
+   "order": null,
+   "sort_date": "2017-06-02",
+   "title_de": "Wonder Woman",
+   "title_original": "Wonder Woman",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "Warner Bros. Pictures / DC Films",
+   "platform": "cinema",
+   "release_year": 2017,
+   "release_date": "2017-06-02",
+   "status": "released",
+   "setting": {
+    "label": "1918 (Rahmen: Gegenwart)",
+    "year_from": 1918,
+    "year_to": 2017
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Spielt überwiegend im Ersten Weltkrieg",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "justice_league_2017",
+   "order": null,
+   "sort_date": "2017-11-17",
+   "title_de": "Justice League",
+   "title_original": "Justice League",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "Warner Bros. Pictures / DC Films",
+   "platform": "cinema",
+   "release_year": 2017,
+   "release_date": "2017-11-17",
+   "status": "released",
+   "setting": {
+    "label": "2017",
+    "year_from": 2017,
+    "year_to": 2017
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Kinofassung (von Joss Whedon fertiggestellt)",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "aquaman_2018",
+   "order": null,
+   "sort_date": "2018-12-21",
+   "title_de": "Aquaman",
+   "title_original": "Aquaman",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "Warner Bros. Pictures / DC Films",
+   "platform": "cinema",
+   "release_year": 2018,
+   "release_date": "2018-12-21",
+   "status": "released",
+   "setting": {
+    "label": "2018",
+    "year_from": 2018,
+    "year_to": 2018
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false
+  },
+  {
+   "id": "shazam_2019",
+   "order": null,
+   "sort_date": "2019-04-05",
+   "title_de": "Shazam!",
+   "title_original": "Shazam!",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "New Line Cinema / DC Films",
+   "platform": "cinema",
+   "release_year": 2019,
+   "release_date": "2019-04-05",
+   "status": "released",
+   "setting": {
+    "label": "2018 (Weihnachten)",
+    "year_from": 2018,
+    "year_to": 2018
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false
+  },
+  {
+   "id": "birds_of_prey_2020",
+   "order": null,
+   "sort_date": "2020-02-07",
+   "title_de": "Birds of Prey: The Emancipation of Harley Quinn",
+   "title_original": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "Warner Bros. Pictures / DC Films",
+   "platform": "cinema",
+   "release_year": 2020,
+   "release_date": "2020-02-07",
+   "status": "released",
+   "setting": {
+    "label": "2019/2020",
+    "year_from": 2019,
+    "year_to": 2020
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Deutscher Titel ohne den langen Originalzusatz",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "wonder_woman_1984",
+   "order": null,
+   "sort_date": "2020-12-25",
+   "title_de": "Wonder Woman 1984",
+   "title_original": "Wonder Woman 1984",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "Warner Bros. Pictures / DC Films",
+   "platform": "cinema",
+   "release_year": 2020,
+   "release_date": "2020-12-25",
+   "status": "released",
+   "setting": {
+    "label": "1984",
+    "year_from": 1984,
+    "year_to": 1984
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "In den USA zeitgleich im Kino und auf HBO Max",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "zack_snyders_justice_league",
+   "order": null,
+   "sort_date": "2021-03-18",
+   "title_de": "Zack Snyder's Justice League",
+   "title_original": "Zack Snyder's Justice League",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "Warner Bros. Pictures / DC Films",
+   "platform": "max",
+   "release_year": 2021,
+   "release_date": "2021-03-18",
+   "status": "released",
+   "setting": {
+    "label": "2017",
+    "year_from": 2017,
+    "year_to": 2017
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Vierstündige Regiefassung; Alternative zur Kinofassung von 2017",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "the_suicide_squad",
+   "order": null,
+   "sort_date": "2021-08-06",
+   "title_de": "The Suicide Squad",
+   "title_original": "The Suicide Squad",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "Warner Bros. Pictures / DC Films",
+   "platform": "cinema",
+   "release_year": 2021,
+   "release_date": "2021-08-06",
+   "status": "released",
+   "setting": {
+    "label": "2021",
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "In den USA zeitgleich auf HBO Max; lose Fortsetzung/Neustart",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "peacemaker_s1",
+   "order": null,
+   "sort_date": "2022-01-13",
+   "title_de": "Peacemaker – Staffel 1",
+   "title_original": "Peacemaker (Season 1)",
+   "type": "series",
+   "franchise": "dceu",
+   "studio": "Warner Bros. Television / DC Films",
+   "platform": "max",
+   "release_year": 2022,
+   "release_date": "2022-01-13",
+   "status": "released",
+   "setting": {
+    "label": "2021",
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "dcu",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "Laut James Gunn weitgehend DCU-Kanon; nur der Justice-League-Cameo im Finale wurde in S2 ersetzt"
+    }
+   ],
+   "note": "Spin-off von The Suicide Squad",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "black_adam",
+   "order": null,
+   "sort_date": "2022-10-21",
+   "title_de": "Black Adam",
+   "title_original": "Black Adam",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "New Line Cinema / Seven Bucks / DC Films",
+   "platform": "cinema",
+   "release_year": 2022,
+   "release_date": "2022-10-21",
+   "status": "released",
+   "setting": {
+    "label": "2022 (Rückblenden 2600 v. Chr.)",
+    "year_from": -2600,
+    "year_to": 2022
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false
+  },
+  {
+   "id": "shazam_fury_of_the_gods",
+   "order": null,
+   "sort_date": "2023-03-17",
+   "title_de": "Shazam! Fury of the Gods",
+   "title_original": "Shazam! Fury of the Gods",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "New Line Cinema / DC Films",
+   "platform": "cinema",
+   "release_year": 2023,
+   "release_date": "2023-03-17",
+   "status": "released",
+   "setting": {
+    "label": "2023",
+    "year_from": 2023,
+    "year_to": 2023
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false
+  },
+  {
+   "id": "flash_2023",
+   "order": null,
+   "sort_date": "2023-06-16",
+   "title_de": "The Flash",
+   "title_original": "The Flash",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "Warner Bros. Pictures / DC Studios",
+   "platform": "cinema",
+   "release_year": 2023,
+   "release_date": "2023-06-16",
+   "status": "released",
+   "setting": {
+    "label": "2023 / veränderte Zeitlinie 2013",
+    "year_from": 2013,
+    "year_to": 2023
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "flashpoint",
+     "role": "secondary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "e89",
+     "role": "secondary",
+     "certainty": "disputed",
+     "note": "Keatons Bruce Wayne lebt in der veränderten Zeitlinie; Gleichsetzung mit Erde-89 ist naheliegend, aber im Film nicht benannt"
+    },
+    {
+     "universe": "e96",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Chronobowl: Reeves Superman und Slaters Supergirl (digital)"
+    },
+    {
+     "universe": "e66",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Chronobowl: Adam Wests Batman (digital)"
+    }
+   ],
+   "note": "Weitere Chronobowl-Cameos ohne eigene Spur: George Reeves (Superman 1952), Nicolas Cage (nie gedrehtes Superman Lives)",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "blue_beetle",
+   "order": null,
+   "sort_date": "2023-08-18",
+   "title_de": "Blue Beetle",
+   "title_original": "Blue Beetle",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "Warner Bros. Pictures / DC Studios",
+   "platform": "cinema",
+   "release_year": 2023,
+   "release_date": "2023-08-18",
+   "status": "released",
+   "setting": {
+    "label": "2023",
+    "year_from": 2023,
+    "year_to": 2023
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Ohne Bezüge zu anderen DCEU-Filmen; Jaime Reyes soll laut Gunn ins DCU übernommen werden",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "aquaman_lost_kingdom",
+   "order": null,
+   "sort_date": "2023-12-22",
+   "title_de": "Aquaman: Lost Kingdom",
+   "title_original": "Aquaman and the Lost Kingdom",
+   "type": "film",
+   "franchise": "dceu",
+   "studio": "Warner Bros. Pictures / DC Studios",
+   "platform": "cinema",
+   "release_year": 2023,
+   "release_date": "2023-12-22",
+   "status": "released",
+   "setting": {
+    "label": "2023",
+    "year_from": 2023,
+    "year_to": 2023
+   },
+   "appearances": [
+    {
+     "universe": "dceu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Letzter Film des DCEU",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "joker_2019",
+   "order": null,
+   "sort_date": "2019-10-04",
+   "title_de": "Joker",
+   "title_original": "Joker",
+   "type": "film",
+   "franchise": "joker",
+   "studio": "Warner Bros. Pictures / DC Films",
+   "platform": "cinema",
+   "release_year": 2019,
+   "release_date": "2019-10-04",
+   "status": "released",
+   "setting": {
+    "label": "1981",
+    "year_from": 1981,
+    "year_to": 1981
+   },
+   "appearances": [
+    {
+     "universe": "joker",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false
+  },
+  {
+   "id": "joker_folie_a_deux",
+   "order": null,
+   "sort_date": "2024-10-04",
+   "title_de": "Joker: Folie à Deux",
+   "title_original": "Joker: Folie à Deux",
+   "type": "film",
+   "franchise": "joker",
+   "studio": "Warner Bros. Pictures / DC Studios",
+   "platform": "cinema",
+   "release_year": 2024,
+   "release_date": "2024-10-04",
+   "status": "released",
+   "setting": {
+    "label": "1983",
+    "year_from": 1983,
+    "year_to": 1983
+   },
+   "appearances": [
+    {
+     "universe": "joker",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false
+  },
+  {
+   "id": "the_batman_2022",
+   "order": null,
+   "sort_date": "2022-03-04",
+   "title_de": "The Batman",
+   "title_original": "The Batman",
+   "type": "film",
+   "franchise": "elseworlds_reeves",
+   "studio": "Warner Bros. Pictures / DC Films",
+   "platform": "cinema",
+   "release_year": 2022,
+   "release_date": "2022-03-04",
+   "status": "released",
+   "setting": {
+    "label": "Batmans zweites Jahr",
+    "year_from": null,
+    "year_to": null
+   },
+   "appearances": [
+    {
+     "universe": "reeves",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Jahr im Film nicht genannt",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "the_penguin",
+   "order": null,
+   "sort_date": "2024-09-19",
+   "title_de": "The Penguin",
+   "title_original": "The Penguin",
+   "type": "series",
+   "franchise": "elseworlds_reeves",
+   "studio": "HBO / DC Studios / Warner Bros. Television",
+   "platform": "max",
+   "release_year": 2024,
+   "release_date": "2024-09-19",
+   "status": "released",
+   "setting": {
+    "label": "eine Woche nach The Batman",
+    "year_from": null,
+    "year_to": null
+   },
+   "appearances": [
+    {
+     "universe": "reeves",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Miniserie, 8 Folgen, lief auf HBO",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "the_batman_part_ii",
+   "order": null,
+   "sort_date": "2028-02-18",
+   "title_de": "The Batman Part II",
+   "title_original": "The Batman Part II",
+   "type": "film",
+   "franchise": "elseworlds_reeves",
+   "studio": "Warner Bros. Pictures / DC Studios",
+   "platform": "cinema",
+   "release_year": 2028,
+   "release_date": "2028-02-18",
+   "status": "upcoming",
+   "setting": null,
+   "appearances": [
+    {
+     "universe": "reeves",
+     "role": "primary",
+     "certainty": "announced"
+    }
+   ],
+   "note": "Kinostart mehrfach verschoben (2.10.2026 → 1.10.2027 → 18.2.2028, Stand Juli 2026); deutscher Titel noch offen",
+   "multiverse_relevant": false
+  }
+ ],
+ "relations": [
+  {
+   "id": "dceu-elseworlds-001",
+   "type": "continuation",
+   "from": "man_of_steel",
+   "to": "batman_v_superman",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Superman",
+    "Lois Lane"
+   ],
+   "description": "Folgen der Schlacht von Metropolis",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-002",
+   "type": "continuation",
+   "from": "batman_v_superman",
+   "to": "wonder_woman_2017",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Diana Prince"
+   ],
+   "description": "Das alte Foto aus BvS führt in Dianas Vorgeschichte",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-003",
+   "type": "continuation",
+   "from": "batman_v_superman",
+   "to": "suicide_squad_2016",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Amanda Waller",
+    "Bruce Wayne"
+   ],
+   "description": "Welt nach Supermans Tod; Batman taucht auf",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-004",
+   "type": "continuation",
+   "from": "batman_v_superman",
+   "to": "justice_league_2017",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Bruce Wayne",
+    "Diana Prince",
+    "Superman"
+   ],
+   "description": "Batman sammelt nach Supermans Tod ein Team",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-005",
+   "type": "continuation",
+   "from": "wonder_woman_2017",
+   "to": "justice_league_2017",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Diana Prince"
+   ],
+   "description": "Diana schließt sich dem Team an",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-006",
+   "type": "continuation",
+   "from": "justice_league_2017",
+   "to": "aquaman_2018",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Arthur Curry"
+   ],
+   "description": "Aquaman nach den Ereignissen von Justice League",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-007",
+   "type": "reference",
+   "from": "justice_league_2017",
+   "to": "shazam_2019",
+   "mechanism": "dialogue",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Superman"
+   ],
+   "description": "Freddy sammelt Justice-League-Andenken; Superman erscheint kurz am Ende",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-008",
+   "type": "continuation",
+   "from": "suicide_squad_2016",
+   "to": "birds_of_prey_2020",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Harley Quinn"
+   ],
+   "description": "Harley nach der Trennung vom Joker",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-009",
+   "type": "continuation",
+   "from": "wonder_woman_2017",
+   "to": "wonder_woman_1984",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Diana Prince",
+    "Steve Trevor"
+   ],
+   "description": "Diana 66 Jahre später",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-010",
+   "type": "continuation",
+   "from": "batman_v_superman",
+   "to": "zack_snyders_justice_league",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Bruce Wayne",
+    "Diana Prince",
+    "Superman"
+   ],
+   "description": "Snyders Fassung setzt direkt an BvS an",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-011",
+   "type": "reference",
+   "from": "justice_league_2017",
+   "to": "zack_snyders_justice_league",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [],
+   "description": "Alternative Fassung derselben Geschichte; eine von beiden reicht",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-012",
+   "type": "continuation",
+   "from": "suicide_squad_2016",
+   "to": "the_suicide_squad",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Harley Quinn",
+    "Rick Flag",
+    "Captain Boomerang",
+    "Amanda Waller"
+   ],
+   "description": "Neue Mission mit teils bekannten Figuren",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-013",
+   "type": "continuation",
+   "from": "the_suicide_squad",
+   "to": "peacemaker_s1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Peacemaker",
+    "Amanda Waller",
+    "John Economos"
+   ],
+   "description": "Peacemaker überlebt Corto Maltese",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-014",
+   "type": "reference",
+   "from": "zack_snyders_justice_league",
+   "to": "peacemaker_s1",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Aquaman",
+    "The Flash"
+   ],
+   "description": "Kurzer Justice-League-Auftritt im Staffelfinale",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-015",
+   "type": "continuation",
+   "from": "peacemaker_s1",
+   "to": "peacemaker_s2",
+   "from_universe": "dceu",
+   "to_universe": "dcu",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Peacemaker",
+    "Emilia Harcourt",
+    "John Economos",
+    "Vigilante"
+   ],
+   "description": "Staffel 2 spielt im DCU; der Justice-League-Cameo wird im Rückblick durch die Justice Gang ersetzt",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-016",
+   "type": "reference",
+   "from": "peacemaker_s1",
+   "to": "black_adam",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Amanda Waller"
+   ],
+   "description": "Waller schickt die Justice Society",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-017",
+   "type": "reference",
+   "from": "man_of_steel",
+   "to": "black_adam",
+   "mechanism": "post_credit",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Superman"
+   ],
+   "description": "Abspann: Superman trifft Black Adam",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-018",
+   "type": "continuation",
+   "from": "shazam_2019",
+   "to": "shazam_fury_of_the_gods",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Billy Batson",
+    "Shazam-Familie"
+   ],
+   "description": "Fortsetzung",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-019",
+   "type": "reference",
+   "from": "wonder_woman_1984",
+   "to": "shazam_fury_of_the_gods",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Diana Prince"
+   ],
+   "description": "Wonder Woman tritt kurz auf",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-020",
+   "type": "reference",
+   "from": "peacemaker_s1",
+   "to": "shazam_fury_of_the_gods",
+   "mechanism": "post_credit",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Emilia Harcourt",
+    "John Economos"
+   ],
+   "description": "Abspann: Harcourt und Economos werben Shazam an",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-021",
+   "type": "continuation",
+   "from": "justice_league_2017",
+   "to": "flash_2023",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Barry Allen",
+    "Bruce Wayne"
+   ],
+   "description": "Barry nach der Justice League",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-022",
+   "type": "continuation",
+   "from": "zack_snyders_justice_league",
+   "to": "flash_2023",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Barry Allen",
+    "Bruce Wayne"
+   ],
+   "description": "Speed Force und Barrys Mutter",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-023",
+   "type": "reference",
+   "from": "man_of_steel",
+   "to": "flash_2023",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "General Zod"
+   ],
+   "description": "Zods Invasion wiederholt sich in der veränderten Zeitlinie",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-024",
+   "type": "crossover",
+   "from": "batman_returns",
+   "to": "flash_2023",
+   "from_universe": "e89",
+   "to_universe": "flashpoint",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Bruce Wayne (Keaton)"
+   ],
+   "description": "Keatons Batman kehrt zurück, lebt in der veränderten Zeitlinie",
+   "certainty": "disputed"
+  },
+  {
+   "id": "dceu-elseworlds-025",
+   "type": "crossover",
+   "from": "superman_1978",
+   "to": "flash_2023",
+   "from_universe": "e96",
+   "to_universe": "dceu",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Superman (Reeve)",
+    "Supergirl (Slater)"
+   ],
+   "description": "Chronobowl zeigt Reeves Welt",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-026",
+   "type": "crossover",
+   "from": "supergirl_1984",
+   "to": "flash_2023",
+   "from_universe": "e96",
+   "to_universe": "dceu",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Supergirl (Slater)"
+   ],
+   "description": "Chronobowl: Helen Slaters Supergirl",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-027",
+   "type": "crossover",
+   "from": "batman_1966_series",
+   "to": "flash_2023",
+   "from_universe": "e66",
+   "to_universe": "dceu",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Batman (West)"
+   ],
+   "description": "Chronobowl: Adam Wests Batman",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-028",
+   "type": "reference",
+   "from": "batman_and_robin",
+   "to": "flash_2023",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Bruce Wayne (Clooney)"
+   ],
+   "description": "Schlussgag: George Clooney als Bruce Wayne der neuen Welt",
+   "certainty": "disputed"
+  },
+  {
+   "id": "dceu-elseworlds-029",
+   "type": "reference",
+   "from": "aquaman_2018",
+   "to": "flash_2023",
+   "mechanism": "post_credit",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Arthur Curry"
+   ],
+   "description": "Abspann mit Aquaman",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-030",
+   "type": "reference",
+   "from": "wonder_woman_1984",
+   "to": "flash_2023",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Diana Prince"
+   ],
+   "description": "Wonder Woman hilft kurz",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-031",
+   "type": "crossover",
+   "from": "justice_league_2017",
+   "to": "crisis_on_infinite_earths",
+   "from_universe": "dceu",
+   "to_universe": "e1",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Barry Allen (Ezra Miller)",
+    "Barry Allen (Grant Gustin)"
+   ],
+   "description": "Die beiden Flashs treffen sich in der Speed Force",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-032",
+   "type": "continuation",
+   "from": "aquaman_2018",
+   "to": "aquaman_lost_kingdom",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Arthur Curry",
+    "Orm",
+    "Black Manta"
+   ],
+   "description": "Fortsetzung",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-033",
+   "type": "continuation",
+   "from": "joker_2019",
+   "to": "joker_folie_a_deux",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Arthur Fleck"
+   ],
+   "description": "Arthur zwei Jahre später in Arkham",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-034",
+   "type": "continuation",
+   "from": "the_batman_2022",
+   "to": "the_penguin",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Oz Cobb"
+   ],
+   "description": "Setzt eine Woche nach The Batman an",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dceu-elseworlds-035",
+   "type": "continuation",
+   "from": "the_batman_2022",
+   "to": "the_batman_part_ii",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Bruce Wayne"
+   ],
+   "description": "Angekündigte Fortsetzung",
+   "certainty": "announced"
+  },
+  {
+   "id": "dceu-elseworlds-036",
+   "type": "continuation",
+   "from": "the_penguin",
+   "to": "the_batman_part_ii",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Oz Cobb"
+   ],
+   "description": "Penguin soll in die Fortsetzung überleiten",
+   "certainty": "announced"
+  }
+ ]
+}

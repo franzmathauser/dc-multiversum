@@ -1,0 +1,2494 @@
+{
+ "characters": [
+  {
+   "id": "clark_kent_cavill",
+   "name": "Clark Kent",
+   "alias": "Superman",
+   "actor": "Henry Cavill",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "lois_lane_adams",
+   "name": "Lois Lane",
+   "alias": null,
+   "actor": "Amy Adams",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "martha_kent_lane",
+   "name": "Martha Kent",
+   "alias": null,
+   "actor": "Diane Lane",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "jonathan_kent_costner",
+   "name": "Jonathan Kent",
+   "alias": null,
+   "actor": "Kevin Costner",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "jor_el_crowe",
+   "name": "Jor-El",
+   "alias": null,
+   "actor": "Russell Crowe",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "general_zod_shannon",
+   "name": "Dru-Zod",
+   "alias": "General Zod",
+   "actor": "Michael Shannon",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "faora_ul_traue",
+   "name": "Faora-Ul",
+   "alias": null,
+   "actor": "Antje Traue",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "perry_white_fishburne",
+   "name": "Perry White",
+   "alias": null,
+   "actor": "Laurence Fishburne",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "jonn_jonzz_lennix",
+   "name": "J'onn J'onzz",
+   "alias": "Martian Manhunter",
+   "actor": "Harry Lennix",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "bruce_wayne_affleck",
+   "name": "Bruce Wayne",
+   "alias": "Batman",
+   "actor": "Ben Affleck",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "alfred_pennyworth_irons",
+   "name": "Alfred Pennyworth",
+   "alias": null,
+   "actor": "Jeremy Irons",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "lex_luthor_eisenberg",
+   "name": "Lex Luthor",
+   "alias": null,
+   "actor": "Jesse Eisenberg",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "diana_prince_gadot",
+   "name": "Diana Prince",
+   "alias": "Wonder Woman",
+   "actor": "Gal Gadot",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "doomsday_downes",
+   "name": "Doomsday",
+   "alias": null,
+   "actor": "Robin Atkin Downes",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "amanda_waller_davis",
+   "name": "Amanda Waller",
+   "alias": null,
+   "actor": "Viola Davis",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "floyd_lawton_smith",
+   "name": "Floyd Lawton",
+   "alias": "Deadshot",
+   "actor": "Will Smith",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "harleen_quinzel_robbie",
+   "name": "Harleen Quinzel",
+   "alias": "Harley Quinn",
+   "actor": "Margot Robbie",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "joker_leto",
+   "name": "Joker",
+   "alias": null,
+   "actor": "Jared Leto",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "rick_flag_kinnaman",
+   "name": "Rick Flag",
+   "alias": null,
+   "actor": "Joel Kinnaman",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "digger_harkness_courtney",
+   "name": "George „Digger“ Harkness",
+   "alias": "Captain Boomerang",
+   "actor": "Jai Courtney",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "chato_santana_hernandez",
+   "name": "Chato Santana",
+   "alias": "El Diablo",
+   "actor": "Jay Hernandez",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "waylon_jones_akinnuoye_agbaje",
+   "name": "Waylon Jones",
+   "alias": "Killer Croc",
+   "actor": "Adewale Akinnuoye-Agbaje",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "june_moone_delevingne",
+   "name": "June Moone",
+   "alias": "Enchantress",
+   "actor": "Cara Delevingne",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "tatsu_yamashiro_fukuhara",
+   "name": "Tatsu Yamashiro",
+   "alias": "Katana",
+   "actor": "Karen Fukuhara",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "steve_trevor_pine",
+   "name": "Steve Trevor",
+   "alias": null,
+   "actor": "Chris Pine",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "hippolyta_nielsen",
+   "name": "Hippolyta",
+   "alias": null,
+   "actor": "Connie Nielsen",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "antiope_wright",
+   "name": "Antiope",
+   "alias": null,
+   "actor": "Robin Wright",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "ares_thewlis",
+   "name": "Ares",
+   "alias": "Sir Patrick Morgan",
+   "actor": "David Thewlis",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "erich_ludendorff_huston",
+   "name": "Erich Ludendorff",
+   "alias": null,
+   "actor": "Danny Huston",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "isabel_maru_anaya",
+   "name": "Isabel Maru",
+   "alias": "Doctor Poison",
+   "actor": "Elena Anaya",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "etta_candy_davis",
+   "name": "Etta Candy",
+   "alias": null,
+   "actor": "Lucy Davis",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "barry_allen_miller",
+   "name": "Barry Allen",
+   "alias": "The Flash",
+   "actor": "Ezra Miller",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "arthur_curry_momoa",
+   "name": "Arthur Curry",
+   "alias": "Aquaman",
+   "actor": "Jason Momoa",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "victor_stone_fisher",
+   "name": "Victor Stone",
+   "alias": "Cyborg",
+   "actor": "Ray Fisher",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "steppenwolf_hinds",
+   "name": "Steppenwolf",
+   "alias": null,
+   "actor": "Ciarán Hinds",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "mera_heard",
+   "name": "Mera",
+   "alias": null,
+   "actor": "Amber Heard",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "james_gordon_simmons",
+   "name": "James Gordon",
+   "alias": null,
+   "actor": "J. K. Simmons",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "silas_stone_morton",
+   "name": "Silas Stone",
+   "alias": null,
+   "actor": "Joe Morton",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "henry_allen_crudup",
+   "name": "Henry Allen",
+   "alias": null,
+   "actor": "Billy Crudup / Ron Livingston",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "slade_wilson_manganiello",
+   "name": "Slade Wilson",
+   "alias": "Deathstroke",
+   "actor": "Joe Manganiello",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "darkseid_porter",
+   "name": "Darkseid",
+   "alias": null,
+   "actor": "Ray Porter",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "desaad_guinness",
+   "name": "DeSaad",
+   "alias": null,
+   "actor": "Peter Guinness",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "iris_west_clemons",
+   "name": "Iris West",
+   "alias": null,
+   "actor": "Kiersey Clemons",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "orm_marius_wilson",
+   "name": "Orm Marius",
+   "alias": "Ocean Master",
+   "actor": "Patrick Wilson",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "david_kane_abdul_mateen",
+   "name": "David Kane",
+   "alias": "Black Manta",
+   "actor": "Yahya Abdul-Mateen II",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "nuidis_vulko_dafoe",
+   "name": "Nuidis Vulko",
+   "alias": null,
+   "actor": "Willem Dafoe",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "atlanna_kidman",
+   "name": "Atlanna",
+   "alias": null,
+   "actor": "Nicole Kidman",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "thomas_curry_morrison",
+   "name": "Thomas Curry",
+   "alias": null,
+   "actor": "Temuera Morrison",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "nereus_lundgren",
+   "name": "Nereus",
+   "alias": null,
+   "actor": "Dolph Lundgren",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "stephen_shin_park",
+   "name": "Stephen Shin",
+   "alias": null,
+   "actor": "Randall Park",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "billy_batson_levi",
+   "name": "Billy Batson",
+   "alias": "Shazam",
+   "actor": "Zachary Levi / Asher Angel",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "freddy_freeman_grazer",
+   "name": "Freddy Freeman",
+   "alias": null,
+   "actor": "Jack Dylan Grazer / Adam Brody",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "mary_bromfield_fulton",
+   "name": "Mary Bromfield",
+   "alias": null,
+   "actor": "Grace Caroline Currey / Michelle Borth",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "darla_dudley_herman",
+   "name": "Darla Dudley",
+   "alias": null,
+   "actor": "Faithe Herman / Meagan Good",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "pedro_pena_armand",
+   "name": "Pedro Peña",
+   "alias": null,
+   "actor": "Jovan Armand / D. J. Cotrona",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "eugene_choi_chen",
+   "name": "Eugene Choi",
+   "alias": null,
+   "actor": "Ian Chen / Ross Butler",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "thaddeus_sivana_strong",
+   "name": "Thaddeus Sivana",
+   "alias": "Dr. Sivana",
+   "actor": "Mark Strong",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "wizard_shazam_hounsou",
+   "name": "Der Zauberer Shazam",
+   "alias": null,
+   "actor": "Djimon Hounsou",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "hespera_mirren",
+   "name": "Hespera",
+   "alias": null,
+   "actor": "Helen Mirren",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "kalypso_liu",
+   "name": "Kalypso",
+   "alias": null,
+   "actor": "Lucy Liu",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "anthea_zegler",
+   "name": "Anthea",
+   "alias": null,
+   "actor": "Rachel Zegler",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "dinah_lance_smollett",
+   "name": "Dinah Lance",
+   "alias": "Black Canary",
+   "actor": "Jurnee Smollett",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "helena_bertinelli_winstead",
+   "name": "Helena Bertinelli",
+   "alias": "Huntress",
+   "actor": "Mary Elizabeth Winstead",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "renee_montoya_perez",
+   "name": "Renee Montoya",
+   "alias": null,
+   "actor": "Rosie Perez",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "cassandra_cain_basco",
+   "name": "Cassandra Cain",
+   "alias": null,
+   "actor": "Ella Jay Basco",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "roman_sionis_mcgregor",
+   "name": "Roman Sionis",
+   "alias": "Black Mask",
+   "actor": "Ewan McGregor",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "victor_zsasz_messina",
+   "name": "Victor Zsasz",
+   "alias": null,
+   "actor": "Chris Messina",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "barbara_minerva_wiig",
+   "name": "Barbara Minerva",
+   "alias": "Cheetah",
+   "actor": "Kristen Wiig",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "maxwell_lord_pascal",
+   "name": "Maxwell Lord",
+   "alias": null,
+   "actor": "Pedro Pascal",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "asteria_carter",
+   "name": "Asteria",
+   "alias": null,
+   "actor": "Lynda Carter",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "robert_dubois_elba",
+   "name": "Robert DuBois",
+   "alias": "Bloodsport",
+   "actor": "Idris Elba",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "christopher_smith_cena",
+   "name": "Christopher Smith",
+   "alias": "Peacemaker",
+   "actor": "John Cena",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "cleo_cazo_melchior",
+   "name": "Cleo Cazo",
+   "alias": "Ratcatcher 2",
+   "actor": "Daniela Melchior",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "abner_krill_dastmalchian",
+   "name": "Abner Krill",
+   "alias": "Polka-Dot Man",
+   "actor": "David Dastmalchian",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "nanaue_stallone",
+   "name": "Nanaue",
+   "alias": "King Shark",
+   "actor": "Sylvester Stallone",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "gaius_grieves_capaldi",
+   "name": "Gaius Grieves",
+   "alias": "The Thinker",
+   "actor": "Peter Capaldi",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "starro",
+   "name": "Starro",
+   "alias": null,
+   "actor": null,
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "john_economos_agee",
+   "name": "John Economos",
+   "alias": null,
+   "actor": "Steve Agee",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "emilia_harcourt_holland",
+   "name": "Emilia Harcourt",
+   "alias": null,
+   "actor": "Jennifer Holland",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "adrian_chase_stroma",
+   "name": "Adrian Chase",
+   "alias": "Vigilante",
+   "actor": "Freddie Stroma",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "leota_adebayo_brooks",
+   "name": "Leota Adebayo",
+   "alias": null,
+   "actor": "Danielle Brooks",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "clemson_murn_iwuji",
+   "name": "Clemson Murn",
+   "alias": null,
+   "actor": "Chukwudi Iwuji",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "auggie_smith_patrick",
+   "name": "August „Auggie“ Smith",
+   "alias": "White Dragon",
+   "actor": "Robert Patrick",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "teth_adam_johnson",
+   "name": "Teth-Adam",
+   "alias": "Black Adam",
+   "actor": "Dwayne Johnson",
+   "alignment": "antihero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "carter_hall_hodge",
+   "name": "Carter Hall",
+   "alias": "Hawkman",
+   "actor": "Aldis Hodge",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "kent_nelson_brosnan",
+   "name": "Kent Nelson",
+   "alias": "Doctor Fate",
+   "actor": "Pierce Brosnan",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "maxine_hunkel_swindell",
+   "name": "Maxine Hunkel",
+   "alias": "Cyclone",
+   "actor": "Quintessa Swindell",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "albert_rothstein_centineo",
+   "name": "Albert Rothstein",
+   "alias": "Atom Smasher",
+   "actor": "Noah Centineo",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "adrianna_tomaz_shahi",
+   "name": "Adrianna Tomaz",
+   "alias": null,
+   "actor": "Sarah Shahi",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "ishmael_gregor_kenzari",
+   "name": "Ishmael Gregor",
+   "alias": "Sabbac",
+   "actor": "Marwan Kenzari",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "nora_allen_verdu",
+   "name": "Nora Allen",
+   "alias": null,
+   "actor": "Maribel Verdú",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "kara_zorel_calle",
+   "name": "Kara Zor-El",
+   "alias": "Supergirl",
+   "actor": "Sasha Calle",
+   "alignment": "hero",
+   "home_universe": "flashpoint"
+  },
+  {
+   "id": "jaime_reyes_mariduena",
+   "name": "Jaime Reyes",
+   "alias": "Blue Beetle",
+   "actor": "Xolo Maridueña",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "victoria_kord_sarandon",
+   "name": "Victoria Kord",
+   "alias": null,
+   "actor": "Susan Sarandon",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "jenny_kord_marquezine",
+   "name": "Jenny Kord",
+   "alias": null,
+   "actor": "Bruna Marquezine",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "conrad_carapax_trujillo",
+   "name": "Conrad Carapax",
+   "alias": "OMAC",
+   "actor": "Raoul Max Trujillo",
+   "alignment": "villain",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "rudy_reyes_lopez",
+   "name": "Rudy Reyes",
+   "alias": null,
+   "actor": "George Lopez",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "milagro_reyes_escobar",
+   "name": "Milagro Reyes",
+   "alias": null,
+   "actor": "Belissa Escobar",
+   "alignment": "hero",
+   "home_universe": "dceu"
+  },
+  {
+   "id": "bruce_wayne_keaton",
+   "name": "Bruce Wayne",
+   "alias": "Batman",
+   "actor": "Michael Keaton",
+   "alignment": "hero",
+   "home_universe": "e89"
+  },
+  {
+   "id": "bruce_wayne_clooney",
+   "name": "Bruce Wayne",
+   "alias": "Batman",
+   "actor": "George Clooney",
+   "alignment": "hero",
+   "home_universe": "e89"
+  },
+  {
+   "id": "bruce_wayne_west",
+   "name": "Bruce Wayne",
+   "alias": "Batman",
+   "actor": "Adam West",
+   "alignment": "hero",
+   "home_universe": "e66"
+  },
+  {
+   "id": "clark_kent_reeve",
+   "name": "Clark Kent",
+   "alias": "Superman",
+   "actor": "Christopher Reeve",
+   "alignment": "hero",
+   "home_universe": "e96"
+  },
+  {
+   "id": "kara_zorel_slater",
+   "name": "Kara Zor-El",
+   "alias": "Supergirl",
+   "actor": "Helen Slater",
+   "alignment": "hero",
+   "home_universe": "e96"
+  },
+  {
+   "id": "clark_kent_cage",
+   "name": "Clark Kent",
+   "alias": "Superman",
+   "actor": "Nicolas Cage",
+   "alignment": "hero",
+   "home_universe": null
+  },
+  {
+   "id": "joker_phoenix",
+   "name": "Arthur Fleck",
+   "alias": "Joker",
+   "actor": "Joaquin Phoenix",
+   "alignment": "villain",
+   "home_universe": "joker"
+  },
+  {
+   "id": "murray_franklin_de_niro",
+   "name": "Murray Franklin",
+   "alias": null,
+   "actor": "Robert De Niro",
+   "alignment": "hero",
+   "home_universe": "joker"
+  },
+  {
+   "id": "sophie_dumond_beetz",
+   "name": "Sophie Dumond",
+   "alias": null,
+   "actor": "Zazie Beetz",
+   "alignment": "hero",
+   "home_universe": "joker"
+  },
+  {
+   "id": "penny_fleck_conroy",
+   "name": "Penny Fleck",
+   "alias": null,
+   "actor": "Frances Conroy",
+   "alignment": "hero",
+   "home_universe": "joker"
+  },
+  {
+   "id": "thomas_wayne_cullen",
+   "name": "Thomas Wayne",
+   "alias": null,
+   "actor": "Brett Cullen",
+   "alignment": "hero",
+   "home_universe": "joker"
+  },
+  {
+   "id": "lee_quinzel_gaga",
+   "name": "Lee Quinzel",
+   "alias": "Harley Quinn",
+   "actor": "Lady Gaga",
+   "alignment": "antihero",
+   "home_universe": "joker"
+  },
+  {
+   "id": "harvey_dent_lawtey",
+   "name": "Harvey Dent",
+   "alias": null,
+   "actor": "Harry Lawtey",
+   "alignment": "hero",
+   "home_universe": "joker"
+  },
+  {
+   "id": "jackie_sullivan_gleeson",
+   "name": "Jackie Sullivan",
+   "alias": null,
+   "actor": "Brendan Gleeson",
+   "alignment": "villain",
+   "home_universe": "joker"
+  },
+  {
+   "id": "maryanne_stewart_keener",
+   "name": "Maryanne Stewart",
+   "alias": null,
+   "actor": "Catherine Keener",
+   "alignment": "hero",
+   "home_universe": "joker"
+  },
+  {
+   "id": "gary_puddles_gill",
+   "name": "Gary Puddles",
+   "alias": null,
+   "actor": "Leigh Gill",
+   "alignment": "hero",
+   "home_universe": "joker"
+  },
+  {
+   "id": "bruce_wayne_pattinson",
+   "name": "Bruce Wayne",
+   "alias": "Batman",
+   "actor": "Robert Pattinson",
+   "alignment": "hero",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "selina_kyle_kravitz",
+   "name": "Selina Kyle",
+   "alias": "Catwoman",
+   "actor": "Zoë Kravitz",
+   "alignment": "antihero",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "edward_nashton_dano",
+   "name": "Edward Nashton",
+   "alias": "Riddler",
+   "actor": "Paul Dano",
+   "alignment": "villain",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "penguin_farrell",
+   "name": "Oswald „Oz“ Cobb",
+   "alias": "Penguin",
+   "actor": "Colin Farrell",
+   "alignment": "villain",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "james_gordon_wright",
+   "name": "James Gordon",
+   "alias": null,
+   "actor": "Jeffrey Wright",
+   "alignment": "hero",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "alfred_pennyworth_serkis",
+   "name": "Alfred Pennyworth",
+   "alias": null,
+   "actor": "Andy Serkis",
+   "alignment": "hero",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "carmine_falcone_turturro",
+   "name": "Carmine Falcone",
+   "alias": null,
+   "actor": "John Turturro / Mark Strong",
+   "alignment": "villain",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "gil_colson_sarsgaard",
+   "name": "Gil Colson",
+   "alias": null,
+   "actor": "Peter Sarsgaard",
+   "alignment": "villain",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "bella_real_lawson",
+   "name": "Bella Reál",
+   "alias": null,
+   "actor": "Jayme Lawson",
+   "alignment": "hero",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "joker_keoghan",
+   "name": "Joker",
+   "alias": null,
+   "actor": "Barry Keoghan",
+   "alignment": "villain",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "sofia_falcone_milioti",
+   "name": "Sofia Falcone",
+   "alias": null,
+   "actor": "Cristin Milioti",
+   "alignment": "villain",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "victor_aguilar_feliz",
+   "name": "Victor Aguilar",
+   "alias": null,
+   "actor": "Rhenzy Feliz",
+   "alignment": "antihero",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "francis_cobb_oconnell",
+   "name": "Francis Cobb",
+   "alias": null,
+   "actor": "Deirdre O'Connell",
+   "alignment": "hero",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "salvatore_maroni_brown",
+   "name": "Salvatore Maroni",
+   "alias": null,
+   "actor": "Clancy Brown",
+   "alignment": "villain",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "nadia_maroni_aghdashloo",
+   "name": "Nadia Maroni",
+   "alias": null,
+   "actor": "Shohreh Aghdashloo",
+   "alignment": "villain",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "alberto_falcone_zegen",
+   "name": "Alberto Falcone",
+   "alias": null,
+   "actor": "Michael Zegen",
+   "alignment": "hero",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "eve_karlo_ejogo",
+   "name": "Eve Karlo",
+   "alias": null,
+   "actor": "Carmen Ejogo",
+   "alignment": "hero",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "julian_rush_rossi",
+   "name": "Julian Rush",
+   "alias": null,
+   "actor": "Theo Rossi",
+   "alignment": "villain",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "harvey_dent_stan",
+   "name": "Harvey Dent",
+   "alias": null,
+   "actor": "Sebastian Stan",
+   "alignment": "hero",
+   "home_universe": "reeves"
+  },
+  {
+   "id": "gilda_dent_johansson",
+   "name": "Gilda Dent",
+   "alias": null,
+   "actor": "Scarlett Johansson",
+   "alignment": "hero",
+   "home_universe": "reeves"
+  }
+ ],
+ "appearances": [
+  {
+   "character": "clark_kent_cavill",
+   "title": "man_of_steel",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "lois_lane_adams",
+   "title": "man_of_steel",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "general_zod_shannon",
+   "title": "man_of_steel",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "faora_ul_traue",
+   "title": "man_of_steel",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "jor_el_crowe",
+   "title": "man_of_steel",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "jonathan_kent_costner",
+   "title": "man_of_steel",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "martha_kent_lane",
+   "title": "man_of_steel",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "perry_white_fishburne",
+   "title": "man_of_steel",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "jonn_jonzz_lennix",
+   "title": "man_of_steel",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "bruce_wayne_affleck",
+   "title": "batman_v_superman",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "clark_kent_cavill",
+   "title": "batman_v_superman",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "lex_luthor_eisenberg",
+   "title": "batman_v_superman",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "lois_lane_adams",
+   "title": "batman_v_superman",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "diana_prince_gadot",
+   "title": "batman_v_superman",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "alfred_pennyworth_irons",
+   "title": "batman_v_superman",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "martha_kent_lane",
+   "title": "batman_v_superman",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "perry_white_fishburne",
+   "title": "batman_v_superman",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "doomsday_downes",
+   "title": "batman_v_superman",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "jonn_jonzz_lennix",
+   "title": "batman_v_superman",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "barry_allen_miller",
+   "title": "batman_v_superman",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "arthur_curry_momoa",
+   "title": "batman_v_superman",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "victor_stone_fisher",
+   "title": "batman_v_superman",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "jonathan_kent_costner",
+   "title": "batman_v_superman",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "floyd_lawton_smith",
+   "title": "suicide_squad_2016",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "harleen_quinzel_robbie",
+   "title": "suicide_squad_2016",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "amanda_waller_davis",
+   "title": "suicide_squad_2016",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "rick_flag_kinnaman",
+   "title": "suicide_squad_2016",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "june_moone_delevingne",
+   "title": "suicide_squad_2016",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "joker_leto",
+   "title": "suicide_squad_2016",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "digger_harkness_courtney",
+   "title": "suicide_squad_2016",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "chato_santana_hernandez",
+   "title": "suicide_squad_2016",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "waylon_jones_akinnuoye_agbaje",
+   "title": "suicide_squad_2016",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "tatsu_yamashiro_fukuhara",
+   "title": "suicide_squad_2016",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "bruce_wayne_affleck",
+   "title": "suicide_squad_2016",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "barry_allen_miller",
+   "title": "suicide_squad_2016",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "diana_prince_gadot",
+   "title": "wonder_woman_2017",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "steve_trevor_pine",
+   "title": "wonder_woman_2017",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "ares_thewlis",
+   "title": "wonder_woman_2017",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "hippolyta_nielsen",
+   "title": "wonder_woman_2017",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "antiope_wright",
+   "title": "wonder_woman_2017",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "erich_ludendorff_huston",
+   "title": "wonder_woman_2017",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "isabel_maru_anaya",
+   "title": "wonder_woman_2017",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "etta_candy_davis",
+   "title": "wonder_woman_2017",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "bruce_wayne_affleck",
+   "title": "justice_league_2017",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "diana_prince_gadot",
+   "title": "justice_league_2017",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "barry_allen_miller",
+   "title": "justice_league_2017",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "arthur_curry_momoa",
+   "title": "justice_league_2017",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "victor_stone_fisher",
+   "title": "justice_league_2017",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "clark_kent_cavill",
+   "title": "justice_league_2017",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "steppenwolf_hinds",
+   "title": "justice_league_2017",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "alfred_pennyworth_irons",
+   "title": "justice_league_2017",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "lois_lane_adams",
+   "title": "justice_league_2017",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "martha_kent_lane",
+   "title": "justice_league_2017",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "james_gordon_simmons",
+   "title": "justice_league_2017",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "mera_heard",
+   "title": "justice_league_2017",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "hippolyta_nielsen",
+   "title": "justice_league_2017",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "silas_stone_morton",
+   "title": "justice_league_2017",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "henry_allen_crudup",
+   "title": "justice_league_2017",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "lex_luthor_eisenberg",
+   "title": "justice_league_2017",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "slade_wilson_manganiello",
+   "title": "justice_league_2017",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "arthur_curry_momoa",
+   "title": "aquaman_2018",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "mera_heard",
+   "title": "aquaman_2018",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "orm_marius_wilson",
+   "title": "aquaman_2018",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "david_kane_abdul_mateen",
+   "title": "aquaman_2018",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "nuidis_vulko_dafoe",
+   "title": "aquaman_2018",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "atlanna_kidman",
+   "title": "aquaman_2018",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "thomas_curry_morrison",
+   "title": "aquaman_2018",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "nereus_lundgren",
+   "title": "aquaman_2018",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "stephen_shin_park",
+   "title": "aquaman_2018",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "billy_batson_levi",
+   "title": "shazam_2019",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "freddy_freeman_grazer",
+   "title": "shazam_2019",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "thaddeus_sivana_strong",
+   "title": "shazam_2019",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "wizard_shazam_hounsou",
+   "title": "shazam_2019",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "mary_bromfield_fulton",
+   "title": "shazam_2019",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "darla_dudley_herman",
+   "title": "shazam_2019",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "pedro_pena_armand",
+   "title": "shazam_2019",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "eugene_choi_chen",
+   "title": "shazam_2019",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "clark_kent_cavill",
+   "title": "shazam_2019",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "harleen_quinzel_robbie",
+   "title": "birds_of_prey_2020",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "dinah_lance_smollett",
+   "title": "birds_of_prey_2020",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "helena_bertinelli_winstead",
+   "title": "birds_of_prey_2020",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "renee_montoya_perez",
+   "title": "birds_of_prey_2020",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "cassandra_cain_basco",
+   "title": "birds_of_prey_2020",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "roman_sionis_mcgregor",
+   "title": "birds_of_prey_2020",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "victor_zsasz_messina",
+   "title": "birds_of_prey_2020",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "diana_prince_gadot",
+   "title": "wonder_woman_1984",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "steve_trevor_pine",
+   "title": "wonder_woman_1984",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "barbara_minerva_wiig",
+   "title": "wonder_woman_1984",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "maxwell_lord_pascal",
+   "title": "wonder_woman_1984",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "hippolyta_nielsen",
+   "title": "wonder_woman_1984",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "antiope_wright",
+   "title": "wonder_woman_1984",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "asteria_carter",
+   "title": "wonder_woman_1984",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "bruce_wayne_affleck",
+   "title": "zack_snyders_justice_league",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "diana_prince_gadot",
+   "title": "zack_snyders_justice_league",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "barry_allen_miller",
+   "title": "zack_snyders_justice_league",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "arthur_curry_momoa",
+   "title": "zack_snyders_justice_league",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "victor_stone_fisher",
+   "title": "zack_snyders_justice_league",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "clark_kent_cavill",
+   "title": "zack_snyders_justice_league",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "steppenwolf_hinds",
+   "title": "zack_snyders_justice_league",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "darkseid_porter",
+   "title": "zack_snyders_justice_league",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "desaad_guinness",
+   "title": "zack_snyders_justice_league",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "jonn_jonzz_lennix",
+   "title": "zack_snyders_justice_league",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "lois_lane_adams",
+   "title": "zack_snyders_justice_league",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "alfred_pennyworth_irons",
+   "title": "zack_snyders_justice_league",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "martha_kent_lane",
+   "title": "zack_snyders_justice_league",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "mera_heard",
+   "title": "zack_snyders_justice_league",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "silas_stone_morton",
+   "title": "zack_snyders_justice_league",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "iris_west_clemons",
+   "title": "zack_snyders_justice_league",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "lex_luthor_eisenberg",
+   "title": "zack_snyders_justice_league",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "slade_wilson_manganiello",
+   "title": "zack_snyders_justice_league",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "joker_leto",
+   "title": "zack_snyders_justice_league",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "robert_dubois_elba",
+   "title": "the_suicide_squad",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "harleen_quinzel_robbie",
+   "title": "the_suicide_squad",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "christopher_smith_cena",
+   "title": "the_suicide_squad",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "rick_flag_kinnaman",
+   "title": "the_suicide_squad",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "cleo_cazo_melchior",
+   "title": "the_suicide_squad",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "amanda_waller_davis",
+   "title": "the_suicide_squad",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "abner_krill_dastmalchian",
+   "title": "the_suicide_squad",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "nanaue_stallone",
+   "title": "the_suicide_squad",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "digger_harkness_courtney",
+   "title": "the_suicide_squad",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "gaius_grieves_capaldi",
+   "title": "the_suicide_squad",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "starro",
+   "title": "the_suicide_squad",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "john_economos_agee",
+   "title": "the_suicide_squad",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "emilia_harcourt_holland",
+   "title": "the_suicide_squad",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "christopher_smith_cena",
+   "title": "peacemaker_s1",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "leota_adebayo_brooks",
+   "title": "peacemaker_s1",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "emilia_harcourt_holland",
+   "title": "peacemaker_s1",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "john_economos_agee",
+   "title": "peacemaker_s1",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "adrian_chase_stroma",
+   "title": "peacemaker_s1",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "clemson_murn_iwuji",
+   "title": "peacemaker_s1",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "auggie_smith_patrick",
+   "title": "peacemaker_s1",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "amanda_waller_davis",
+   "title": "peacemaker_s1",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "arthur_curry_momoa",
+   "title": "peacemaker_s1",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "barry_allen_miller",
+   "title": "peacemaker_s1",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "teth_adam_johnson",
+   "title": "black_adam",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "carter_hall_hodge",
+   "title": "black_adam",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "kent_nelson_brosnan",
+   "title": "black_adam",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "adrianna_tomaz_shahi",
+   "title": "black_adam",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "maxine_hunkel_swindell",
+   "title": "black_adam",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "albert_rothstein_centineo",
+   "title": "black_adam",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "ishmael_gregor_kenzari",
+   "title": "black_adam",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "amanda_waller_davis",
+   "title": "black_adam",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "emilia_harcourt_holland",
+   "title": "black_adam",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "clark_kent_cavill",
+   "title": "black_adam",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "billy_batson_levi",
+   "title": "shazam_fury_of_the_gods",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "freddy_freeman_grazer",
+   "title": "shazam_fury_of_the_gods",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "hespera_mirren",
+   "title": "shazam_fury_of_the_gods",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "kalypso_liu",
+   "title": "shazam_fury_of_the_gods",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "anthea_zegler",
+   "title": "shazam_fury_of_the_gods",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "mary_bromfield_fulton",
+   "title": "shazam_fury_of_the_gods",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "darla_dudley_herman",
+   "title": "shazam_fury_of_the_gods",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "pedro_pena_armand",
+   "title": "shazam_fury_of_the_gods",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "eugene_choi_chen",
+   "title": "shazam_fury_of_the_gods",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "wizard_shazam_hounsou",
+   "title": "shazam_fury_of_the_gods",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "diana_prince_gadot",
+   "title": "shazam_fury_of_the_gods",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "emilia_harcourt_holland",
+   "title": "shazam_fury_of_the_gods",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "john_economos_agee",
+   "title": "shazam_fury_of_the_gods",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "barry_allen_miller",
+   "title": "flash_2023",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "bruce_wayne_keaton",
+   "title": "flash_2023",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "kara_zorel_calle",
+   "title": "flash_2023",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "general_zod_shannon",
+   "title": "flash_2023",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "faora_ul_traue",
+   "title": "flash_2023",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "bruce_wayne_affleck",
+   "title": "flash_2023",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "nora_allen_verdu",
+   "title": "flash_2023",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "henry_allen_crudup",
+   "title": "flash_2023",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "iris_west_clemons",
+   "title": "flash_2023",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "alfred_pennyworth_irons",
+   "title": "flash_2023",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "diana_prince_gadot",
+   "title": "flash_2023",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "arthur_curry_momoa",
+   "title": "flash_2023",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "bruce_wayne_clooney",
+   "title": "flash_2023",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "bruce_wayne_west",
+   "title": "flash_2023",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "clark_kent_reeve",
+   "title": "flash_2023",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "kara_zorel_slater",
+   "title": "flash_2023",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "clark_kent_cage",
+   "title": "flash_2023",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "jaime_reyes_mariduena",
+   "title": "blue_beetle",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "victoria_kord_sarandon",
+   "title": "blue_beetle",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "jenny_kord_marquezine",
+   "title": "blue_beetle",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "conrad_carapax_trujillo",
+   "title": "blue_beetle",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "rudy_reyes_lopez",
+   "title": "blue_beetle",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "milagro_reyes_escobar",
+   "title": "blue_beetle",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "arthur_curry_momoa",
+   "title": "aquaman_lost_kingdom",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "orm_marius_wilson",
+   "title": "aquaman_lost_kingdom",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "david_kane_abdul_mateen",
+   "title": "aquaman_lost_kingdom",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "mera_heard",
+   "title": "aquaman_lost_kingdom",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "atlanna_kidman",
+   "title": "aquaman_lost_kingdom",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "thomas_curry_morrison",
+   "title": "aquaman_lost_kingdom",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "nuidis_vulko_dafoe",
+   "title": "aquaman_lost_kingdom",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "stephen_shin_park",
+   "title": "aquaman_lost_kingdom",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "joker_phoenix",
+   "title": "joker_2019",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "murray_franklin_de_niro",
+   "title": "joker_2019",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "sophie_dumond_beetz",
+   "title": "joker_2019",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "penny_fleck_conroy",
+   "title": "joker_2019",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "thomas_wayne_cullen",
+   "title": "joker_2019",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "gary_puddles_gill",
+   "title": "joker_2019",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "joker_phoenix",
+   "title": "joker_folie_a_deux",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "lee_quinzel_gaga",
+   "title": "joker_folie_a_deux",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "jackie_sullivan_gleeson",
+   "title": "joker_folie_a_deux",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "maryanne_stewart_keener",
+   "title": "joker_folie_a_deux",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "harvey_dent_lawtey",
+   "title": "joker_folie_a_deux",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "sophie_dumond_beetz",
+   "title": "joker_folie_a_deux",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "gary_puddles_gill",
+   "title": "joker_folie_a_deux",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "bruce_wayne_pattinson",
+   "title": "the_batman_2022",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "selina_kyle_kravitz",
+   "title": "the_batman_2022",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "edward_nashton_dano",
+   "title": "the_batman_2022",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "james_gordon_wright",
+   "title": "the_batman_2022",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "penguin_farrell",
+   "title": "the_batman_2022",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "alfred_pennyworth_serkis",
+   "title": "the_batman_2022",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "carmine_falcone_turturro",
+   "title": "the_batman_2022",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "gil_colson_sarsgaard",
+   "title": "the_batman_2022",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "bella_real_lawson",
+   "title": "the_batman_2022",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "joker_keoghan",
+   "title": "the_batman_2022",
+   "role": "cameo",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "penguin_farrell",
+   "title": "the_penguin",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "sofia_falcone_milioti",
+   "title": "the_penguin",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "victor_aguilar_feliz",
+   "title": "the_penguin",
+   "role": "lead",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "francis_cobb_oconnell",
+   "title": "the_penguin",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "salvatore_maroni_brown",
+   "title": "the_penguin",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "nadia_maroni_aghdashloo",
+   "title": "the_penguin",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "alberto_falcone_zegen",
+   "title": "the_penguin",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "eve_karlo_ejogo",
+   "title": "the_penguin",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "julian_rush_rossi",
+   "title": "the_penguin",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "carmine_falcone_turturro",
+   "title": "the_penguin",
+   "role": "supporting",
+   "certainty": "confirmed"
+  },
+  {
+   "character": "bruce_wayne_pattinson",
+   "title": "the_batman_part_ii",
+   "role": "lead",
+   "certainty": "announced"
+  },
+  {
+   "character": "harvey_dent_stan",
+   "title": "the_batman_part_ii",
+   "role": "lead",
+   "certainty": "announced"
+  },
+  {
+   "character": "gilda_dent_johansson",
+   "title": "the_batman_part_ii",
+   "role": "supporting",
+   "certainty": "announced"
+  },
+  {
+   "character": "penguin_farrell",
+   "title": "the_batman_part_ii",
+   "role": "supporting",
+   "certainty": "announced"
+  },
+  {
+   "character": "james_gordon_wright",
+   "title": "the_batman_part_ii",
+   "role": "supporting",
+   "certainty": "announced"
+  },
+  {
+   "character": "alfred_pennyworth_serkis",
+   "title": "the_batman_part_ii",
+   "role": "supporting",
+   "certainty": "announced"
+  },
+  {
+   "character": "bella_real_lawson",
+   "title": "the_batman_part_ii",
+   "role": "supporting",
+   "certainty": "announced"
+  },
+  {
+   "character": "nuidis_vulko_dafoe",
+   "title": "zack_snyders_justice_league",
+   "role": "cameo",
+   "certainty": "confirmed"
+  }
+ ],
+ "relation_name_map": {
+  "Superman": "clark_kent_cavill",
+  "Lois Lane": "lois_lane_adams",
+  "Amanda Waller": "amanda_waller_davis",
+  "Bruce Wayne": "bruce_wayne_affleck",
+  "Diana Prince": "diana_prince_gadot",
+  "Arthur Curry": "arthur_curry_momoa",
+  "Barry Allen (Ezra Miller)": "barry_allen_miller",
+  "Harley Quinn": "harleen_quinzel_robbie",
+  "Steve Trevor": "steve_trevor_pine",
+  "Rick Flag": "rick_flag_kinnaman",
+  "Captain Boomerang": "digger_harkness_courtney",
+  "Aquaman": "arthur_curry_momoa",
+  "The Flash": "barry_allen_miller",
+  "Peacemaker": "christopher_smith_cena",
+  "John Economos": "john_economos_agee",
+  "Emilia Harcourt": "emilia_harcourt_holland",
+  "Billy Batson": "billy_batson_levi",
+  "Shazam-Familie": [
+   "billy_batson_levi",
+   "freddy_freeman_grazer",
+   "mary_bromfield_fulton",
+   "darla_dudley_herman",
+   "pedro_pena_armand",
+   "eugene_choi_chen"
+  ],
+  "Batman (West)": "bruce_wayne_west",
+  "Superman (Reeve)": "clark_kent_reeve",
+  "Supergirl (Slater)": "kara_zorel_slater",
+  "Bruce Wayne (Keaton)": "bruce_wayne_keaton",
+  "Bruce Wayne (Clooney)": "bruce_wayne_clooney",
+  "General Zod": "general_zod_shannon",
+  "Barry Allen": "barry_allen_miller",
+  "Orm": "orm_marius_wilson",
+  "Black Manta": "david_kane_abdul_mateen",
+  "Oz Cobb": "penguin_farrell",
+  "Arthur Fleck": "joker_phoenix",
+  "Rick Flag Sr.": "rick_flag_sr_grillo",
+  "Vigilante": "adrian_chase_stroma",
+  "Leota Adebayo": "leota_adebayo_brooks",
+  "Joker (Jared Leto)": "joker_leto"
+ }
+}

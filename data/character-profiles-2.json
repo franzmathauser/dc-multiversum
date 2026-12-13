@@ -1,0 +1,542 @@
+{
+  "john_constantine_ryan": {
+    "abilities": "Exorzist, Okkultist und Meister der Magie, der Dämonen mit Zaubersprüchen, Ritualen und einem Netzwerk zwielichtiger Kontakte bekämpft.",
+    "weaknesses": "Kein Übermensch; seine Seele ist verdammt, und Zynismus und Selbstüberschätzung bringen oft andere in Gefahr.",
+    "confidence": "high",
+    "source": null
+  },
+  "zed_martin_celaya": {
+    "abilities": "Hellseherin mit Visionen, die sie zu übernatürlichen Gefahren und Menschen in Not führen; zeichnet ihre Eingebungen als Bilder.",
+    "weaknesses": "Die Visionen kommen unkontrolliert und überwältigen sie körperlich.",
+    "confidence": "high",
+    "source": null
+  },
+  "chas_chandler_halford": {
+    "abilities": "Johns treuer Freund und Fahrer, robust und kampferprobt; übersteht Situationen, die andere nicht überleben würden.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "manny_perrineau": {
+    "abilities": "Engel, der über John wacht, ihm Hinweise gibt und unsichtbar für andere erscheinen kann.",
+    "weaknesses": "Darf nach himmlischen Regeln kaum direkt eingreifen.",
+    "confidence": "high",
+    "source": null
+  },
+  "papa_midnite_shaw": {
+    "abilities": "Mächtiger Voodoo-Priester und Unterweltboss in New Orleans, der Geister beschwört und Flüche wirkt.",
+    "weaknesses": "Verfolgt eigene Interessen und ist nur ein unzuverlässiger Verbündeter.",
+    "confidence": "high",
+    "source": null
+  },
+  "jim_corrigan_scanlan": {
+    "abilities": "Polizeidetektiv in New Orleans mit gutem Instinkt, der bei seinen Ermittlungen auf übernatürliche Fälle stößt.",
+    "weaknesses": "Ohne magische Kräfte; dem Übernatürlichen ist er kaum gewachsen.",
+    "confidence": "medium",
+    "source": null
+  },
+  "liv_aberdine_griffiths": {
+    "abilities": "Junge Frau mit dem Talent, Geister und übernatürliche Kräfte wahrzunehmen; kann mit einer Karte magische Aktivität aufspüren.",
+    "weaknesses": "Unerfahren und Ziel von Dämonen.",
+    "confidence": "medium",
+    "source": null
+  },
+  "jonn_jonzz_harewood": {
+    "abilities": "Marsianer mit Gestaltwandlung, Telepathie, Flug, Superkraft und der Fähigkeit, durch Wände zu gleiten; leitet zeitweise die DEO.",
+    "weaknesses": "Feuer ist seine große Schwäche.",
+    "confidence": "high",
+    "source": null
+  },
+  "cat_grant_flockhart": {
+    "abilities": "Medienmogulin und Gründerin von CatCo, scharfzüngig, einflussreich und mit Gespür für Schlagzeilen.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "james_olsen_brooks": {
+    "abilities": "Preisgekrönter Fotograf und Journalist; kämpft als Guardian mit Rüstung und Schild, die Winn für ihn gebaut hat.",
+    "weaknesses": "Ohne Rüstung ein normaler Mensch.",
+    "confidence": "high",
+    "source": null
+  },
+  "winn_schott_jordan": {
+    "abilities": "Brillanter Hacker und Ingenieur, der für Supergirl und die DEO Technik, Anzüge und Software entwickelt.",
+    "weaknesses": "Kein Kämpfer.",
+    "confidence": "high",
+    "source": null
+  },
+  "astra_inze_benanti": {
+    "abilities": "Kryptonische Generalin, Karas Tante; unter der gelben Sonne mit Kryptonier-Kräften wie Superstärke, Flug und Hitzeblick.",
+    "weaknesses": "Kryptonit und Waffen, die gezielt gegen Kryptonier gebaut sind.",
+    "confidence": "high",
+    "source": null
+  },
+  "non_vance": {
+    "abilities": "Kryptonischer Kommandant mit Superstärke, Flug und Hitzeblick unter der gelben Sonne.",
+    "weaknesses": "Verwundbar durch Kryptonit.",
+    "confidence": "high",
+    "source": null
+  },
+  "maxwell_lord_facinelli": {
+    "abilities": "Genialer Tech-Milliardär und Erfinder, der mit Ressourcen und Experimenten eigene Wege gegen Aliens geht.",
+    "weaknesses": "Keine Kräfte; misstraut Supergirl und handelt eigenmächtig.",
+    "confidence": "high",
+    "source": null
+  },
+  "mon_el_wood": {
+    "abilities": "Daxamit mit Kräften ähnlich denen der Kryptonier: Superstärke, Schnelligkeit, Flug und Unverwundbarkeit.",
+    "weaknesses": "Blei ist für ihn giftig; anfangs ein verwöhnter Prinz ohne Verantwortungsgefühl.",
+    "confidence": "high",
+    "source": null
+  },
+  "lena_luthor_mcgrath": {
+    "abilities": "Hochbegabte Wissenschaftlerin und CEO von L-Corp, die bahnbrechende Technik entwickelt.",
+    "weaknesses": "Keine Kräfte; der Ruf ihrer Familie verfolgt sie.",
+    "confidence": "high",
+    "source": null
+  },
+  "lillian_luthor_strong": {
+    "abilities": "Kühle Strategin und Anführerin der Anti-Alien-Organisation Cadmus mit Zugriff auf Waffen und Wissenschaftler.",
+    "weaknesses": "Keine Kräfte; getrieben von Hass auf Aliens.",
+    "confidence": "high",
+    "source": null
+  },
+  "rhea_hatcher": {
+    "abilities": "Königin von Daxam mit daxamitischen Kräften wie Superstärke und Flug; skrupellose Herrscherin mit eigener Flotte.",
+    "weaknesses": "Blei ist für sie giftig.",
+    "confidence": "high",
+    "source": null
+  },
+  "maggie_sawyer_lima": {
+    "abilities": "Detective der National City Police in der Abteilung für Alien-Verbrechen, erfahrene Ermittlerin und Schützin.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "samantha_arias_annable": {
+    "abilities": "Alleinerziehende Mutter und Managerin bei L-Corp; als Reign eine Weltenzerstörerin mit Kräften ähnlich denen der Kryptonier.",
+    "weaknesses": "Weiß zunächst nichts von ihrer zweiten Identität.",
+    "confidence": "high",
+    "source": null
+  },
+  "querl_dox_rath": {
+    "abilities": "Coluaner aus dem 31. Jahrhundert mit überragendem Intellekt; nutzt ein Hologramm, um menschlich auszusehen, und baut fortschrittliche Technik.",
+    "weaknesses": "Sozial unbeholfen.",
+    "confidence": "high",
+    "source": null
+  },
+  "imra_ardeen_jackson": {
+    "abilities": "Mitglied der Legion der Superhelden aus dem 31. Jahrhundert mit telekinetischen Kräften; erfahrene Kämpferin.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": "https://www.dc.com/blog/2017/09/25/breaking-news-saturn-girl-comes-to-the-c-ws-supergirl"
+  },
+  "morgan_edge_pasdar": {
+    "abilities": "Skrupelloser Immobilien- und Medienunternehmer, der mit Geld, Einfluss und Intrigen arbeitet.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "nia_nal_maines": {
+    "abilities": "Naltorianerin mit prophetischen Träumen; als Dreamer kann sie Energiestrahlen erzeugen und in Träume eindringen.",
+    "weaknesses": "Ihre Kräfte sind anfangs schwer zu kontrollieren.",
+    "confidence": "high",
+    "source": null
+  },
+  "ben_lockwood_witwer": {
+    "abilities": "Charismatischer Geschichtsprofessor, der als Agent Liberty eine maskierte Anti-Alien-Bewegung anführt und Menschen mobilisiert.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "manchester_black_ajala": {
+    "abilities": "Britischer Vigilant, versierter Kämpfer und Stratege, der aus Rache auch mit Verbrechern paktiert und außerirdische Artefakte einsetzt.",
+    "weaknesses": "Von Rachedurst getrieben.",
+    "confidence": "medium",
+    "source": "https://villains.fandom.com/wiki/Manchester_Black_(Arrowverse)"
+  },
+  "red_daughter_benoist": {
+    "abilities": "In Kaznia ausgebildete Soldatin, die Supergirl aufs Haar gleicht und dieselben Kräfte besitzt: Superstärke, Flug und Hitzeblick.",
+    "weaknesses": "Kryptonit; leicht zu manipulieren.",
+    "confidence": "medium",
+    "source": null
+  },
+  "kelly_olsen_tesfai": {
+    "abilities": "Psychologin und Ex-Soldatin, Schwester von James Olsen; kämpft später als Guardian in Rüstung.",
+    "weaknesses": "Ohne Rüstung keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "andrea_rojas_gonzalo": {
+    "abilities": "CEO von Obsidian North, Pionierin für virtuelle Realität; erhält Schattenkräfte, mit denen sie sich durch Dunkelheit teleportieren kann.",
+    "weaknesses": "Lässt sich von ihrem Ehrgeiz in Abhängigkeiten treiben.",
+    "confidence": "medium",
+    "source": null
+  },
+  "william_dey_nair": {
+    "abilities": "Investigativer Journalist bei CatCo mit Hartnäckigkeit und guten Quellen.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "rama_khan_pileggi": {
+    "abilities": "Uralter Anführer bei Leviathan mit Macht über Erde und Gestein, kann Erdbeben auslösen.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "gamemnae_buono": {
+    "abilities": "Uralte, mächtige Gründerin von Leviathan mit elementaren Kräften und dem Talent, Menschen zu manipulieren.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "nyxly_sergeant": {
+    "abilities": "Prinzessin aus der Fünften Dimension mit Magie; sammelt mächtige Artefakte, um ihre Kräfte zu steigern.",
+    "weaknesses": "Ohne ihre Magie verwundbar; von Rachsucht getrieben.",
+    "confidence": "medium",
+    "source": null
+  },
+  "zor_el_behr": {
+    "abilities": "Kryptonischer Wissenschaftler und Karas Vater; unter der gelben Sonne mit Kryptonier-Kräften.",
+    "weaknesses": "Kryptonit.",
+    "confidence": "medium",
+    "source": null
+  },
+  "clark_kent_welling": {
+    "abilities": "Kryptonier, der als Jugendlicher nach und nach Superkräfte entwickelt: Superstärke, Supergeschwindigkeit, Röntgen- und Hitzeblick.",
+    "weaknesses": "Grünes Kryptonit schwächt ihn, rotes verändert sein Verhalten.",
+    "confidence": "high",
+    "source": null
+  },
+  "lois_lane_durance": {
+    "abilities": "Unerschrockene, hartnäckige Reporterin beim Daily Planet, die keiner Story aus dem Weg geht.",
+    "weaknesses": "Keine Kräfte; begibt sich oft leichtsinnig in Gefahr.",
+    "confidence": "high",
+    "source": null
+  },
+  "bruce_wayne_conroy": {
+    "abilities": "Gealterter, verbitterter Bruce Wayne einer anderen Erde, der einen Exoskelett-Anzug trägt.",
+    "weaknesses": "Ohne Anzug körperlich geschwächt.",
+    "confidence": "medium",
+    "source": null
+  },
+  "dick_grayson_ward": {
+    "abilities": "Batmans Partner Robin: Akrobat und Faustkämpfer mit Utility-Gürtel und Gadgets.",
+    "weaknesses": "Ungestüm und ohne Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "alexander_knox_wuhl": {
+    "abilities": "Reporter beim Gotham Globe, der hartnäckig dem Phantom Batman nachjagt.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "hank_hall_ritchson": {
+    "abilities": "Kampfstarker Vigilant Hawk, dessen Brutalität und Wut ihn im Faustkampf gefährlich machen.",
+    "weaknesses": "Kein Übermensch; kämpft mit Schmerzmitteln und alten Verletzungen.",
+    "confidence": "high",
+    "source": null
+  },
+  "dawn_granger_kelly": {
+    "abilities": "Als Dove eine agile Kämpferin und Akrobatin, die mit Hawk ein Team bildet.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "jason_todd_walters": {
+    "abilities": "Von Batman ausgebildeter Robin mit Kampfkunst und Gadgets; später als Red Hood unterwegs.",
+    "weaknesses": "Impulsiv und zornig.",
+    "confidence": "high",
+    "source": null
+  },
+  "dick_grayson_thwaites": {
+    "abilities": "Von Batman ausgebildeter Kämpfer und Detektiv, erst Robin, später Nightwing; führt die Titans an.",
+    "weaknesses": "Keine Kräfte; ringt mit seiner gewalttätigen Vergangenheit.",
+    "confidence": "high",
+    "source": null
+  },
+  "rachel_roth_croft": {
+    "abilities": "Junges Mädchen mit dunklen, dämonischen Kräften wie Empathie, Teleportation und zerstörerischer Energie.",
+    "weaknesses": "Ihre Kräfte sind schwer zu kontrollieren und brechen bei starken Gefühlen hervor.",
+    "confidence": "high",
+    "source": null
+  },
+  "cliff_steele_fraser": {
+    "abilities": "Ehemaliger Rennfahrer, dessen Gehirn in einem Roboterkörper steckt: enorme Kraft und Widerstandsfähigkeit.",
+    "weaknesses": "Fühlt keine Berührung; unbeholfen und jähzornig.",
+    "confidence": "high",
+    "source": null
+  },
+  "kay_challis_guerrero": {
+    "abilities": "Hat 64 Persönlichkeiten, von denen viele eine eigene Superkraft besitzen.",
+    "weaknesses": "Die Persönlichkeiten übernehmen unkontrolliert die Kontrolle.",
+    "confidence": "high",
+    "source": null
+  },
+  "rita_farr_bowlby": {
+    "abilities": "Ehemaliger Filmstar, deren Körper sich dehnen und verformen kann.",
+    "weaknesses": "Ihr Körper zerfließt anfangs bei Stress unkontrolliert.",
+    "confidence": "high",
+    "source": null
+  },
+  "victor_stone_wade": {
+    "abilities": "Cyborg, dessen Körper durch Kybernetik Stärke, Waffen und Zugang zu Computersystemen erhält.",
+    "weaknesses": "Abhängig von der Technik in seinem Körper.",
+    "confidence": "high",
+    "source": null
+  },
+  "larry_trainor_bomer": {
+    "abilities": "Ehemaliger Testpilot, in dem ein Wesen aus negativer Energie lebt, das fliegen und Energie freisetzen kann.",
+    "weaknesses": "Strahlt gefährliche Energie ab und muss sich in Bandagen hüllen.",
+    "confidence": "high",
+    "source": null
+  },
+  "swamp_thing_mears": {
+    "abilities": "Pflanzenwesen mit Verbindung zum Grün: kontrolliert Pflanzen, regeneriert sich und kann durch Vegetation reisen.",
+    "weaknesses": "Starkes Feuer schadet ihm.",
+    "confidence": "high",
+    "source": null
+  },
+  "courtney_whitmore_bassinger": {
+    "abilities": "Teenagerin, die als Stargirl den Kosmischen Stab führt: Flug, Energiestrahlen und Schutzschilde.",
+    "weaknesses": "Ohne den Stab keine Kräfte; unerfahren und draufgängerisch.",
+    "confidence": "high",
+    "source": null
+  },
+  "yolanda_montez_monreal": {
+    "abilities": "Als Wildcat in einem Anzug unterwegs, der Beweglichkeit und Krallen bietet; gute Boxerin.",
+    "weaknesses": "Keine echten Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "beth_chapel_washington": {
+    "abilities": "Als Dr. Mid-Nite mit einer Hightech-Brille samt KI-Assistent ausgestattet, die Nachtsicht und medizinisches Wissen liefert.",
+    "weaknesses": "Ohne Brille eine normale Schülerin.",
+    "confidence": "high",
+    "source": null
+  },
+  "rick_tyler_gellman": {
+    "abilities": "Als Hourman verleiht ihm ein Stundenglas für eine Stunde Superstärke und Widerstandskraft.",
+    "weaknesses": "Die Kräfte halten nur eine Stunde; jähzornig.",
+    "confidence": "high",
+    "source": null
+  },
+  "rip_hunter_darvill": {
+    "abilities": "Ehemaliger Time Master, der das Zeitschiff Waverider kommandiert und die Geschichte kennt wie kein anderer.",
+    "weaknesses": "Kein Übermensch.",
+    "confidence": "high",
+    "source": null
+  },
+  "jefferson_jackson_drameh": {
+    "abilities": "Teil des Firestorm-Duos: kann fliegen, Feuerstöße schleudern und Materie umwandeln.",
+    "weaknesses": "Braucht seinen Partner zur Verschmelzung.",
+    "confidence": "high",
+    "source": null
+  },
+  "nate_heywood_zano": {
+    "abilities": "Historiker, der durch ein Serum seine Haut in Stahl verwandeln kann und so unverwundbar und stark wird.",
+    "weaknesses": "Ohne Verwandlung ein normaler Mensch.",
+    "confidence": "high",
+    "source": null
+  },
+  "amaya_jiwe_richardson_sellers": {
+    "abilities": "Trägerin des Anansi-Totems, das ihr die Fähigkeiten von Tieren verleiht; erfahrene Kämpferin der Justice Society.",
+    "weaknesses": "Die Totemkräfte können außer Kontrolle geraten.",
+    "confidence": "high",
+    "source": null
+  },
+  "zari_tomaz_ashe": {
+    "abilities": "Hackerin aus einer dystopischen Zukunft, die mit einem Totem die Luft kontrolliert; in anderer Zeitlinie eine Influencerin.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "ava_sharpe_macallan": {
+    "abilities": "Direktorin des Time Bureau, durchsetzungsstarke Agentin und Kämpferin.",
+    "weaknesses": "Keine Kräfte; sehr regelversessen.",
+    "confidence": "high",
+    "source": null
+  },
+  "nora_darhk_ford": {
+    "abilities": "Tochter Damien Darhks mit dunkler Magie, die sie für Telekinese und Zauber nutzt.",
+    "weaknesses": "Ihre Magie ist mit gefährlichen Mächten verbunden.",
+    "confidence": "high",
+    "source": null
+  },
+  "mallus": {
+    "abilities": "Uralter Zeitdämon, der aus einem Gefängnis heraus Menschen beeinflusst und besitzt.",
+    "weaknesses": "Kann ohne Wirt kaum direkt handeln.",
+    "confidence": "medium",
+    "source": null
+  },
+  "gary_green_tsekhman": {
+    "abilities": "Agent beim Time Bureau, loyal und hilfsbereit, aber eher Bürokrat als Kämpfer.",
+    "weaknesses": "Tollpatschig.",
+    "confidence": "medium",
+    "source": null
+  },
+  "charlie_richardson_sellers": {
+    "abilities": "Gestaltwandlerin, die das Aussehen anderer Menschen annehmen kann; selbstbewusst und rebellisch.",
+    "weaknesses": "Ist anfangs auf ein einziges Aussehen festgelegt.",
+    "confidence": "medium",
+    "source": null
+  },
+  "mona_wu_young": {
+    "abilities": "Begeisterte Fantasy-Fanin beim Time Bureau; verwandelt sich als Wolfie in eine wolfsartige Kreatur mit großer Kraft.",
+    "weaknesses": "Die Verwandlung ist an starke Gefühle gekoppelt und schwer kontrollierbar.",
+    "confidence": "medium",
+    "source": null
+  },
+  "neron_cocquerel": {
+    "abilities": "Mächtiger Dämon, der Menschen besitzt und Magie aus der Hölle wirkt.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "hank_heywood_wilson": {
+    "abilities": "Nates Vater, einflussreicher Regierungsbeamter mit Kontakten und Ressourcen.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "medium",
+    "source": null
+  },
+  "astra_logue_swann": {
+    "abilities": "Als Kind in die Hölle verbannt; mächtige dunkle Magierin mit Zaubern und Kontrolle über Seelen.",
+    "weaknesses": "Getrieben von Wut auf John Constantine.",
+    "confidence": "medium",
+    "source": null
+  },
+  "behrad_tarazi_sobhian": {
+    "abilities": "Lässiger Legends-Neuzugang, der mit einem Totem die Luft kontrolliert.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "esperanza_cruz_chavez": {
+    "abilities": "Alien-Expertin und Überlebenskünstlerin, die durch ein Implantat mit Außerirdischen kommunizieren kann.",
+    "weaknesses": "Misstrauisch und eigenbrötlerisch.",
+    "confidence": "medium",
+    "source": null
+  },
+  "bishop_barsoumian": {
+    "abilities": "Exzentrischer Wissenschaftler aus der Zukunft, der Klone und Hightech einsetzt und mit Außerirdischen experimentiert.",
+    "weaknesses": "Keine Kräfte; ein Narzisst.",
+    "confidence": "medium",
+    "source": null
+  },
+  "gideon_pemberton": {
+    "abilities": "Die künstliche Intelligenz der Waverider: steuert das Schiff, berechnet Zeitlinien und versorgt Verletzte.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "gwyn_davies_ryan": {
+    "abilities": "Walisischer Wissenschaftler und Weltkriegsveteran, der in den 1920er Jahren eine Zeitmaschine baut.",
+    "weaknesses": "Traumatisiert vom Krieg.",
+    "confidence": "medium",
+    "source": null
+  },
+  "anissa_pierce_williams": {
+    "abilities": "Als Thunder kann sie ihre Körperdichte erhöhen: Superstärke, Widerstandskraft und Schockwellen durch Stampfen.",
+    "weaknesses": "Muss für ihre Kräfte die Luft anhalten.",
+    "confidence": "high",
+    "source": null
+  },
+  "jennifer_pierce_mcclain": {
+    "abilities": "Als Lightning erzeugt und absorbiert sie Elektrizität und kann fliegen.",
+    "weaknesses": "Ihre Kräfte sind anfangs instabil.",
+    "confidence": "high",
+    "source": null
+  },
+  "lynn_stewart_adams": {
+    "abilities": "Neurowissenschaftlerin, die Metamenschen erforscht und medizinisch versorgt.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "peter_gambi_remar": {
+    "abilities": "Schneider und Ex-Agent, der als Techniker Black Lightnings Anzug baut und Überwachung betreibt.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "tobias_whale_jones": {
+    "abilities": "Rücksichtsloser Gangsterboss von Freeland, gerissen, brutal und mit weitreichendem Netzwerk.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "lala_catlett": {
+    "abilities": "Gangsterboss der 100 in Freeland, skrupellos und gewaltbereit.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "khalil_payne_calloway": {
+    "abilities": "Ehemaliger Läufer mit Wirbelsäulenimplantat, das ihn stark und kampfstark macht; als Painkiller kann er Gegner mit Giftpfeilen und Berührung lähmen.",
+    "weaknesses": "Das Implantat kann von anderen kontrolliert werden.",
+    "confidence": "medium",
+    "source": null
+  },
+  "martin_proctor_henry": {
+    "abilities": "Hochrangiger ASA-Agent, der geheime Experimente an Metamenschen leitet.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "lady_eve_scott": {
+    "abilities": "Einflussreiche Unterweltfigur in Freeland, die Geschäfte über ein Bestattungsinstitut abwickelt.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "medium",
+    "source": null
+  },
+  "grace_choi_thuy": {
+    "abilities": "Gestaltwandlerin, die tierische und andere Gestalten annehmen kann.",
+    "weaknesses": "Ihre Verwandlungen sind schwer zu kontrollieren.",
+    "confidence": "medium",
+    "source": null
+  },
+  "percy_odell_duke": {
+    "abilities": "Hochrangiger ASA-Agent und Manipulator, der Freeland kontrolliert.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "medium",
+    "source": null
+  },
+  "gravedigger_brady": {
+    "abilities": "Metamensch aus dem Zweiten Weltkrieg mit Superstärke, Telepathie und der Fähigkeit, Hitze zu erzeugen; altert kaum.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": "https://en.wikipedia.org/wiki/List_of_Black_Lightning_characters"
+  },
+  "beth_kane_skarsten": {
+    "abilities": "Als Alice gerissene, unberechenbare Anführerin der Wonderland-Gang, geschickt mit Messern und Täuschung.",
+    "weaknesses": "Keine Kräfte; emotional unberechenbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "luke_fox_johnson": {
+    "abilities": "Technikgenie, das die Ausrüstung der Wayne Enterprises betreut; kämpft später als Batwing in Rüstung.",
+    "weaknesses": "Ohne Rüstung kein Kämpfer.",
+    "confidence": "high",
+    "source": null
+  },
+  "mary_hamilton_kang": {
+    "abilities": "Medizinstudentin, die eine geheime Klinik betreibt und Verletzte versorgt.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "jacob_kane_scott": {
+    "abilities": "Leiter der privaten Sicherheitsfirma Crows, Ex-Soldat und Taktiker.",
+    "weaknesses": "Keine Kräfte; misstraut Vigilanten.",
+    "confidence": "high",
+    "source": null
+  },
+  "sophie_moore_tandy": {
+    "abilities": "Agentin der Crows mit militärischer Ausbildung und Kampferfahrung.",
+    "weaknesses": "Keine Kräfte.",
+    "confidence": "high",
+    "source": null
+  }
+}

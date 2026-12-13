@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="DC Multiversum: Watch-Zeitleiste für DC-Filme und -Serien mit allen Erden, Crossovern und Pflicht-Vorgängern. Inoffizielles Fanprojekt." />
+    <meta name="theme-color" content="#070a12" />
+    <title>DC Multiversum</title>
+    <link rel="icon" type="image/svg+xml" href="/dc-multiversum/favicon.svg" />
+    <link rel="apple-touch-icon" href="/dc-multiversum/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/dc-multiversum/manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="DC Multiversum" />
+  </head>
+  <body>
+    <a class="skip-link" href="#view">Zum Inhalt springen</a>
+    <header class="topbar">
+      <a class="brand" href="#/"><span class="accent">DC</span> Multiversum</a>
+      <nav class="menu" aria-label="Ansichten">
+        <a href="#/" data-nav="timeline">Zeitleiste</a>
+        <a href="#/figuren" data-nav="figuren">Figuren</a>
+      </nav>
+      <label class="search"><span class="sr-only">Titel suchen</span>
+        <input id="search" type="search" placeholder="Titel suchen …" autocomplete="off" aria-keyshortcuts="/" />
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      </label>
+      <button class="btn filter-btn" data-action="open-filters" aria-label="Filter öffnen">Filter</button>
+    </header>
+    <main id="view" tabindex="-1"></main>
+    <div id="overlay"></div>
+    <footer class="footer">
+      <p>Inoffizielles Fanprojekt. Nicht mit DC, Warner Bros. oder Warner Bros. Discovery verbunden. Daten: eigene Recherche.</p>
+      <p>Filmplakate: <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB</a>. Dieses Produkt nutzt TMDB-Daten, ist aber nicht von TMDB unterstützt oder zertifiziert.</p>
+      <p>Figurbilder: Fandom-Fanwikis, © der jeweiligen Rechteinhaber.</p>
+    </footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

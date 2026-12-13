@@ -1,0 +1,542 @@
+{
+  "oliver_queen_amell": {
+    "abilities": "Meisterhafter Bogenschütze mit Trickpfeilen, auf einer fernen Insel zum harten Nahkämpfer geworden; jagt als maskierter Vigilant Kriminelle in Starling City.",
+    "weaknesses": "Ohne Superkräfte und oft verschlossen; trägt seine Kämpfe am liebsten allein aus.",
+    "confidence": "high",
+    "source": null
+  },
+  "john_diggle_ramsey": {
+    "abilities": "Ehemaliger Elitesoldat und Bodyguard, erfahren mit Schusswaffen und im Nahkampf; Olivers wichtigster Partner und moralischer Kompass.",
+    "weaknesses": "Ohne Superkräfte und durch seine Familie verwundbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "felicity_smoak_rickards": {
+    "abilities": "Brillante IT-Expertin und Hackerin, die das Team von der Basis aus mit Informationen, Überwachung und Technik versorgt.",
+    "weaknesses": "Keine Kampfausbildung; im Einsatz vor Ort schutzbedürftig.",
+    "confidence": "high",
+    "source": null
+  },
+  "laurel_lance_cassidy": {
+    "abilities": "Engagierte Anwältin, die später als Black Canary mit Kampftraining und einem Schall-Gerät (Canary Cry) Verbrecher bekämpft.",
+    "weaknesses": "Ohne Superkräfte; anfangs wenig kampferfahren und von persönlichen Krisen belastet.",
+    "confidence": "high",
+    "source": null
+  },
+  "black_siren_cassidy": {
+    "abilities": "Metawesen von Erde-2 mit einem zerstörerischen Ultraschallschrei; zudem eine erfahrene Kämpferin.",
+    "weaknesses": "Ihr Schrei lässt sich mit Schalldämpfern blockieren; misstrauisch und lange auf der falschen Seite.",
+    "confidence": "high",
+    "source": null
+  },
+  "quentin_lance_blackthorne": {
+    "abilities": "Erfahrener Polizist in Starling City mit guten Kontakten im Polizeiapparat und viel Ermittlungsgespür.",
+    "weaknesses": "Normaler Mensch; kämpft mit Alkoholproblemen.",
+    "confidence": "high",
+    "source": null
+  },
+  "thea_queen_holland": {
+    "abilities": "Olivers Schwester; später von Profis ausgebildet und als Speedy eine flinke Bogenschützin und Nahkämpferin.",
+    "weaknesses": "Ohne Superkräfte und oft impulsiv.",
+    "confidence": "high",
+    "source": null
+  },
+  "moira_queen_thompson": {
+    "abilities": "Einflussreiche Unternehmerin an der Spitze von Queen Consolidated mit viel Geld, Kontakten und politischem Geschick.",
+    "weaknesses": "Keine Kampffähigkeiten; erpressbar durch ihre Geheimnisse.",
+    "confidence": "high",
+    "source": null
+  },
+  "tommy_merlyn_donnell": {
+    "abilities": "Wohlhabender Erbe und Olivers bester Freund; charmant, loyal und gut vernetzt in der High Society.",
+    "weaknesses": "Keine Kampfausbildung.",
+    "confidence": "high",
+    "source": null
+  },
+  "malcolm_merlyn_barrowman": {
+    "abilities": "Milliardär und Chef von Merlyn Global, zugleich von der Liga der Assassinen ausgebildeter Bogenschütze und Kämpfer.",
+    "weaknesses": "Ohne Superkräfte; verfolgt seine Ziele rücksichtslos und manipulativ.",
+    "confidence": "high",
+    "source": null
+  },
+  "slade_wilson_bennett": {
+    "abilities": "Ehemaliger australischer Geheimdienstagent, Meister im Nah- und Schwertkampf und gerissener Taktiker; als Deathstroke ein gefürchteter Gegner.",
+    "weaknesses": "Seine Kraftquelle, das Serum Mirakuru, macht ihn zunehmend unberechenbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "sara_lance_lotz": {
+    "abilities": "Von der Liga der Assassinen ausgebildete Kämpferin, besonders mit Kampfstäben; führt später als White Canary die Zeitreisecrew der Legends an.",
+    "weaknesses": "Kein Superwesen; ringt mit ihrer dunklen Vergangenheit.",
+    "confidence": "high",
+    "source": null
+  },
+  "roy_harper_haynes": {
+    "abilities": "Straßenkluger Jugendlicher aus den Glades, von Oliver zum Bogenschützen und Kämpfer ausgebildet; als Arsenal Teil des Teams.",
+    "weaknesses": "Ohne Superkräfte und oft hitzköpfig.",
+    "confidence": "high",
+    "source": null
+  },
+  "isabel_rochev_glau": {
+    "abilities": "Ehrgeizige Geschäftsfrau, die bei Queen Consolidated die Macht übernehmen will; zugleich eine trainierte Kämpferin.",
+    "weaknesses": "Ohne Superkräfte; von persönlichem Groll gegen die Queens getrieben.",
+    "confidence": "high",
+    "source": null
+  },
+  "sebastian_blood_alejandro": {
+    "abilities": "Charismatischer Stadtrat mit politischem Geschick, der hinter den Kulissen als maskierter Brother Blood eine Anhängerschaft anführt.",
+    "weaknesses": "Abhängig von mächtigeren Verbündeten.",
+    "confidence": "high",
+    "source": null
+  },
+  "ras_al_ghul_nable": {
+    "abilities": "Anführer der Liga der Assassinen, über Jahrhunderte durch die Lazarus-Grube am Leben gehalten; überragender Schwertkämpfer und Stratege.",
+    "weaknesses": "Ohne die Lazarus-Grube altert er und wird sterblich.",
+    "confidence": "high",
+    "source": null
+  },
+  "nyssa_al_ghul_law": {
+    "abilities": "Tochter von Ra's al Ghul und Spitzenkämpferin der Liga der Assassinen, geübt mit Bogen und Klinge.",
+    "weaknesses": "Gebunden an Pflicht und Loyalität gegenüber der Liga.",
+    "confidence": "high",
+    "source": null
+  },
+  "ray_palmer_routh": {
+    "abilities": "Genialer Erfinder und Milliardär; als The Atom in einem selbst gebauten Exo-Anzug unterwegs, der fliegen, schießen und auf Winzgröße schrumpfen kann.",
+    "weaknesses": "Ohne Anzug ein normaler Mensch; oft zu naiv-optimistisch.",
+    "confidence": "high",
+    "source": null
+  },
+  "damien_darhk_mcdonough": {
+    "abilities": "Anführer der Geheimorganisation H.I.V.E., kampferfahren und mit mächtiger Magie ausgestattet, mit der er Lebenskraft entzieht und Gegner ohne Berührung bewegt.",
+    "weaknesses": "Seine Magie hängt von einer mystischen Quelle (einem Idol) ab.",
+    "confidence": "high",
+    "source": null
+  },
+  "vandal_savage_crump": {
+    "abilities": "Ein Unsterblicher, der seit dem alten Ägypten lebt und dabei enormes Wissen, Macht und Kampferfahrung angesammelt hat.",
+    "weaknesses": "Nur durch Waffen aus Nth-Metall bzw. durch Hawkgirl und Hawkman zu verwunden.",
+    "confidence": "high",
+    "source": null
+  },
+  "kendra_saunders_renee": {
+    "abilities": "Wiedergeborene ägyptische Priesterin, die als Hawkgirl Flügel entfaltet, fliegt und mit einer Keule aus Nth-Metall kämpft.",
+    "weaknesses": "Ihre Wiedergeburten machen sie zum ewigen Ziel von Vandal Savage.",
+    "confidence": "high",
+    "source": null
+  },
+  "carter_hall_hentschel": {
+    "abilities": "Wiedergeborener ägyptischer Prinz, als Hawkman mit Flügeln und Nth-Metall-Waffen ein erfahrener Kämpfer.",
+    "weaknesses": "Wird über alle Leben von Vandal Savage gejagt.",
+    "confidence": "high",
+    "source": null
+  },
+  "adrian_chase_segarra": {
+    "abilities": "Staatsanwalt von Star City, hochintelligent, ausgebildeter Kämpfer und Bogenschütze; liebt psychologische Spielchen mit seinen Gegnern.",
+    "weaknesses": "Getrieben von persönlicher Rache; ohne Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "dinah_drake_harkavy": {
+    "abilities": "Ehemalige Polizistin und Metawesen mit einem Schallschrei (Canary Cry); kämpft als Black Canary.",
+    "weaknesses": "Ihr Schrei lässt sich mit Dämpfern unterdrücken.",
+    "confidence": "high",
+    "source": null
+  },
+  "rene_ramirez_gonzalez": {
+    "abilities": "Ex-Soldat und Straßenkämpfer, als Wild Dog mit Hockeymaske und Schusswaffen unterwegs.",
+    "weaknesses": "Ohne Superkräfte; hitzköpfig und impulsiv.",
+    "confidence": "high",
+    "source": null
+  },
+  "curtis_holt_kellum": {
+    "abilities": "Genialer Ingenieur und früherer Zehnkämpfer, der als Mr. Terrific schwebende T-Sphären für Licht, Scans und Hacking einsetzt.",
+    "weaknesses": "Im Nahkampf weniger erfahren als seine Teamkollegen.",
+    "confidence": "high",
+    "source": null
+  },
+  "talia_al_ghul_doig": {
+    "abilities": "Tochter von Ra's al Ghul, ausgebildete Kämpferin und Mentorin, die Kämpfer wie Prometheus trainiert hat.",
+    "weaknesses": "Ohne Superkräfte; von Rachegefühlen getrieben.",
+    "confidence": "high",
+    "source": null
+  },
+  "anatoly_knyazev_nykl": {
+    "abilities": "Ranghohes Mitglied der russischen Bratva mit großem Netzwerk in der Unterwelt; Olivers Verbündeter aus der Vergangenheit.",
+    "weaknesses": "Loyal vor allem sich selbst und dem Geschäft gegenüber.",
+    "confidence": "high",
+    "source": null
+  },
+  "ricardo_diaz_acevedo": {
+    "abilities": "Skrupelloser Gangsterboss, genannt Dragon, mit guten Kampffähigkeiten und dem Ehrgeiz, Star City vollständig zu kontrollieren.",
+    "weaknesses": "Ohne Superkräfte; seine Gier und sein Minderwertigkeitsgefühl machen ihn unberechenbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "cayden_james_emerson": {
+    "abilities": "Genialer Hacker, der in jedes Computersystem eindringt und kriminelle Verbündete geschickt koordiniert.",
+    "weaknesses": "Kein Kämpfer; ganz auf Technik und Verbündete angewiesen.",
+    "confidence": "high",
+    "source": null
+  },
+  "emiko_queen_shimooka": {
+    "abilities": "Olivers Halbschwester, erfahrene Bogenschützin und Kämpferin; agiert im Umfeld der Geheimorganisation Ninth Circle.",
+    "weaknesses": "Ohne Superkräfte; von Verbitterung über ihre Familie getrieben.",
+    "confidence": "high",
+    "source": null
+  },
+  "mia_queen_mcnamara": {
+    "abilities": "Tochter von Oliver und Felicity; als Erwachsene in der Zukunft eine starke Kämpferin und Bogenschützin.",
+    "weaknesses": "Ohne Superkräfte; oft impulsiv.",
+    "confidence": "high",
+    "source": null
+  },
+  "william_clayton_moore": {
+    "abilities": "Olivers Sohn; als Erwachsener in der Zukunft ein technisch begabter Experte.",
+    "weaknesses": "Keine Kampfausbildung.",
+    "confidence": "medium",
+    "source": null
+  },
+  "connor_hawke_david_jones": {
+    "abilities": "In der Zukunft von Star City ein ausgebildeter Kämpfer, aufgewachsen in Diggles Familie.",
+    "weaknesses": "Ohne Superkräfte.",
+    "confidence": "medium",
+    "source": null
+  },
+  "lyla_michaels_anderson": {
+    "abilities": "Ex-Soldatin und Agentin bei A.R.G.U.S., später dessen Leiterin; erfahren in Taktik, Kampf und Geheimdienstarbeit.",
+    "weaknesses": "Ohne Superkräfte; ihre Rolle ist undurchsichtiger, als es scheint.",
+    "confidence": "high",
+    "source": null
+  },
+  "mar_novu_garrett": {
+    "abilities": "Ein kosmisches Wesen, der Monitor, das zwischen den Erden des Multiversums reist und deren Schicksal prüft.",
+    "weaknesses": "Sein Wissen und seine Motive bleiben lange rätselhaft.",
+    "confidence": "high",
+    "source": null
+  },
+  "anti_monitor_garrett": {
+    "abilities": "Ein Wesen aus Antimaterie, das mit einer Antimateriewelle ganze Universen auslöscht.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "lex_luthor_cryer": {
+    "abilities": "Genialer Wissenschaftler und Milliardär, der mit Erfindungen, Kryptonit und einer Kampfrüstung Supergirl und Superman bekämpft.",
+    "weaknesses": "Ohne Superkräfte; sein Ego und sein Hass auf Supermenschen machen ihn berechenbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "barry_allen_gustin": {
+    "abilities": "Forensiker der Polizei von Central City, der durch die Speed Force übermenschlich schnell ist: Superspeed, schnelle Heilung und Phasen durch Materie.",
+    "weaknesses": "Sein Stoffwechsel braucht riesige Kalorienmengen; trifft oft impulsive Entscheidungen.",
+    "confidence": "high",
+    "source": null
+  },
+  "iris_west_patton": {
+    "abilities": "Investigative Journalistin und spätere Gründerin des Central City Citizen; organisiert das Team Flash von der Zentrale aus.",
+    "weaknesses": "Ohne Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "joe_west_martin": {
+    "abilities": "Erfahrener Detective der Polizei von Central City und Barrys Pflegevater; ein guter Schütze und Ermittler.",
+    "weaknesses": "Normaler Mensch.",
+    "confidence": "high",
+    "source": null
+  },
+  "cisco_ramon_valdes": {
+    "abilities": "Genialer Ingenieur bei S.T.A.R. Labs, der Ausrüstung für das Team baut; als Vibe sieht er Visionen und öffnet Durchgänge zu anderen Erden.",
+    "weaknesses": "Wenig Kampferfahrung; seine Kräfte erschöpfen ihn.",
+    "confidence": "high",
+    "source": null
+  },
+  "caitlin_snow_panabaker": {
+    "abilities": "Bioingenieurin und Ärztin bei S.T.A.R. Labs; als Metawesen kann sie Eis und Kälte erzeugen.",
+    "weaknesses": "Ihre Kältekräfte gehen mit einer eigenständigen, schwer kontrollierbaren Persönlichkeit einher.",
+    "confidence": "high",
+    "source": null
+  },
+  "eobard_thawne_cavanagh": {
+    "abilities": "Speedster aus dem 25. Jahrhundert mit Zugriff auf die Negative Speed Force, genialer Wissenschaftler und Barrys Erzfeind.",
+    "weaknesses": "Abhängig von seiner Verbindung zur Speed Force; besessen von seinem Hass auf den Flash.",
+    "confidence": "high",
+    "source": null
+  },
+  "harrison_wells_cavanagh": {
+    "abilities": "Brillanter Wissenschaftler in mehreren Varianten von verschiedenen Erden, die Team Flash mit Wissen und Erfindungen unterstützen.",
+    "weaknesses": "Ohne Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "eddie_thawne_cosnett": {
+    "abilities": "Detective der Polizei von Central City, Joes Partner, ein guter Schütze und Ermittler.",
+    "weaknesses": "Normaler Mensch.",
+    "confidence": "high",
+    "source": null
+  },
+  "henry_allen_shipp": {
+    "abilities": "Barrys Vater, ein Arzt, der unschuldig für den Mord an seiner Frau verurteilt wurde.",
+    "weaknesses": "Keine besonderen Fähigkeiten.",
+    "confidence": "high",
+    "source": null
+  },
+  "barry_allen_shipp": {
+    "abilities": "Der Flash aus der Serie von 1990 (Erde-90), mit Superspeed und langjähriger Erfahrung als Held.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "jay_garrick_shipp": {
+    "abilities": "Der Flash von Erde-3 mit klassischem Flügelhelm, ein erfahrener Speedster und Mentor für Barry.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "leonard_snart_miller": {
+    "abilities": "Meisterdieb mit genialem Planungstalent, der mit einer Kältekanone Gegner einfriert.",
+    "weaknesses": "Ohne Superkräfte; abhängig von seiner Waffe.",
+    "confidence": "high",
+    "source": null
+  },
+  "citizen_cold_miller": {
+    "abilities": "Leo Snart von Erde-X, ein Freiheitskämpfer mit Kältekanone und Kampferfahrung.",
+    "weaknesses": "Ohne Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "mick_rory_purcell": {
+    "abilities": "Krimineller mit Hang zur Pyromanie, der eine Hitzekanone einsetzt und im Faustkampf zäh ist.",
+    "weaknesses": "Ohne Superkräfte; impulsiv und trinkfreudig.",
+    "confidence": "high",
+    "source": null
+  },
+  "ronnie_raymond_amell": {
+    "abilities": "Ingenieur, der mit Martin Stein zu Firestorm verschmelzen kann, einem fliegenden Wesen, das Feuer und nukleare Energie erzeugt.",
+    "weaknesses": "Kann Firestorm nur gemeinsam mit seinem Partner bilden.",
+    "confidence": "high",
+    "source": null
+  },
+  "martin_stein_garber": {
+    "abilities": "Brillanter Kernphysiker und die zweite Hälfte von Firestorm, der als Verschmelzung Feuer und Energie kontrolliert.",
+    "weaknesses": "Ohne seinen Partner keine Kräfte; körperlich nicht mehr der Jüngste.",
+    "confidence": "high",
+    "source": null
+  },
+  "hunter_zolomon_sears": {
+    "abilities": "Ein extrem schneller Speedster von Erde-2, der als Zoom Angst und Schrecken verbreitet.",
+    "weaknesses": "Besessen davon, noch schneller zu werden.",
+    "confidence": "high",
+    "source": null
+  },
+  "wally_west_lonsdale": {
+    "abilities": "Joes Sohn und Straßenrennfahrer, der als Kid Flash ebenfalls übermenschliche Geschwindigkeit besitzt.",
+    "weaknesses": "Anfangs unerfahren und ungeduldig.",
+    "confidence": "high",
+    "source": null
+  },
+  "savitar_gustin": {
+    "abilities": "Ein gepanzerter, extrem schneller Speedster, der sich selbst als Gott der Geschwindigkeit bezeichnet.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "julian_albert_felton": {
+    "abilities": "Britischer Forensiker und Metallurgie-Experte bei der Polizei von Central City.",
+    "weaknesses": "Arrogant und anfangs misstrauisch gegenüber Barry.",
+    "confidence": "high",
+    "source": null
+  },
+  "music_meister_criss": {
+    "abilities": "Ein Wesen aus einer anderen Dimension, das Helden in eine musikalische Traumwelt versetzt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "dominators": {
+    "abilities": "Außerirdische Eroberer mit überlegener Technologie, die Menschen mit Gedankenkontrolle beeinflussen.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "ralph_dibny_sawyer": {
+    "abilities": "Privatdetektiv und Metawesen mit dehnbarem Körper, der sein Aussehen verändern kann.",
+    "weaknesses": "Anfangs ungeübt und mit lockerer Moral.",
+    "confidence": "high",
+    "source": null
+  },
+  "clifford_devoe_sandilands": {
+    "abilities": "Professor mit übermenschlicher Intelligenz, der als The Thinker in einem schwebenden Stuhl Pläne lange im Voraus berechnet.",
+    "weaknesses": "Sein riesiges Gehirn zehrt seinen Körper aus.",
+    "confidence": "high",
+    "source": null
+  },
+  "marlize_devoe_engelbrecht": {
+    "abilities": "Begabte Ingenieurin und Erfinderin, die ihrem Mann Clifford DeVoe Technik und Ausrüstung liefert.",
+    "weaknesses": "Keine Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "nora_west_allen_kennedy": {
+    "abilities": "Speedsterin aus der Zukunft, die als XS mit großem Tempo und Begeisterung für den Flash in Central City auftaucht.",
+    "weaknesses": "Unerfahren und impulsiv.",
+    "confidence": "high",
+    "source": null
+  },
+  "orlin_dwyer_klein": {
+    "abilities": "Als Cicada führt er einen Blitzdolch, der in der Nähe Metakräfte unterdrückt, und lenkt ihn telekinetisch.",
+    "weaknesses": "Ohne den Dolch kaum gefährlich.",
+    "confidence": "high",
+    "source": null
+  },
+  "grace_gibbons_carter": {
+    "abilities": "Junge Metawesen mit starker Telekinese, die als Cicada auftritt und Metawesen jagt.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "john_deegan_davies": {
+    "abilities": "Ein Arzt, der mit einem mächtigen Buch die Realität umschreibt.",
+    "weaknesses": "Mächtig nur durch das Buch.",
+    "confidence": "high",
+    "source": null
+  },
+  "ramsey_rosso_ramamurthy": {
+    "abilities": "Hämatologe, der als Bloodwork Blut kontrolliert und Menschen mit seiner dunklen Substanz infiziert.",
+    "weaknesses": "Getrieben von Todesangst.",
+    "confidence": "high",
+    "source": null
+  },
+  "eva_mcculloch_dor": {
+    "abilities": "Wissenschaftlerin und Firmenchefin von McCulloch Technologies, die als Mirror Monarch Spiegel kontrolliert und Doppelgänger erschafft.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "august_heart_oberoi": {
+    "abilities": "Ein Speedster der Zukunft mit großer Geschwindigkeit und Kampfstärke, Godspeed genannt.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "chester_runk_mcknight": {
+    "abilities": "Technikgenie und Nerd, der Team Flash mit Erfindungen und technischem Wissen unterstützt.",
+    "weaknesses": "Keine Kampfausbildung.",
+    "confidence": "medium",
+    "source": "https://www.cbr.com/the-flash-chester-p-runk-chunk/"
+  },
+  "allegra_garcia_compton": {
+    "abilities": "Metawesen, das Licht und elektromagnetische Strahlung kontrollieren kann; arbeitet beim Central City Citizen.",
+    "weaknesses": "Anfangs ohne Kontrolle über ihre Kräfte.",
+    "confidence": "medium",
+    "source": null
+  },
+  "mark_blaine_cor": {
+    "abilities": "Kryo-Wissenschaftler, der als Chillblaine mit Kältehandschuhen Gegner einfriert.",
+    "weaknesses": "Ohne Superkräfte; selbstsüchtig.",
+    "confidence": "medium",
+    "source": "https://www.tvfanatic.com/the-flash-season-7-episode-7-recap-growing-pains/"
+  },
+  "bart_allen_fisher": {
+    "abilities": "Junger Speedster aus der Zukunft, der als Impulse mit hoher Geschwindigkeit unterwegs ist.",
+    "weaknesses": "Ungeduldig und impulsiv.",
+    "confidence": "medium",
+    "source": null
+  },
+  "despero_curran": {
+    "abilities": "Außerirdischer aus der Zukunft, Telepath mit Visionen und enormer körperlicher Kraft.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "red_death_leslie": {
+    "abilities": "Eine Version von Ryan Wilder von einer anderen Erde, die in einer Rüstung mit Bat-Technik und künstlicher Speed Force kämpft.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": "https://comicbook.com/dc/news/the-flash-red-death-explained"
+  },
+  "kara_zorel_benoist": {
+    "abilities": "Kryptonierin, die unter der gelben Sonne Superkräfte hat: Flug, Superstärke, Hitzeblick und Unverwundbarkeit.",
+    "weaknesses": "Verwundbar durch Kryptonit.",
+    "confidence": "high",
+    "source": null
+  },
+  "overgirl_benoist": {
+    "abilities": "Kryptonierin von Erde-X mit Superkräften, die einem Nazi-Regime dient.",
+    "weaknesses": "Verwundbar durch Kryptonit.",
+    "confidence": "high",
+    "source": null
+  },
+  "ray_terrill_tovey": {
+    "abilities": "Metawesen von Erde-X, das Licht absorbiert und als Lichtstrahlen abfeuert.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "alex_danvers_leigh": {
+    "abilities": "Agentin der Regierungsbehörde DEO, Expertin im Nahkampf und an Waffen; Karas Schwester.",
+    "weaknesses": "Ohne Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "clark_kent_hoechlin": {
+    "abilities": "Kryptonier mit Superkräften unter der gelben Sonne: Flug, Superstärke, Hitzeblick und Unverwundbarkeit.",
+    "weaknesses": "Verwundbar durch Kryptonit.",
+    "confidence": "high",
+    "source": null
+  },
+  "lois_lane_tulloch": {
+    "abilities": "Investigative Journalistin beim Daily Planet mit Mut und Spürsinn.",
+    "weaknesses": "Ohne Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "kate_kane_rose": {
+    "abilities": "Cousine von Bruce Wayne, militärisch ausgebildete Kämpferin, die als Batwoman Batmans Technik nutzt.",
+    "weaknesses": "Ohne Superkräfte; von der Familiengeschichte belastet.",
+    "confidence": "high",
+    "source": null
+  },
+  "ryan_wilder_leslie": {
+    "abilities": "Kampfsporterfahrene Kämpferin aus Gotham, die als Batwoman Batmans Anzug und Technik nutzt.",
+    "weaknesses": "Ohne Superkräfte; anfangs ohne Erfahrung als Vigilantin.",
+    "confidence": "high",
+    "source": null
+  },
+  "ryan_choi_chau": {
+    "abilities": "Brillanter Wissenschaftler und Familienvater, der als The Atom mit Schrumpftechnik kämpft.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "jefferson_pierce_williams": {
+    "abilities": "Schulleiter in Freeland, der als Black Lightning Elektrizität erzeugt, aufnimmt und als Blitze schleudert.",
+    "weaknesses": "Der Einsatz seiner Kräfte zehrt an seinem Körper.",
+    "confidence": "high",
+    "source": null
+  },
+  "barry_allen_miller": {
+    "abilities": "Junger Forensiker, durch die Speed Force übermenschlich schnell und mit witzigem, nervösem Naturell.",
+    "weaknesses": "Unerfahren und unsicher im Kampf.",
+    "confidence": "high",
+    "source": null
+  },
+  "helena_kyle_scott": {
+    "abilities": "Tochter von Batman und Catwoman mit katzenhafter Stärke, Agilität und Instinkt; jagt als Huntress Verbrecher in New Gotham.",
+    "weaknesses": "Impulsiv und schnell wütend.",
+    "confidence": "high",
+    "source": null
+  },
+  "barbara_gordon_meyer": {
+    "abilities": "Ehemaliges Batgirl, das als Oracle mit Computern, Hacking und Strategie die Einsätze von New Gotham lenkt.",
+    "weaknesses": "Auf den Rollstuhl angewiesen und daher selten selbst im Einsatz.",
+    "confidence": "high",
+    "source": null
+  },
+  "lucifer_morningstar_ellis": {
+    "abilities": "Der Teufel persönlich, unsterblich und praktisch unverwundbar; kann Menschen dazu bringen, ihre geheimsten Wünsche zu verraten.",
+    "weaknesses": "Ausgerechnet in der Nähe von Detective Chloe Decker wird er verwundbar.",
+    "confidence": "high",
+    "source": null
+  }
+}

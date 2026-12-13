@@ -1,0 +1,1560 @@
+{
+ "part": "arrowverse-b",
+ "universes": [
+  {
+   "id": "e1",
+   "label": "Erde-1",
+   "description": "Arrowverse-Hauptwelt bis zur Crisis",
+   "color": null,
+   "designation": "Erde-1",
+   "number": 1,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Heimat von Arrow, The Flash, Legends (S1–S4) und Batwoman (S1 bis Folge 9).",
+   "branch": null,
+   "ends_at": "arrow_s8"
+  },
+  {
+   "id": "e38",
+   "label": "Erde-38",
+   "description": "Supergirl-Welt bis zur Crisis",
+   "color": null,
+   "designation": "Erde-38",
+   "number": 38,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Supergirl S1–S5 (bis Crisis Teil 1); geht in Erde-Prime auf.",
+   "branch": null,
+   "ends_at": "arrow_s8"
+  },
+  {
+   "id": "ex",
+   "label": "Erde-X",
+   "description": "Nazi-Parallelerde",
+   "color": null,
+   "designation": "Erde-X",
+   "number": null,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Schauplatz von 'Crisis on Earth-X' (2017).",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "bl",
+   "label": "Black-Lightning-Erde",
+   "description": "Freeland auf einer eigenen Erde",
+   "color": null,
+   "designation": "Erde ohne Nummer",
+   "number": null,
+   "designation_source": null,
+   "kind": "universe",
+   "note": "In der Crisis nur als unbenannte Erde gezeigt; verschmilzt mit Erde-Prime.",
+   "branch": null,
+   "ends_at": "arrow_s8"
+  },
+  {
+   "id": "prime",
+   "label": "Erde-Prime",
+   "description": "Arrowverse nach der Crisis",
+   "color": null,
+   "designation": "Erde-Prime",
+   "number": null,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Neue Hauptwelt aus Erde-1, Erde-38 und der Black-Lightning-Erde.",
+   "branch": {
+    "from_universe": "e1",
+    "at_title": "arrow_s8",
+    "event": "Crisis on Infinite Earths: Neuerschaffung des Multiversums (Ende Teil 4 / Teil 5)"
+   },
+   "ends_at": null
+  },
+  {
+   "id": "sl",
+   "label": "Superman-&-Lois-Erde",
+   "description": "Eigene Erde der Serie Superman & Lois",
+   "color": null,
+   "designation": null,
+   "number": null,
+   "designation_source": null,
+   "kind": "universe",
+   "note": "Anfangs als Erde-Prime gedacht; in S2 ('Waiting for Superman') als eigene Erde etabliert.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "bizarro",
+   "label": "Bizarro-Welt",
+   "description": "Spiegel-Erde aus Superman & Lois S2",
+   "color": null,
+   "designation": "Bizarro-Welt",
+   "number": null,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Gespiegelte Parallelerde mit Bizarro und Ally Allston.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e66",
+   "label": "Erde-66",
+   "description": "Batman (1966)",
+   "color": null,
+   "designation": "Erde-66",
+   "number": 66,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "In der Arrowverse-Crisis (2019) benannt.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e89",
+   "label": "Erde-89",
+   "description": "Burton-Batman",
+   "color": null,
+   "designation": "Erde-89",
+   "number": 89,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "In der Arrowverse-Crisis (2019) benannt.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e9",
+   "label": "Erde-9",
+   "description": "Titans",
+   "color": null,
+   "designation": "Erde-9",
+   "number": 9,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "In der Arrowverse-Crisis (2019) benannt.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e167",
+   "label": "Erde-167",
+   "description": "Smallville",
+   "color": null,
+   "designation": "Erde-167",
+   "number": 167,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "In der Arrowverse-Crisis (2019) benannt.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e2",
+   "label": "Erde-2",
+   "description": "Stargirl",
+   "color": null,
+   "designation": "Erde-2",
+   "number": 2,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Stargirl-Welt laut Crisis Teil 5 (2020).",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e19",
+   "label": "Erde-19",
+   "description": "Swamp Thing (2019)",
+   "color": null,
+   "designation": "Erde-19",
+   "number": 19,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "In der Arrowverse-Crisis (2020) benannt.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e21",
+   "label": "Erde-21",
+   "description": "Doom Patrol",
+   "color": null,
+   "designation": "Erde-21",
+   "number": 21,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "In der Arrowverse-Crisis (2020) benannt.",
+   "branch": null,
+   "ends_at": null
+  }
+ ],
+ "titles": [
+  {
+   "id": "supergirl_s1",
+   "order": null,
+   "sort_date": "2015-10-26",
+   "section": null,
+   "title_de": "Supergirl – Staffel 1",
+   "title_original": "Supergirl (S1)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "cbs",
+   "release_year": 2015,
+   "release_date": "2015-10-26",
+   "status": "released",
+   "setting": {
+    "label": "2015–2016",
+    "year_from": 2015,
+    "year_to": 2016
+   },
+   "appearances": [
+    {
+     "universe": "e38",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "e1",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Barry Allen in 'Worlds Finest'"
+    }
+   ],
+   "note": "Erste Staffel lief auf CBS; Crossover mit The Flash.",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "supergirl_s2",
+   "order": null,
+   "sort_date": "2016-10-10",
+   "section": null,
+   "title_de": "Supergirl – Staffel 2",
+   "title_original": "Supergirl (S2)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2016,
+   "release_date": "2016-10-10",
+   "status": "released",
+   "setting": {
+    "label": "2016–2017",
+    "year_from": 2016,
+    "year_to": 2017
+   },
+   "appearances": [
+    {
+     "universe": "e38",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "e1",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Barry & Cisco holen Kara zu 'Invasion!'"
+    }
+   ],
+   "note": "Wechsel zu The CW; Musical-Crossover mit The Flash.",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "supergirl_s3",
+   "order": null,
+   "sort_date": "2017-10-09",
+   "section": null,
+   "title_de": "Supergirl – Staffel 3",
+   "title_original": "Supergirl (S3)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2017,
+   "release_date": "2017-10-09",
+   "status": "released",
+   "setting": {
+    "label": "2017–2018",
+    "year_from": 2017,
+    "year_to": 2018
+   },
+   "appearances": [
+    {
+     "universe": "e38",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "e1",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "Crisis on Earth-X Teil 1 (Hochzeit auf Erde-1)"
+    },
+    {
+     "universe": "ex",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "Overgirl und die Erde-X-Invasoren"
+    }
+   ],
+   "note": "Enthält 'Crisis on Earth-X' Teil 1.",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "supergirl_s4",
+   "order": null,
+   "sort_date": "2018-10-14",
+   "section": null,
+   "title_de": "Supergirl – Staffel 4",
+   "title_original": "Supergirl (S4)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2018,
+   "release_date": "2018-10-14",
+   "status": "released",
+   "setting": {
+    "label": "2018–2019",
+    "year_from": 2018,
+    "year_to": 2019
+   },
+   "appearances": [
+    {
+     "universe": "e38",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "e1",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "Elseworlds Teil 3"
+    }
+   ],
+   "note": "Enthält 'Elseworlds' Teil 3.",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "supergirl_s5",
+   "order": null,
+   "sort_date": "2019-10-06",
+   "section": null,
+   "title_de": "Supergirl – Staffel 5",
+   "title_original": "Supergirl (S5)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2019,
+   "release_date": "2019-10-06",
+   "status": "released",
+   "setting": {
+    "label": "2019–2020",
+    "year_from": 2019,
+    "year_to": 2020
+   },
+   "appearances": [
+    {
+     "universe": "e38",
+     "role": "primary",
+     "certainty": "confirmed",
+     "note": "bis Crisis Teil 1"
+    },
+    {
+     "universe": "prime",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "ab Folge 10 nach der Crisis"
+    },
+    {
+     "universe": "e66",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Dick Grayson (Burt Ward)"
+    },
+    {
+     "universe": "e89",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Alexander Knox (Robert Wuhl)"
+    },
+    {
+     "universe": "e9",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Hawk und Robin (Titans)"
+    }
+   ],
+   "note": "Enthält 'Crisis on Infinite Earths' Teil 1.",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "supergirl_s6",
+   "order": null,
+   "sort_date": "2021-03-30",
+   "section": null,
+   "title_de": "Supergirl – Staffel 6",
+   "title_original": "Supergirl (S6)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2021,
+   "release_date": "2021-03-30",
+   "status": "released",
+   "setting": {
+    "label": "2021",
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   "appearances": [
+    {
+     "universe": "prime",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Finale Staffel.",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "legends_s1",
+   "order": null,
+   "sort_date": "2016-01-21",
+   "section": null,
+   "title_de": "DC's Legends of Tomorrow – Staffel 1",
+   "title_original": "DC's Legends of Tomorrow (S1)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2016,
+   "release_date": "2016-01-21",
+   "status": "released",
+   "setting": {
+    "label": "Zeitreisen, Ausgangspunkt 2016",
+    "year_from": 2016,
+    "year_to": 2016
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Zeitreise-Team gegen Vandal Savage; Spin-off von Arrow und The Flash.",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "legends_s2",
+   "order": null,
+   "sort_date": "2016-10-13",
+   "section": null,
+   "title_de": "DC's Legends of Tomorrow – Staffel 2",
+   "title_original": "DC's Legends of Tomorrow (S2)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2016,
+   "release_date": "2016-10-13",
+   "status": "released",
+   "setting": {
+    "label": "Zeitreisen, Ausgangspunkt 2016",
+    "year_from": 2016,
+    "year_to": 2016
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Enthält 'Invasion!' Teil 3.",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "legends_s3",
+   "order": null,
+   "sort_date": "2017-10-10",
+   "section": null,
+   "title_de": "DC's Legends of Tomorrow – Staffel 3",
+   "title_original": "DC's Legends of Tomorrow (S3)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2017,
+   "release_date": "2017-10-10",
+   "status": "released",
+   "setting": {
+    "label": "Zeitreisen, Ausgangspunkt 2017",
+    "year_from": 2017,
+    "year_to": 2017
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "ex",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "Crisis on Earth-X Teil 4"
+    }
+   ],
+   "note": "Enthält 'Crisis on Earth-X' Teil 4.",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "legends_s4",
+   "order": null,
+   "sort_date": "2018-10-22",
+   "section": null,
+   "title_de": "DC's Legends of Tomorrow – Staffel 4",
+   "title_original": "DC's Legends of Tomorrow (S4)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2018,
+   "release_date": "2018-10-22",
+   "status": "released",
+   "setting": {
+    "label": "Zeitreisen, Ausgangspunkt 2018",
+    "year_from": 2018,
+    "year_to": 2018
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false
+  },
+  {
+   "id": "legends_s5",
+   "order": null,
+   "sort_date": "2020-01-21",
+   "section": null,
+   "title_de": "DC's Legends of Tomorrow – Staffel 5",
+   "title_original": "DC's Legends of Tomorrow (S5)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2020,
+   "release_date": "2020-01-21",
+   "status": "released",
+   "setting": {
+    "label": "Zeitreisen, Ausgangspunkt 2020",
+    "year_from": 2020,
+    "year_to": 2020
+   },
+   "appearances": [
+    {
+     "universe": "prime",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "e2",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Stargirl-Team"
+    },
+    {
+     "universe": "e19",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Swamp Thing"
+    },
+    {
+     "universe": "e9",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Titans"
+    },
+    {
+     "universe": "e21",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Doom Patrol"
+    }
+   ],
+   "note": "Startet mit 'Crisis on Infinite Earths' Teil 5 (Erde-Prime).",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "legends_s6",
+   "order": null,
+   "sort_date": "2021-05-02",
+   "section": null,
+   "title_de": "DC's Legends of Tomorrow – Staffel 6",
+   "title_original": "DC's Legends of Tomorrow (S6)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2021,
+   "release_date": "2021-05-02",
+   "status": "released",
+   "setting": {
+    "label": "Zeitreisen, Ausgangspunkt 2021",
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   "appearances": [
+    {
+     "universe": "prime",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false
+  },
+  {
+   "id": "legends_s7",
+   "order": null,
+   "sort_date": "2021-10-13",
+   "section": null,
+   "title_de": "DC's Legends of Tomorrow – Staffel 7",
+   "title_original": "DC's Legends of Tomorrow (S7)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2021,
+   "release_date": "2021-10-13",
+   "status": "released",
+   "setting": {
+    "label": "überwiegend 1925–1930er (Zeitreise)",
+    "year_from": 1925,
+    "year_to": 1930
+   },
+   "appearances": [
+    {
+     "universe": "prime",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Letzte Staffel, endet mit Cliffhanger (Serie abgesetzt).",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "black_lightning_s1",
+   "order": null,
+   "sort_date": "2018-01-16",
+   "section": null,
+   "title_de": "Black Lightning – Staffel 1",
+   "title_original": "Black Lightning (S1)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Akil Productions / Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2018,
+   "release_date": "2018-01-16",
+   "status": "released",
+   "setting": {
+    "label": "Freeland, 2018",
+    "year_from": 2018,
+    "year_to": 2018
+   },
+   "appearances": [
+    {
+     "universe": "bl",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Spielt zunächst auf einer eigenen Erde.",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "black_lightning_s2",
+   "order": null,
+   "sort_date": "2018-10-09",
+   "section": null,
+   "title_de": "Black Lightning – Staffel 2",
+   "title_original": "Black Lightning (S2)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Akil Productions / Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2018,
+   "release_date": "2018-10-09",
+   "status": "released",
+   "setting": {
+    "label": "Freeland, 2018–2019",
+    "year_from": 2018,
+    "year_to": 2019
+   },
+   "appearances": [
+    {
+     "universe": "bl",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false
+  },
+  {
+   "id": "black_lightning_s3",
+   "order": null,
+   "sort_date": "2019-10-07",
+   "section": null,
+   "title_de": "Black Lightning – Staffel 3",
+   "title_original": "Black Lightning (S3)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Akil Productions / Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2019,
+   "release_date": "2019-10-07",
+   "status": "released",
+   "setting": {
+    "label": "Freeland, 2019–2020",
+    "year_from": 2019,
+    "year_to": 2020
+   },
+   "appearances": [
+    {
+     "universe": "bl",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "prime",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "nach der Crisis"
+    }
+   ],
+   "note": "Tie-in-Folge 'Earth Crisis' zur Crisis.",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "black_lightning_s4",
+   "order": null,
+   "sort_date": "2021-02-08",
+   "section": null,
+   "title_de": "Black Lightning – Staffel 4",
+   "title_original": "Black Lightning (S4)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Akil Productions / Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2021,
+   "release_date": "2021-02-08",
+   "status": "released",
+   "setting": {
+    "label": "Freeland, 2021",
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   "appearances": [
+    {
+     "universe": "prime",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Finale Staffel.",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "batwoman_s1",
+   "order": null,
+   "sort_date": "2019-10-06",
+   "section": null,
+   "title_de": "Batwoman – Staffel 1",
+   "title_original": "Batwoman (S1)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2019,
+   "release_date": "2019-10-06",
+   "status": "released",
+   "setting": {
+    "label": "Gotham City, 2019–2020",
+    "year_from": 2019,
+    "year_to": 2020
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed",
+     "note": "bis Crisis Teil 2"
+    },
+    {
+     "universe": "prime",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "nach der Crisis"
+    },
+    {
+     "universe": "e167",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Clark & Lois (Tom Welling, Erica Durance)"
+    }
+   ],
+   "note": "Enthält 'Crisis on Infinite Earths' Teil 2; dort auch Kevin Conroy als Bruce Wayne von Erde-99.",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "batwoman_s2",
+   "order": null,
+   "sort_date": "2021-01-17",
+   "section": null,
+   "title_de": "Batwoman – Staffel 2",
+   "title_original": "Batwoman (S2)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2021,
+   "release_date": "2021-01-17",
+   "status": "released",
+   "setting": {
+    "label": "Gotham City, 2021",
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   "appearances": [
+    {
+     "universe": "prime",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Neue Batwoman: Ryan Wilder (Javicia Leslie).",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "batwoman_s3",
+   "order": null,
+   "sort_date": "2021-10-13",
+   "section": null,
+   "title_de": "Batwoman – Staffel 3",
+   "title_original": "Batwoman (S3)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2021,
+   "release_date": "2021-10-13",
+   "status": "released",
+   "setting": {
+    "label": "Gotham City, 2021–2022",
+    "year_from": 2021,
+    "year_to": 2022
+   },
+   "appearances": [
+    {
+     "universe": "prime",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Finale Staffel.",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "superman_lois_s1",
+   "order": null,
+   "sort_date": "2021-02-23",
+   "section": null,
+   "title_de": "Superman & Lois – Staffel 1",
+   "title_original": "Superman & Lois (S1)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2021,
+   "release_date": "2021-02-23",
+   "status": "released",
+   "setting": {
+    "label": "Smallville, 2021",
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   "appearances": [
+    {
+     "universe": "sl",
+     "role": "primary",
+     "certainty": "disputed",
+     "note": "Zuordnung zur eigenen Erde erst in S2"
+    }
+   ],
+   "note": "Ursprünglich als Teil von Erde-Prime vermarktet.",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "superman_lois_s2",
+   "order": null,
+   "sort_date": "2022-01-11",
+   "section": null,
+   "title_de": "Superman & Lois – Staffel 2",
+   "title_original": "Superman & Lois (S2)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2022,
+   "release_date": "2022-01-11",
+   "status": "released",
+   "setting": {
+    "label": "Smallville, 2022",
+    "year_from": 2022,
+    "year_to": 2022
+   },
+   "appearances": [
+    {
+     "universe": "sl",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "bizarro",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "Bizarro-Welt"
+    }
+   ],
+   "note": "Etabliert die eigene Erde der Serie.",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "superman_lois_s3",
+   "order": null,
+   "sort_date": "2023-03-14",
+   "section": null,
+   "title_de": "Superman & Lois – Staffel 3",
+   "title_original": "Superman & Lois (S3)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2023,
+   "release_date": "2023-03-14",
+   "status": "released",
+   "setting": {
+    "label": "Smallville, 2023",
+    "year_from": 2023,
+    "year_to": 2023
+   },
+   "appearances": [
+    {
+     "universe": "sl",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false
+  },
+  {
+   "id": "superman_lois_s4",
+   "order": null,
+   "sort_date": "2024-10-07",
+   "section": null,
+   "title_de": "Superman & Lois – Staffel 4",
+   "title_original": "Superman & Lois (S4)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Berlanti Productions / Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2024,
+   "release_date": "2024-10-07",
+   "status": "released",
+   "setting": {
+    "label": "Smallville, 2024",
+    "year_from": 2024,
+    "year_to": 2024
+   },
+   "appearances": [
+    {
+     "universe": "sl",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Finale Staffel (10 Folgen).",
+   "multiverse_relevant": false
+  }
+ ],
+ "relations": [
+  {
+   "id": "arrowverse-b-001",
+   "type": "continuation",
+   "from": "supergirl_s1",
+   "to": "supergirl_s2",
+   "from_universe": "e38",
+   "to_universe": "e38",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-002",
+   "type": "continuation",
+   "from": "supergirl_s2",
+   "to": "supergirl_s3",
+   "from_universe": "e38",
+   "to_universe": "e38",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-003",
+   "type": "continuation",
+   "from": "supergirl_s3",
+   "to": "supergirl_s4",
+   "from_universe": "e38",
+   "to_universe": "e38",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-004",
+   "type": "continuation",
+   "from": "supergirl_s4",
+   "to": "supergirl_s5",
+   "from_universe": "e38",
+   "to_universe": "e38",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-005",
+   "type": "continuation",
+   "from": "supergirl_s5",
+   "to": "supergirl_s6",
+   "from_universe": "e38",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-006",
+   "type": "continuation",
+   "from": "legends_s1",
+   "to": "legends_s2",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-007",
+   "type": "continuation",
+   "from": "legends_s2",
+   "to": "legends_s3",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-008",
+   "type": "continuation",
+   "from": "legends_s3",
+   "to": "legends_s4",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-009",
+   "type": "continuation",
+   "from": "legends_s4",
+   "to": "legends_s5",
+   "from_universe": "e1",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-010",
+   "type": "continuation",
+   "from": "legends_s5",
+   "to": "legends_s6",
+   "from_universe": "prime",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-011",
+   "type": "continuation",
+   "from": "legends_s6",
+   "to": "legends_s7",
+   "from_universe": "prime",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-012",
+   "type": "continuation",
+   "from": "black_lightning_s1",
+   "to": "black_lightning_s2",
+   "from_universe": "bl",
+   "to_universe": "bl",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-013",
+   "type": "continuation",
+   "from": "black_lightning_s2",
+   "to": "black_lightning_s3",
+   "from_universe": "bl",
+   "to_universe": "bl",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-014",
+   "type": "continuation",
+   "from": "black_lightning_s3",
+   "to": "black_lightning_s4",
+   "from_universe": "bl",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-015",
+   "type": "continuation",
+   "from": "batwoman_s1",
+   "to": "batwoman_s2",
+   "from_universe": "e1",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-016",
+   "type": "continuation",
+   "from": "batwoman_s2",
+   "to": "batwoman_s3",
+   "from_universe": "prime",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-017",
+   "type": "continuation",
+   "from": "superman_lois_s1",
+   "to": "superman_lois_s2",
+   "from_universe": "sl",
+   "to_universe": "sl",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-018",
+   "type": "continuation",
+   "from": "superman_lois_s2",
+   "to": "superman_lois_s3",
+   "from_universe": "sl",
+   "to_universe": "sl",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-019",
+   "type": "continuation",
+   "from": "superman_lois_s3",
+   "to": "superman_lois_s4",
+   "from_universe": "sl",
+   "to_universe": "sl",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-020",
+   "type": "continuation",
+   "from": "flash_s2",
+   "to": "legends_s1",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Hawkgirl",
+    "Hawkman",
+    "Vandal Savage"
+   ],
+   "description": "Crossover 'Heroes Join Forces' führt Savage und die Hawks ein",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-021",
+   "type": "continuation",
+   "from": "arrow_s4",
+   "to": "legends_s1",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Hawkgirl",
+    "Hawkman",
+    "Vandal Savage"
+   ],
+   "description": "Crossover 'Legends of Yesterday' bereitet Legends vor",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-022",
+   "type": "crossover",
+   "from": "flash_s2",
+   "to": "supergirl_s1",
+   "from_universe": "e1",
+   "to_universe": "e38",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Barry Allen / The Flash"
+   ],
+   "description": "'Worlds Finest': Barry landet auf Erde-38",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-023",
+   "type": "crossover",
+   "from": "flash_s3",
+   "to": "supergirl_s2",
+   "from_universe": "e1",
+   "to_universe": "e38",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Barry Allen / The Flash",
+    "Cisco Ramon"
+   ],
+   "description": "'Invasion!': Barry & Cisco holen Kara; später Musical-Crossover 'Duet'",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-024",
+   "type": "crossover",
+   "from": "supergirl_s2",
+   "to": "legends_s2",
+   "from_universe": "e38",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Kara Danvers / Supergirl"
+   ],
+   "description": "'Invasion!' Teil 3: Kara kämpft auf Erde-1",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-025",
+   "type": "continuation",
+   "from": "arrow_s5",
+   "to": "legends_s2",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [],
+   "description": "'Invasion!' Teil 2 → Teil 3",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-026",
+   "type": "crossover",
+   "from": "supergirl_s3",
+   "to": "arrow_s6",
+   "from_universe": "e38",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Kara Danvers / Supergirl",
+    "Alex Danvers"
+   ],
+   "description": "'Crisis on Earth-X' Teil 1 → Teil 2",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-027",
+   "type": "continuation",
+   "from": "flash_s4",
+   "to": "legends_s3",
+   "from_universe": "e1",
+   "to_universe": "ex",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [],
+   "description": "'Crisis on Earth-X' Teil 3 → Teil 4",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-028",
+   "type": "crossover",
+   "from": "flash_s5",
+   "to": "supergirl_s4",
+   "from_universe": "e1",
+   "to_universe": "e38",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Barry Allen / The Flash",
+    "Oliver Queen / Green Arrow"
+   ],
+   "description": "'Elseworlds' Teil 1 → Teil 3",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-029",
+   "type": "reference",
+   "from": "arrow_s7",
+   "to": "batwoman_s1",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Kate Kane / Batwoman"
+   ],
+   "description": "'Elseworlds' Teil 2 führt Kate Kane ein",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-030",
+   "type": "reference",
+   "from": "supergirl_s4",
+   "to": "superman_lois_s1",
+   "from_universe": "e38",
+   "to_universe": "sl",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Clark Kent / Superman",
+    "Lois Lane"
+   ],
+   "description": "Hoechlins Clark und Tullochs Lois stammen aus Supergirl/Elseworlds; später eigene Erde",
+   "certainty": "disputed"
+  },
+  {
+   "id": "arrowverse-b-031",
+   "type": "crossover",
+   "from": "supergirl_s5",
+   "to": "flash_s6",
+   "from_universe": "e38",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Kara Danvers / Supergirl",
+    "Clark Kent / Superman",
+    "Lois Lane"
+   ],
+   "description": "'Crisis on Infinite Earths' Teil 1 → Teil 3",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-032",
+   "type": "continuation",
+   "from": "batwoman_s1",
+   "to": "flash_s6",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Kate Kane / Batwoman"
+   ],
+   "description": "'Crisis on Infinite Earths' Teil 2 → Teil 3",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-033",
+   "type": "crossover",
+   "from": "black_lightning_s3",
+   "to": "flash_s6",
+   "from_universe": "bl",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Jefferson Pierce / Black Lightning"
+   ],
+   "description": "Tie-in 'Earth Crisis': Jefferson wird in die Crisis geholt",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-034",
+   "type": "continuation",
+   "from": "arrow_s8",
+   "to": "legends_s5",
+   "from_universe": "e1",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": true,
+   "characters": [],
+   "description": "'Crisis on Infinite Earths' Teil 4 → Teil 5; danach gilt Erde-Prime",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-035",
+   "type": "reference",
+   "from": "supergirl_s6",
+   "to": "flash_s8",
+   "from_universe": "prime",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Alex Danvers / Sentinel"
+   ],
+   "description": "Gastauftritt im Event 'Armageddon'",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-036",
+   "type": "reference",
+   "from": "black_lightning_s4",
+   "to": "flash_s8",
+   "from_universe": "prime",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Jefferson Pierce / Black Lightning"
+   ],
+   "description": "Gastauftritt im Event 'Armageddon'",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-b-037",
+   "type": "reference",
+   "from": "batwoman_s3",
+   "to": "flash_s8",
+   "from_universe": "prime",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Ryan Wilder / Batwoman"
+   ],
+   "description": "Gastauftritt im Event 'Armageddon'",
+   "certainty": "confirmed"
+  }
+ ]
+}

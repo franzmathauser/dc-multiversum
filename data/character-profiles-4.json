@@ -1,0 +1,2042 @@
+{
+  "roman_sionis_mcgregor": {
+    "abilities": "Exzentrischer Nachtclubbesitzer und Gangsterboss in Gotham, der mit Grausamkeit und einem Netz aus Handlangern regiert.",
+    "weaknesses": "Launisch, eitel und unberechenbar; ohne seine Leute kein ernsthafter Kämpfer.",
+    "confidence": "high",
+    "source": null
+  },
+  "victor_zsasz_messina": {
+    "abilities": "Brutaler Handlanger von Roman Sionis, geschickt mit dem Messer und skrupellos bei Verhören.",
+    "weaknesses": "Völlig abhängig von seinem Boss; ein gewöhnlicher Mensch ohne besondere Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "barbara_minerva_wiig": {
+    "abilities": "Hochintelligente Gemmologin und Archäologin am Smithsonian; erlangt im Film übermenschliche Kraft, Schnelligkeit und Raubtierreflexe.",
+    "weaknesses": "Tiefe Unsicherheit und der Wunsch, bewundert zu werden, machen sie manipulierbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "maxwell_lord_pascal": {
+    "abilities": "Charismatischer Geschäftsmann und Fernsehpersönlichkeit, der die Macht des Traumsteins nutzt, um Wünsche zu erfüllen und dafür einen Preis zu nehmen.",
+    "weaknesses": "Getrieben von Geltungssucht; jede gewährte Wunscherfüllung hat für ihn selbst und andere Folgen.",
+    "confidence": "high",
+    "source": null
+  },
+  "asteria_carter": {
+    "abilities": "Legendäre Amazonenkriegerin, die einst eine goldene Rüstung trug und als eine der größten Kämpferinnen Themysciras gilt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "robert_dubois_elba": {
+    "abilities": "Elite-Söldner und Scharfschütze, der fast jede Waffe beherrscht und eine modulare Hightech-Ausrüstung trägt.",
+    "weaknesses": "Wird über seine Tochter erpresst; leidet unter einer Angst vor Ratten.",
+    "confidence": "high",
+    "source": null
+  },
+  "christopher_smith_cena": {
+    "abilities": "Ausgebildeter Kämpfer und Schütze mit Chromhelm, der für „Frieden“ buchstäblich jedes Mittel einsetzt; später mit einem Arsenal technisch aufgerüsteter Helme.",
+    "weaknesses": "Prägung durch einen rassistischen Vater; schwankt zwischen Härte und emotionaler Unsicherheit.",
+    "confidence": "high",
+    "source": null
+  },
+  "cleo_cazo_melchior": {
+    "abilities": "Kann mit einem vom Vater geerbten Gerät Ratten herbeirufen und steuern.",
+    "weaknesses": "Körperlich verwundbar und vom Gerät abhängig; neigt dazu, im Einsatz einzuschlafen.",
+    "confidence": "high",
+    "source": null
+  },
+  "abner_krill_dastmalchian": {
+    "abilities": "Feuert durch ein Experiment ätzende, explosive bunte Punkte aus seinem Körper ab.",
+    "weaknesses": "Muss die Punkte regelmäßig ausstoßen; schwer traumatisiert und sieht überall seine Mutter.",
+    "confidence": "high",
+    "source": null
+  },
+  "nanaue_stallone": {
+    "abilities": "Menschenähnlicher Hai mit enormer Kraft, Bisskraft und Widerstandsfähigkeit; kann unter Wasser atmen.",
+    "weaknesses": "Kindlich-naiv, leicht ablenkbar und immer hungrig.",
+    "confidence": "high",
+    "source": null
+  },
+  "gaius_grieves_capaldi": {
+    "abilities": "Genialer Wissenschaftler mit Kabeln im Schädel, der für die Regierung von Corto Maltese an Projekt Seestern arbeitet.",
+    "weaknesses": "Körperlich schwach und feige.",
+    "confidence": "high",
+    "source": null
+  },
+  "starro": {
+    "abilities": "Riesiger außerirdischer Seestern, der mit abgestoßenen kleinen Ablegern Menschen übernimmt und deren Körper steuert.",
+    "weaknesses": "Verletzlich gegenüber Angriffen auf sein Auge und gegenüber Ratten.",
+    "confidence": "high",
+    "source": null
+  },
+  "john_economos_agee": {
+    "abilities": "Technikexperte und Ingenieur des Teams, der Gefängnisse und Überwachungssysteme betreut und Ausrüstung bereitstellt.",
+    "weaknesses": "Kein Kämpfer; wird wegen seines Barts ständig aufgezogen.",
+    "confidence": "high",
+    "source": null
+  },
+  "emilia_harcourt_holland": {
+    "abilities": "Erfahrene Agentin mit Kampf- und Schusswaffenausbildung; diszipliniert und schlagkräftig.",
+    "weaknesses": "Wirkt abweisend und hält Menschen auf Distanz.",
+    "confidence": "high",
+    "source": null
+  },
+  "adrian_chase_stroma": {
+    "abilities": "Maskierter Selbstjustizler, der kaum Schmerz empfindet, schnell heilt und mit Schusswaffen umgehen kann.",
+    "weaknesses": "Fehlendes moralisches Gespür und naive Begeisterung für Gewalt.",
+    "confidence": "high",
+    "source": null
+  },
+  "leota_adebayo_brooks": {
+    "abilities": "Neueste Agentin im Team: aufmerksam, empathisch und loyal, lernt im Einsatz schnell dazu.",
+    "weaknesses": "Keine Kampferfahrung; zunächst unsicher mit Waffen.",
+    "confidence": "high",
+    "source": null
+  },
+  "clemson_murn_iwuji": {
+    "abilities": "Erfahrener Söldner und strenger Leiter des geheimen Teams um Peacemaker, taktisch versiert und kampfstark.",
+    "weaknesses": "Hält viele Informationen vor seinem Team zurück.",
+    "confidence": "high",
+    "source": null
+  },
+  "auggie_smith_patrick": {
+    "abilities": "Rassistischer Waffentüftler, der als White Dragon eine Rüstung trägt und Peacemakers Helme und Waffen gebaut hat.",
+    "weaknesses": "Blinder Hass und Starrsinn; ohne Rüstung ein alter Mann.",
+    "confidence": "high",
+    "source": null
+  },
+  "teth_adam_johnson": {
+    "abilities": "Antiker Champion mit Kräften der Götter: übermenschliche Stärke, Flug, Unverwundbarkeit und Blitzenergie.",
+    "weaknesses": "Kompromisslos und ohne Rücksicht auf Kollateralschäden.",
+    "confidence": "high",
+    "source": null
+  },
+  "carter_hall_hodge": {
+    "abilities": "Anführer der Justice Society mit mechanischen Nth-Metall-Flügeln, die Flug und Kampf in der Luft ermöglichen; kämpft mit einer Keule.",
+    "weaknesses": "Hält stur an Regeln fest und ist schnell überfordert, wenn Pläne scheitern.",
+    "confidence": "high",
+    "source": null
+  },
+  "kent_nelson_brosnan": {
+    "abilities": "Zauberer, der mit dem Helm des Nabu mächtige Magie, Visionen der Zukunft und Kraftfelder einsetzt.",
+    "weaknesses": "Ohne den Helm ein alternder Mann; seine Visionen haben einen Preis.",
+    "confidence": "high",
+    "source": null
+  },
+  "maxine_hunkel_swindell": {
+    "abilities": "Kann Wind und Wirbelstürme erzeugen und steuern sowie fliegen.",
+    "weaknesses": "Noch unerfahren im Einsatz ihrer Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "albert_rothstein_centineo": {
+    "abilities": "Kann seinen Körper vergrößern und dadurch enorme Kraft und Masse gewinnen.",
+    "weaknesses": "Unerfahren und tollpatschig, überschätzt sich gern.",
+    "confidence": "high",
+    "source": null
+  },
+  "adrianna_tomaz_shahi": {
+    "abilities": "Professorin und Widerstandskämpferin in Kahndaq, die die Krone des Sabbac sucht; mutig und durchsetzungsstark.",
+    "weaknesses": "Normale Sterbliche ohne Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "ishmael_gregor_kenzari": {
+    "abilities": "Anführer der kriminellen Organisation Intergang, gerissen und machthungrig; strebt nach der Macht der Krone des Sabbac.",
+    "weaknesses": "Rücksichtsloser Ehrgeiz.",
+    "confidence": "high",
+    "source": null
+  },
+  "nora_allen_verdu": {
+    "abilities": "Barry Allens liebevolle Mutter, deren Schicksal sein Handeln stark prägt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "kara_zorel_calle": {
+    "abilities": "Kryptonierin mit Superkraft, Flug, Hitzeblick und Unverwundbarkeit in dieser veränderten Zeitlinie.",
+    "weaknesses": "Nach langer Gefangenschaft ohne Sonnenlicht zunächst geschwächt; verletzlich durch Kryptonit.",
+    "confidence": "high",
+    "source": null
+  },
+  "jaime_reyes_mariduena": {
+    "abilities": "Junger Hochschulabsolvent, der mit dem Skarabäus verschmilzt und eine Alien-Rüstung mit Flug, Waffen und Schutzschild erhält.",
+    "weaknesses": "Kontrolliert den Skarabäus zunächst kaum; stark an seine Familie gebunden.",
+    "confidence": "high",
+    "source": null
+  },
+  "victoria_kord_sarandon": {
+    "abilities": "Skrupellose Chefin von Kord Industries, die Rüstungstechnik und den Skarabäus für ihr OMAC-Projekt nutzen will.",
+    "weaknesses": "Arroganz und Machtgier.",
+    "confidence": "high",
+    "source": null
+  },
+  "jenny_kord_marquezine": {
+    "abilities": "Erbin von Kord Industries mit Technikverstand und Zugang zum Erbe ihres Vaters Ted Kord.",
+    "weaknesses": "Ohne Superkräfte und gegen ihre Tante zunächst machtlos.",
+    "confidence": "high",
+    "source": null
+  },
+  "conrad_carapax_trujillo": {
+    "abilities": "Kybernetisch aufgerüsteter Elitesoldat von Kord Industries mit OMAC-Rüstung und schweren Waffen.",
+    "weaknesses": "Von Victoria Kord kontrolliert und benutzt.",
+    "confidence": "high",
+    "source": null
+  },
+  "rudy_reyes_lopez": {
+    "abilities": "Jaimes exzentrischer Onkel, ein findiger Technikbastler mit verschwörungsfreudigem Humor.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "milagro_reyes_escobar": {
+    "abilities": "Jaimes schlagfertige Schwester, klug und loyal zur Familie.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "bruce_wayne_keaton": {
+    "abilities": "Milliardär, der als Batman mit Gadgets, Batmobil und Batwing gegen Gothams Verbrecher kämpft; ausgebildeter Kämpfer und Detektiv.",
+    "weaknesses": "Ohne Superkräfte und verletzlich; zurückgezogen und emotional verschlossen.",
+    "confidence": "high",
+    "source": null
+  },
+  "bruce_wayne_clooney": {
+    "abilities": "Milliardär und Batman mit großem Arsenal an Gadgets und Fahrzeugen; erfahrener Kämpfer und Detektiv.",
+    "weaknesses": "Menschlich verwundbar; ringt mit Vertrauen gegenüber seinen Partnern.",
+    "confidence": "high",
+    "source": null
+  },
+  "bruce_wayne_west": {
+    "abilities": "Batman der 1960er: hervorragender Kämpfer, Detektiv und Erfinder mit Bat-Gürtel voller Spezialgeräte.",
+    "weaknesses": "Ohne Superkräfte; folgt einem strengen Moralkodex.",
+    "confidence": "high",
+    "source": null
+  },
+  "clark_kent_reeve": {
+    "abilities": "Kryptonier mit Superkraft, Flug, Unverwundbarkeit, Röntgen- und Hitzeblick; tarnt sich als schüchterner Reporter.",
+    "weaknesses": "Kryptonit raubt ihm die Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "kara_zorel_slater": {
+    "abilities": "Supergirl aus Argo City mit kryptonischen Kräften wie Flug, Stärke und Unverwundbarkeit.",
+    "weaknesses": "Verwundbar durch Magie und die Phantomzone; noch unerfahren auf der Erde.",
+    "confidence": "high",
+    "source": null
+  },
+  "clark_kent_cage": {
+    "abilities": "Superman aus einer anderen Welt mit den klassischen kryptonischen Kräften; nur kurz zu sehen.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "joker_phoenix": {
+    "abilities": "Arthur Fleck ist ein psychisch kranker Partyclown und erfolgloser Stand-up-Comedian, der zunehmend gewalttätig wird.",
+    "weaknesses": "Leidet an einer Störung mit unkontrollierbarem Lachen und an tiefer Isolation.",
+    "confidence": "high",
+    "source": null
+  },
+  "murray_franklin_de_niro": {
+    "abilities": "Beliebter Late-Night-Talkmaster, der mit Spott und Showtalent sein Publikum unterhält.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "sophie_dumond_beetz": {
+    "abilities": "Alleinerziehende Mutter und Nachbarin von Arthur Fleck im selben Wohnhaus.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "penny_fleck_conroy": {
+    "abilities": "Arthurs kranke Mutter, die ihm ihr Leben lang Briefe an Thomas Wayne schreibt.",
+    "weaknesses": "Körperlich und psychisch angeschlagen.",
+    "confidence": "high",
+    "source": null
+  },
+  "thomas_wayne_cullen": {
+    "abilities": "Reicher Geschäftsmann und Bürgermeisterkandidat in Gotham mit großem Einfluss.",
+    "weaknesses": "Herablassend gegenüber Gothams Armen.",
+    "confidence": "high",
+    "source": null
+  },
+  "lee_quinzel_gaga": {
+    "abilities": "Patientin in Arkham, charismatisch und manipulativ, die Arthur mit Musik und Leidenschaft in ihren Bann zieht.",
+    "weaknesses": "Fixiert auf das Bild des Jokers statt auf Arthur selbst.",
+    "confidence": "high",
+    "source": null
+  },
+  "harvey_dent_lawtey": {
+    "abilities": "Ehrgeiziger Staatsanwalt in Gotham, der den Prozess gegen Arthur Fleck führt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "jackie_sullivan_gleeson": {
+    "abilities": "Wärter in Arkham, der die Insassen mit Spott und Härte behandelt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "maryanne_stewart_keener": {
+    "abilities": "Arthurs Verteidigerin, die auf seine psychische Erkrankung als Strategie setzt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "gary_puddles_gill": {
+    "abilities": "Arthurs früherer Kollege als Partyclown, freundlich und verletzlich.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "bruce_wayne_pattinson": {
+    "abilities": "Junger Batman im zweiten Jahr seines Kampfes: guter Ermittler, harter Nahkämpfer mit Panzeranzug, Gadgets und selbst gebautem Batmobil.",
+    "weaknesses": "Ohne Superkräfte, emotional abgeschottet und anfangs von Rache getrieben.",
+    "confidence": "high",
+    "source": null
+  },
+  "selina_kyle_kravitz": {
+    "abilities": "Gewandte Einbrecherin und Kampfsportlerin, die in Gothams Unterwelt als Kellnerin arbeitet und dort gut vernetzt ist.",
+    "weaknesses": "Handelt aus persönlichen Motiven und vertraut kaum jemandem.",
+    "confidence": "high",
+    "source": null
+  },
+  "edward_nashton_dano": {
+    "abilities": "Hochintelligenter Forensik-Buchhalter, der als Riddler mit Rätseln, Chiffren und Onlinekontakten Gothams Eliten bloßstellt.",
+    "weaknesses": "Besessen und ohne Kampffähigkeiten.",
+    "confidence": "high",
+    "source": null
+  },
+  "penguin_farrell": {
+    "abilities": "Gerissener Gangster und Nachtclubbetreiber, der sich mit Charme, Brutalität und Bauernschläue nach oben arbeitet.",
+    "weaknesses": "Hinkt seit Geburt und wird von der Unterwelt unterschätzt; starke Bindung an seine Mutter.",
+    "confidence": "high",
+    "source": null
+  },
+  "james_gordon_wright": {
+    "abilities": "Ehrlicher Lieutenant der Gotham Police, einer der wenigen, die Batman vertrauen und mit ihm ermitteln.",
+    "weaknesses": "Steht in einer korrupten Polizei weitgehend allein.",
+    "confidence": "high",
+    "source": null
+  },
+  "alfred_pennyworth_serkis": {
+    "abilities": "Bruce Waynes Butler und Vertrauter mit Vergangenheit beim Geheimdienst; versiert in Technik und Codes.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "carmine_falcone_turturro": {
+    "abilities": "Mächtigster Mafiaboss Gothams mit Kontakten in Polizei, Justiz und Politik.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "gil_colson_sarsgaard": {
+    "abilities": "Bezirksstaatsanwalt von Gotham mit Verbindungen in die Unterwelt.",
+    "weaknesses": "Erpressbar durch seine Spielschulden und Verfehlungen.",
+    "confidence": "high",
+    "source": null
+  },
+  "bella_real_lawson": {
+    "abilities": "Junge Bürgermeisterkandidatin, die Gotham von Korruption befreien will.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "joker_keoghan": {
+    "abilities": "Unbekannter Insasse in Arkham, der sich nur kurz zeigt und als Joker angedeutet wird.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "sofia_falcone_milioti": {
+    "abilities": "Tochter von Carmine Falcone, nach Jahren in Arkham entlassen; intelligent, kalt kalkulierend und skrupellos im Machtkampf.",
+    "weaknesses": "Ihr Ruf und ihre Vergangenheit lassen sie in der Familie misstrauen.",
+    "confidence": "high",
+    "source": null
+  },
+  "victor_aguilar_feliz": {
+    "abilities": "Junger Mann aus den Narrows, der als Fahrer und Helfer von Oz Cobb in die Unterwelt gerät; findig und lernwillig.",
+    "weaknesses": "Unerfahren, mit Sprachfehler und ohne Rückhalt nach dem Verlust seiner Familie.",
+    "confidence": "high",
+    "source": null
+  },
+  "francis_cobb_oconnell": {
+    "abilities": "Oz Cobbs Mutter, scharfsinnig und mit großem Einfluss auf ihren Sohn.",
+    "weaknesses": "Gesundheitlich angeschlagen und zunehmend verwirrt.",
+    "confidence": "high",
+    "source": null
+  },
+  "salvatore_maroni_brown": {
+    "abilities": "Inhaftierter Gangsterboss der Maroni-Familie, Rivale der Falcones.",
+    "weaknesses": "Sitzt im Gefängnis und muss die Geschäfte delegieren.",
+    "confidence": "high",
+    "source": null
+  },
+  "nadia_maroni_aghdashloo": {
+    "abilities": "Ehefrau von Salvatore Maroni, die die Geschäfte der Familie draußen führt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "alberto_falcone_zegen": {
+    "abilities": "Sohn von Carmine Falcone, ein lebensfroher Erbe der Familie.",
+    "weaknesses": "Unvorsichtig und impulsiv.",
+    "confidence": "high",
+    "source": null
+  },
+  "eve_karlo_ejogo": {
+    "abilities": "Escort in Gotham und langjährige Bekannte von Oz Cobb, die viel über die Unterwelt weiß.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "julian_rush_rossi": {
+    "abilities": "Psychiater in Arkham, der für die Falcones arbeitet.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "harvey_dent_stan": {
+    "abilities": "Gothams Politiker und Staatsanwalt Harvey Dent in „The Batman Part II“; Details zur Rolle sind vor Kinostart kaum bekannt.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "gilda_dent_johansson": {
+    "abilities": "Harvey Dents Ehefrau in „The Batman Part II“; Einzelheiten zur Rolle wurden vor Kinostart nicht veröffentlicht.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "rick_flag_sr_grillo": {
+    "abilities": "Erfahrener Soldat und Leiter der Task Force M, der die Monster der Creature Commandos führt.",
+    "weaknesses": "Persönliche Verluste trüben sein Urteil.",
+    "confidence": "high",
+    "source": null
+  },
+  "bride_varma": {
+    "abilities": "Künstlich erschaffene, wiederbelebte Frau mit übermenschlicher Kraft, Ausdauer und Kampfgeschick; kaum zu töten.",
+    "weaknesses": "Kühle Distanz zu allen anderen; unklare Erinnerungen an ihre Herkunft.",
+    "confidence": "high",
+    "source": null
+  },
+  "eric_frankenstein_harbour": {
+    "abilities": "Aus Leichenteilen erschaffenes, extrem widerstandsfähiges Wesen mit großer Kraft.",
+    "weaknesses": "Besessen von der Braut und emotional unberechenbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "nina_mazursky_chao": {
+    "abilities": "Amphibische Wissenschaftlerin, die unter Wasser atmen und schwimmen kann; klug und mitfühlend.",
+    "weaknesses": "Braucht ständig Feuchtigkeit und trägt dafür einen Schutzanzug.",
+    "confidence": "high",
+    "source": null
+  },
+  "alexander_sartorius_tudyk": {
+    "abilities": "Wissenschaftler, dessen Körper brennenden Phosphor enthält; kann Feuer und giftige Dämpfe freisetzen.",
+    "weaknesses": "Ohne Haut kaum menschlich; für Umgebung und Verbündete gefährlich.",
+    "confidence": "high",
+    "source": null
+  },
+  "gi_robot_gunn": {
+    "abilities": "Kampfroboter aus dem Zweiten Weltkrieg mit eingebauten Waffen, programmiert auf den Kampf gegen Nazis.",
+    "weaknesses": "Kennt keinen anderen Lebenszweck und versteht moderne Konflikte kaum.",
+    "confidence": "high",
+    "source": null
+  },
+  "weasel_gunn": {
+    "abilities": "Wildes, wieselartiges Wesen mit scharfen Zähnen und Krallen, das nur Laute von sich gibt.",
+    "weaknesses": "Kann nicht schwimmen und ist kaum kontrollierbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "circe_chalotra": {
+    "abilities": "Mächtige Zauberin, die Illusionen, Flüche und Gestaltwandel einsetzt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "ilana_rostovic_bakalova": {
+    "abilities": "Prinzessin und Thronerbin von Pokolistan, gebildet und politisch geschickt; steht im Zentrum der Mission der Creature Commandos.",
+    "weaknesses": "Keine Kampffähigkeiten.",
+    "confidence": "high",
+    "source": null
+  },
+  "clark_kent_corenswet": {
+    "abilities": "Kryptonier mit Superkraft, Flug, Hitzeblick, Kälteatem und Supersinnen; arbeitet als Reporter beim Daily Planet.",
+    "weaknesses": "Kryptonit schwächt ihn; zudem idealistisch und emotional leicht verletzbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "lois_lane_brosnahan": {
+    "abilities": "Hartnäckige Investigativreporterin beim Daily Planet mit scharfem Verstand und kritischen Fragen.",
+    "weaknesses": "Ohne Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "lex_luthor_hoult": {
+    "abilities": "Genialer Milliardär und Chef von LexCorp mit Zugriff auf Hightech, Waffen und Söldner.",
+    "weaknesses": "Besessen von seinem Neid auf Superman.",
+    "confidence": "high",
+    "source": null
+  },
+  "guy_gardner_fillion": {
+    "abilities": "Green Lantern mit Machtring, der Energiekonstrukte erzeugt und Flug ermöglicht; Mitglied der Justice Gang.",
+    "weaknesses": "Großspurig, impulsiv und kein Teamplayer.",
+    "confidence": "high",
+    "source": null
+  },
+  "kendra_saunders_merced": {
+    "abilities": "Hawkgirl mit Flügeln, die fliegen kann und mit einem Streitkolben kämpft.",
+    "weaknesses": "Ungeduldig und gnadenlos im Kampf.",
+    "confidence": "high",
+    "source": null
+  },
+  "michael_holt_gathegi": {
+    "abilities": "Genialer Wissenschaftler, der mit schwebenden T-Sphären Hologramme, Portale und Energiefelder erzeugt.",
+    "weaknesses": "Ohne Superkräfte und im Nahkampf eher verwundbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "rex_mason_carrigan": {
+    "abilities": "Kann Teile seines Körpers in jedes chemische Element verwandeln.",
+    "weaknesses": "Leidet unter seiner Verwandlung und wird erpresst.",
+    "confidence": "high",
+    "source": null
+  },
+  "jimmy_olsen_gisondo": {
+    "abilities": "Fotograf beim Daily Planet mit guten Kontakten und ruhigem Charme.",
+    "weaknesses": "Ohne Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "angela_spica_de_faria": {
+    "abilities": "Mit Nanotechnologie verschmolzene Superheldin, die fliegen und ihren Körper zu Waffen und Werkzeugen formen kann.",
+    "weaknesses": "Steht unter Luthors Einfluss.",
+    "confidence": "high",
+    "source": null
+  },
+  "eve_teschmacher_sampaio": {
+    "abilities": "Luthors Freundin und Assistentin mit Zugang zu seinen Geschäften; wirkt oberflächlich, ist aber aufmerksamer als gedacht.",
+    "weaknesses": "Ohne Kampffähigkeiten.",
+    "confidence": "high",
+    "source": null
+  },
+  "perry_white_pierce": {
+    "abilities": "Chefredakteur des Daily Planet mit Gespür für gute Geschichten.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "maxwell_lord_gunn": {
+    "abilities": "Geschäftsmann, der die Justice Gang finanziert und neue Mitglieder rekrutiert.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "kara_zorel_alcock": {
+    "abilities": "Kryptonierin mit Superkraft, Flug, Hitzeblick und Unverwundbarkeit; Supermans Cousine und erfahren im All.",
+    "weaknesses": "Kryptonit schwächt sie; trägt das Trauma von Kryptons Untergang und zeigt sich zynisch.",
+    "confidence": "high",
+    "source": null
+  },
+  "krypto_dcu": {
+    "abilities": "Superhund mit kryptonischen Kräften wie Flug, Superkraft und Unverwundbarkeit.",
+    "weaknesses": "Undiszipliniert und gehorcht kaum.",
+    "confidence": "high",
+    "source": null
+  },
+  "keith_smith_denman": {
+    "abilities": "Chris Smiths älterer Bruder, der in Peacemakers Leben eine prägende Rolle spielt.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": "https://en.wikipedia.org/wiki/Peacemaker_season_2"
+  },
+  "langston_fleury_meadows": {
+    "abilities": "Agent von A.R.G.U.S. unter Rick Flag Sr.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": "https://en.wikipedia.org/wiki/Peacemaker_season_2"
+  },
+  "sasha_bordeaux_rodriguez": {
+    "abilities": "Agentin von A.R.G.U.S., ausgebildet in Kampf und Ermittlung, arbeitet für Rick Flag Sr.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": "https://en.wikipedia.org/wiki/Peacemaker_season_2"
+  },
+  "judomaster_le": {
+    "abilities": "Meisterhafter Kampfsportler, extrem schnell und akrobatisch; wird wegen seiner Größe ständig unterschätzt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "ruthye_marye_knoll_ridley": {
+    "abilities": "Mutiges Mädchen von einem fernen Planeten, das Gerechtigkeit für ihre Familie sucht.",
+    "weaknesses": "Ohne Kräfte und Kampferfahrung.",
+    "confidence": "high",
+    "source": null
+  },
+  "krem_schoenaerts": {
+    "abilities": "Skrupelloser Bandit und Anführer einer Söldnertruppe, der Krypto vergiftet und Karas Schiff stiehlt.",
+    "weaknesses": "Grausam und rücksichtslos, aber nicht unverwundbar.",
+    "confidence": "high",
+    "source": "https://www.empireonline.com/movies/reviews/supergirl-2026/"
+  },
+  "lobo_momoa": {
+    "abilities": "Kopfgeldjäger mit enormer Kraft und fast unbegrenzter Regenerationsfähigkeit.",
+    "weaknesses": "Rüpelhaft, triebgesteuert und unberechenbar.",
+    "confidence": "medium",
+    "source": null
+  },
+  "zorel_krumholtz": {
+    "abilities": "Karas Vater, Wissenschaftler aus Argo City.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "alura_inze_beecham": {
+    "abilities": "Karas Mutter aus Argo City.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "hal_jordan_chandler": {
+    "abilities": "Erfahrener Green Lantern und früherer Testpilot, der mit seinem Machtring Konstrukte erzeugt und fliegen kann.",
+    "weaknesses": "Der Ring hängt von Willenskraft ab; Hal ist sturköpfig und vom Alter gezeichnet.",
+    "confidence": "high",
+    "source": "https://www.techradar.com/streaming/hbo-max/lanterns-hub"
+  },
+  "john_stewart_pierre": {
+    "abilities": "Neuer Green Lantern und früherer Marine, der mit dem Machtring Konstrukte erzeugt und fliegen kann.",
+    "weaknesses": "Noch unerfahren als Lantern.",
+    "confidence": "high",
+    "source": "https://www.techradar.com/streaming/hbo-max/lanterns-hub"
+  },
+  "sinestro_thomsen": {
+    "abilities": "Hochrangiges Mitglied des Green Lantern Corps mit Machtring und großer Erfahrung.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "kerry_kane_macdonald": {
+    "abilities": "Bodenständige Sheriffin einer Kleinstadt im Mittleren Westen, ihrer Familie und Gemeinde eng verbunden.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": "https://www.comingsoon.net/?p=1872218"
+  },
+  "william_macon_dillahunt": {
+    "abilities": "Selbstgerechter, verschwörungsgläubiger Mann, der seinen Ehrgeiz hinter Charme versteckt.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": "https://www.flickeringmyth.com/lanterns-adds-garret-dillahunt-and-kelly-macdonald/"
+  },
+  "billy_macon_ritter": {
+    "abilities": "Sohn von William Macon in der Kleinstadt, in der die Lanterns ermitteln.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "zoe_stewart_jagannathan": {
+    "abilities": "John Stewarts Mutter, die ihrem Sohn nahesteht.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "antaan_ben_victor": {
+    "abilities": "Außerirdischer Anführer, der Rache für sein Volk sucht und John Stewart auf die Suche nach einem verborgenen Manhunter schickt.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": "https://www.slashfilm.com/2253126/antaan-lanterns-hbo-actor-paul-ben-victor/"
+  },
+  "matt_hagen_harries": {
+    "abilities": "Aufstrebender Schauspieler, der nach einer Entstellung durch ein Experiment zu formbarem Lehm wird und Gestalt und Gesicht verändern kann.",
+    "weaknesses": "Sein Körper ist instabil; Wut und Verzweiflung treiben ihn.",
+    "confidence": "medium",
+    "source": "https://www.techradar.com/streaming/entertainment/clayface-hub"
+  },
+  "caitlyn_corr_ackie": {
+    "abilities": "Wissenschaftlerin, die mit Nanotechnologie an Heilmethoden forscht und zu der Matt Hagen um Hilfe kommt.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": "https://www.tvinsider.com/1277125/clayface-plot-cast-premiere-date-trailer-details/"
+  },
+  "brainiac_eidinger": {
+    "abilities": "Außerirdischer Superintellekt und Bösewicht im angekündigten Film „Man of Tomorrow“; Details sind noch nicht bekannt.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "james_gordon_mckenzie": {
+    "abilities": "Idealistischer junger Detective der Gotham Police mit Kriegserfahrung, unbestechlich und hartnäckig.",
+    "weaknesses": "Neigt zu Alleingängen und Gewalt, wenn er sich im Recht glaubt.",
+    "confidence": "high",
+    "source": null
+  },
+  "bruce_wayne_mazouz": {
+    "abilities": "Junger Erbe der Wayne-Familie, hochintelligent und zielstrebig, trainiert Kampf und Ermittlung.",
+    "weaknesses": "Noch ein Teenager, emotional verletzlich und unerfahren.",
+    "confidence": "high",
+    "source": null
+  },
+  "oswald_cobblepot_taylor": {
+    "abilities": "Gerissener Aufsteiger der Unterwelt, der mit Intrigen, Verrat und Opportunismus nach Macht strebt.",
+    "weaknesses": "Körperlich schwach mit hinkendem Bein; abhängig von Anerkennung.",
+    "confidence": "high",
+    "source": null
+  },
+  "selina_kyle_bicondova": {
+    "abilities": "Straßenkind und geschickte Diebin, wendig und furchtlos.",
+    "weaknesses": "Misstraut allen und handelt oft impulsiv.",
+    "confidence": "high",
+    "source": null
+  },
+  "alfred_pennyworth_pertwee": {
+    "abilities": "Butler und Ziehvater von Bruce, ehemaliger britischer Soldat mit Kampferfahrung.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "harvey_bullock_logue": {
+    "abilities": "Erfahrener, abgebrühter Detective, Partner von Jim Gordon, gut vernetzt in Gothams Halbwelt.",
+    "weaknesses": "Anfangs korruptionsanfällig und bequem.",
+    "confidence": "high",
+    "source": null
+  },
+  "edward_nygma_smith": {
+    "abilities": "Forensiker der Gotham Police mit Vorliebe für Rätsel und brillantem analytischem Verstand.",
+    "weaknesses": "Sozial ungeschickt und psychisch instabil.",
+    "confidence": "high",
+    "source": null
+  },
+  "fish_mooney_pinkett_smith": {
+    "abilities": "Ehrgeizige Nachtclubbesitzerin und Gangsterin, die mit Verführung und Härte nach der Macht greift.",
+    "weaknesses": "Ihr Ehrgeiz macht sie angreifbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "jerome_valeska_monaghan": {
+    "abilities": "Junger, charismatischer Psychopath, der mit Chaos und Lachen Gotham in Angst versetzt.",
+    "weaknesses": "Völlig unberechenbar und selbstzerstörerisch.",
+    "confidence": "high",
+    "source": null
+  },
+  "barbara_kean_richards": {
+    "abilities": "Gordons ehemalige Verlobte aus reichem Hause, die sich zur unberechenbaren Unterweltgröße entwickelt.",
+    "weaknesses": "Emotional instabil.",
+    "confidence": "high",
+    "source": null
+  },
+  "leslie_thompkins_baccarin": {
+    "abilities": "Ärztin und Gerichtsmedizinerin der Gotham Police, klug und mitfühlend.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "lucius_fox_chalk": {
+    "abilities": "Brillanter Ingenieur bei Wayne Enterprises und später Forensiker der Gotham Police.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "segel_cuffe": {
+    "abilities": "Enkel von Val-El, ein schlagfertiger Gauner aus der Unterschicht Kryptons, der das Erbe seiner verbannten Familie antritt.",
+    "weaknesses": "Ohne Superkräfte und anfangs politisch naiv.",
+    "confidence": "high",
+    "source": null
+  },
+  "adam_strange_sipos": {
+    "abilities": "Mensch von der Erde, der mit einem Zeta-Strahl in die Vergangenheit Kryptons reist, um Superman zu retten.",
+    "weaknesses": "Tollpatschig und abhängig von seiner Technik.",
+    "confidence": "high",
+    "source": null
+  },
+  "lyta_zod_campbell": {
+    "abilities": "Kadettin der Militärgilde Kryptons, gut ausgebildete Kämpferin.",
+    "weaknesses": "Zwischen Pflicht und Gefühlen hin- und hergerissen.",
+    "confidence": "high",
+    "source": null
+  },
+  "nyssa_vex_day": {
+    "abilities": "Tochter des Primus-Magistraten, intelligente und berechnende Strategin der Justizgilde.",
+    "weaknesses": "Ihre Loyalität ist wechselhaft.",
+    "confidence": "high",
+    "source": null
+  },
+  "devem_pierre": {
+    "abilities": "Offizier der Militärgilde und Rivale von Seg-El, ehrgeizig und kampferfahren.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "brainiac_ritson": {
+    "abilities": "Außerirdische Intelligenz, die ganze Städte sammelt und deren Bewohner ausspäht; kann Geist und Technik übernehmen.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "dru_zod_salmon": {
+    "abilities": "Kampferprobter General aus einer möglichen Zukunft Kryptons, der mit eiserner Disziplin herrscht.",
+    "weaknesses": "Kompromisslos und machtbesessen.",
+    "confidence": "high",
+    "source": null
+  },
+  "lobo_scanlan": {
+    "abilities": "Intergalaktischer Kopfgeldjäger mit enormer Kraft und Regenerationsfähigkeit.",
+    "weaknesses": "Rüpelhaft und nur auf eigenen Vorteil bedacht.",
+    "confidence": "high",
+    "source": null
+  },
+  "valel_mcelhinney": {
+    "abilities": "Seg-Els Großvater, visionärer Wissenschaftler, der die Gefahren für Krypton vorhersieht.",
+    "weaknesses": "Gilt in Krypton als Verräter.",
+    "confidence": "high",
+    "source": null
+  },
+  "chloe_decker_german": {
+    "abilities": "Detective beim LAPD, eine scharfsinnige und hartnäckige Ermittlerin mit Gespür für Lügen.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "mazikeen_brandt": {
+    "abilities": "Dämonin und kampferfahrene Leibwächterin, später Kopfgeldjägerin; extrem stark und schnell.",
+    "weaknesses": "Hat Schwierigkeiten mit menschlichen Gefühlen.",
+    "confidence": "high",
+    "source": null
+  },
+  "amenadiel_woodside": {
+    "abilities": "Engel und Lucifers Bruder, der die Zeit verlangsamen kann und mit großer Kraft kämpft.",
+    "weaknesses": "Seine Kräfte hängen von seinem Glauben und seiner Selbstsicherheit ab.",
+    "confidence": "high",
+    "source": null
+  },
+  "linda_martin_harris": {
+    "abilities": "Therapeutin von Lucifer und später seiner Freunde; empathisch und klug.",
+    "weaknesses": "Gewöhnlicher Mensch ohne Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "dan_espinoza_alejandro": {
+    "abilities": "Detective beim LAPD und Chloes Ex-Mann, erfahrener Ermittler.",
+    "weaknesses": "Unsicher und anfällig für Fehlentscheidungen.",
+    "confidence": "high",
+    "source": null
+  },
+  "ella_lopez_garcia": {
+    "abilities": "Fröhliche Forensikerin des LAPD mit großer Fachkenntnis und Spürsinn.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "charlotte_richards_helfer": {
+    "abilities": "Scharfsinnige Anwältin mit Erfahrung in Strafrecht und Verhandlungstaktik.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "cain_welling": {
+    "abilities": "Unsterblicher, der durch ein göttliches Mal nicht sterben kann; tritt als Polizeilieutenant Marcus Pierce auf.",
+    "weaknesses": "Leidet unter seiner endlosen Existenz.",
+    "confidence": "high",
+    "source": null
+  },
+  "eve_lavi": {
+    "abilities": "Die erste Frau aus dem Paradies, lebenslustig, charmant und neugierig auf die Welt.",
+    "weaknesses": "Impulsiv und emotional abhängig von anderen.",
+    "confidence": "high",
+    "source": null
+  },
+  "kory_anders_diop": {
+    "abilities": "Außerirdische Prinzessin von Tamaran, die fliegen und Energiestöße aus den Händen schleudern kann.",
+    "weaknesses": "Fremd auf der Erde; ihre Kräfte hängen an ihren Emotionen.",
+    "confidence": "high",
+    "source": null
+  },
+  "gar_logan_potter": {
+    "abilities": "Kann sich in verschiedene grüne Tiere verwandeln; gutmütig und loyal.",
+    "weaknesses": "Kontrolliert seine Verwandlungen nicht immer.",
+    "confidence": "high",
+    "source": null
+  },
+  "donna_troy_leslie": {
+    "abilities": "Von Amazonen ausgebildete Kämpferin mit übermenschlicher Kraft und einem goldenen Lasso.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "bruce_wayne_glen": {
+    "abilities": "Gealterter Batman und Mentor von Dick Grayson, noch immer kampfstark und ein brillanter Stratege.",
+    "weaknesses": "Von Schuldgefühlen geplagt.",
+    "confidence": "high",
+    "source": null
+  },
+  "conner_kent_orpin": {
+    "abilities": "Klon mit kryptonischen Kräften wie Superkraft, Flug, Hitzeblick und Unverwundbarkeit.",
+    "weaknesses": "Kryptonit schwächt ihn; noch unerfahren.",
+    "confidence": "high",
+    "source": null
+  },
+  "rose_wilson_zhang": {
+    "abilities": "Ausgebildete Kämpferin mit erhöhter Schnelligkeit und Heilung, geschickt mit Schwert und Waffen.",
+    "weaknesses": "Hin- und hergerissen zwischen Loyalitäten.",
+    "confidence": "high",
+    "source": null
+  },
+  "slade_wilson_morales": {
+    "abilities": "Söldner mit verstärkten Reflexen, Kraft und Heilung, meisterhafter Stratege und Kämpfer.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "trigon_dever": {
+    "abilities": "Interdimensionaler Dämon mit gewaltigen Kräften, der in die Welt der Menschen eindringen will.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "jonathan_crane_kartheiser": {
+    "abilities": "Psychiater und Chemiker, der mit Angstgas Menschen manipuliert.",
+    "weaknesses": "Körperlich schwach.",
+    "confidence": "high",
+    "source": null
+  },
+  "barbara_gordon_welch": {
+    "abilities": "Kommissarin der Gotham Police und erfahrene Ermittlerin, sitzt im Rollstuhl.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "komandria_lewis": {
+    "abilities": "Tamaraneanerin und Korys Schwester, kann fliegen und Energie schleudern.",
+    "weaknesses": "Rachsüchtig und verbittert.",
+    "confidence": "high",
+    "source": null
+  },
+  "sebastian_sanger_morgan": {
+    "abilities": "Charismatischer Anführer einer Sekte, der Gefolgsleute mit Blutmagie und Überzeugungskraft lenkt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "mother_mayhem_potente": {
+    "abilities": "Anführerin der Church of Blood, die mit Fanatismus und Magie Gefolgsleute an sich bindet.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "lex_luthor_welliver": {
+    "abilities": "Genialer Wissenschaftler und Geschäftsmann, beteiligt an der Erschaffung von Superboy.",
+    "weaknesses": "Arrogant und manipulativ.",
+    "confidence": "high",
+    "source": null
+  },
+  "niles_caulder_dalton": {
+    "abilities": "Genialer Wissenschaftler und Arzt, der die Mitglieder der Doom Patrol aufnimmt und betreut; lebt ungewöhnlich lange.",
+    "weaknesses": "Sitzt im Rollstuhl und verschweigt seinen Schützlingen vieles.",
+    "confidence": "high",
+    "source": null
+  },
+  "eric_morden_tudyk": {
+    "abilities": "Mr. Nobody kann die Realität verzerren, Menschen in den Wahnsinn treiben und durchbricht als Erzähler die vierte Wand.",
+    "weaknesses": "Sein Ego und seine Rachsucht.",
+    "confidence": "high",
+    "source": null
+  },
+  "dorothy_spinner_shapiro": {
+    "abilities": "Niles Caulders Tochter, die imaginäre Freunde mit eigener Macht in die Wirklichkeit rufen kann.",
+    "weaknesses": "Ein Kind, das ihre gefährlichen Kräfte nur begrenzt kontrolliert.",
+    "confidence": "high",
+    "source": null
+  },
+  "laura_de_mille_gomez": {
+    "abilities": "Gestaltwandlerin und Spionin, die ihr Aussehen und ihre Gestalt verändern kann.",
+    "weaknesses": "Leidet unter gespaltenen Persönlichkeiten.",
+    "confidence": "high",
+    "source": null
+  },
+  "willoughby_kipling_sheppard": {
+    "abilities": "Chaosmagier und Mitglied einer okkulten Gruppe, der mit Ritualen gegen übernatürliche Bedrohungen kämpft.",
+    "weaknesses": "Arrogant und unzuverlässig.",
+    "confidence": "high",
+    "source": null
+  },
+  "immortus_zima": {
+    "abilities": "Mächtige Gegenspielerin der Doom Patrol, die die Unsterblichkeit anderer beenden will.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "abby_arcane_reed": {
+    "abilities": "Ärztin der Seuchenschutzbehörde CDC, die in ihrer Heimatstadt Marais einer rätselhaften Krankheit nachgeht.",
+    "weaknesses": "Belastet durch ihre Vergangenheit in Marais.",
+    "confidence": "high",
+    "source": null
+  },
+  "alec_holland_bean": {
+    "abilities": "Biologe und Wissenschaftler, der im Sumpf von Marais eine mysteriöse Krankheit untersucht.",
+    "weaknesses": "Ein Außenseiter, dem in der Stadt misstraut wird.",
+    "confidence": "high",
+    "source": null
+  },
+  "avery_sunderland_patton": {
+    "abilities": "Mächtiger Geschäftsmann in Marais, der den Sumpf für seine Interessen ausbeutet.",
+    "weaknesses": "Skrupellos und getrieben von Gier.",
+    "confidence": "high",
+    "source": null
+  },
+  "maria_sunderland_madsen": {
+    "abilities": "Avery Sunderlands Ehefrau, wohlhabend und einflussreich in Marais.",
+    "weaknesses": "Von Trauer gezeichnet.",
+    "confidence": "high",
+    "source": null
+  },
+  "jason_woodrue_durand": {
+    "abilities": "Brillanter, exzentrischer Botaniker, der mit Pflanzen experimentiert.",
+    "weaknesses": "Rücksichtslos in seinen Experimenten.",
+    "confidence": "high",
+    "source": null
+  },
+  "daniel_cassidy_ziering": {
+    "abilities": "Abgehalfterter Schauspieler, der in Marais eine Verbindung zum Übernatürlichen hat.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "madame_xanadu_prescott": {
+    "abilities": "Blinde Wahrsagerin mit hellseherischen Fähigkeiten und Wissen über das Übernatürliche.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "liz_tremayne_sten": {
+    "abilities": "Engagierte Journalistin in Marais und Abbys Freundin.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "pat_dugan_wilson": {
+    "abilities": "Mechaniker und früherer Sidekick, der den selbst gebauten Kampfroboter S.T.R.I.P.E. steuert.",
+    "weaknesses": "Ohne Superkräfte; anfangs überbehütend.",
+    "confidence": "high",
+    "source": null
+  },
+  "barbara_whitmore_smart": {
+    "abilities": "Courtneys Mutter, eine fürsorgliche, entschlossene Frau.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "jordan_mahkent_jackson": {
+    "abilities": "Kann Eis erzeugen und kontrollieren; Anführer der Injustice Society in Blue Valley.",
+    "weaknesses": "Verliert die Kontrolle bei Wut und Stress.",
+    "confidence": "high",
+    "source": null
+  },
+  "cindy_burman_delacy": {
+    "abilities": "Teenagerin mit ausfahrbaren Klingen und Kampftraining.",
+    "weaknesses": "Impulsiv und rachsüchtig.",
+    "confidence": "high",
+    "source": null
+  },
+  "eclipso_tarabay": {
+    "abilities": "Uralter Dämon, der Ängste und Schuldgefühle nutzt, um Menschen zu manipulieren und Illusionen zu erzeugen.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "richard_swift_cake": {
+    "abilities": "Unsterblicher, der Schatten kontrollieren und durch sie reisen kann.",
+    "weaknesses": "Kann seine Kräfte manchmal nicht kontrollieren.",
+    "confidence": "high",
+    "source": null
+  },
+  "lawrence_crock_hopkins": {
+    "abilities": "Sportlicher Bösewicht mit Waffen aus Sportgeräten, verheiratet mit Tigress.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "paula_brooks_osmanski": {
+    "abilities": "Meisterhafte Kampfsportlerin und Jägerin, verheiratet mit Sportsmaster.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "sylvester_pemberton_mchale": {
+    "abilities": "Gründungsmitglied der Justice Society, der einen kosmischen Stab mit großer Energie führt.",
+    "weaknesses": "Arrogant und selbstverliebt.",
+    "confidence": "high",
+    "source": null
+  },
+  "alfred_pennyworth_bannon": {
+    "abilities": "Ehemaliger SAS-Soldat, der in London eine Sicherheitsfirma gründet; geübter Kämpfer.",
+    "weaknesses": "Seine Vergangenheit verfolgt ihn.",
+    "confidence": "high",
+    "source": null
+  },
+  "thomas_wayne_aldridge": {
+    "abilities": "Amerikanischer Buchhalter, der in London in Geheimdienstoperationen verwickelt wird.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "martha_kane_paetz": {
+    "abilities": "Engagierte Aktivistin, die gegen die herrschenden Strukturen in Großbritannien kämpft.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "james_harwood_flemyng": {
+    "abilities": "Aristokratischer Anführer der Raven Society, der die Macht in Großbritannien an sich reißen will.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "bet_sykes_faith": {
+    "abilities": "Brutale und sadistische Gangsterin, die eng mit ihrer Schwester Peggy zusammenarbeitet.",
+    "weaknesses": "Unberechenbar und gewaltbereit.",
+    "confidence": "high",
+    "source": null
+  },
+  "peggy_sykes_walker": {
+    "abilities": "Gangsterin und Schwester von Bet Sykes; berechnend und gewaltbereit.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "dave_boy_fletcher": {
+    "abilities": "Alfreds alter Armeefreund, der in seinem Sicherheitsdienst mitarbeitet.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "bazza_bennett": {
+    "abilities": "Alfreds alter Armeefreund, der in seinem Sicherheitsdienst mitarbeitet.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "angela_abar_king": {
+    "abilities": "Polizistin in Tulsa mit Maske, die als Sister Night ermittelt; ausgebildete Kämpferin und unnachgiebige Ermittlerin.",
+    "weaknesses": "Ihre Familiengeschichte belastet sie.",
+    "confidence": "high",
+    "source": null
+  },
+  "adrian_veidt_irons": {
+    "abilities": "Exzentrisches Genie und ehemaliger Held, der sein Leben auf einem abgelegenen Anwesen verbringt.",
+    "weaknesses": "Arrogant und isoliert.",
+    "confidence": "high",
+    "source": null
+  },
+  "laurie_blake_smart": {
+    "abilities": "FBI-Agentin, die maskierte Selbstjustizler verfolgt; scharfzüngig und erfahren.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "wade_tillman_nelson": {
+    "abilities": "Polizist in Tulsa, der mit einer reflektierenden Maske Lügen erkennt.",
+    "weaknesses": "Leidet seit einem traumatischen Erlebnis unter starken Ängsten.",
+    "confidence": "high",
+    "source": null
+  },
+  "will_reeves_gossett": {
+    "abilities": "Über hundert Jahre alter Mann mit geheimnisvoller Vergangenheit, der überraschend Kontakt zu Angela sucht.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "jon_osterman_abdul_mateen": {
+    "abilities": "Fast allmächtiges Wesen, das Materie verändern, sich teleportieren und Zeit gleichzeitig wahrnehmen kann.",
+    "weaknesses": "Hat sich weitgehend von menschlichen Gefühlen entfremdet.",
+    "confidence": "high",
+    "source": null
+  },
+  "judd_crawford_johnson": {
+    "abilities": "Polizeichef von Tulsa, ein loyaler Freund von Angela.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "lady_trieu_chau": {
+    "abilities": "Billionärin und brillante Erfinderin, die mit ihrem Unternehmen eine große Vision verfolgt.",
+    "weaknesses": "Größenwahn und Ehrgeiz.",
+    "confidence": "high",
+    "source": null
+  },
+  "joe_keene_wolk": {
+    "abilities": "Ehrgeiziger Senator aus Oklahoma mit Verbindungen zur Polizei in Tulsa.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "naomi_mcduffie_walfall": {
+    "abilities": "Teenagerin und Superman-Fan, die neue Kräfte entdeckt, darunter Flug und Superkraft.",
+    "weaknesses": "Noch unerfahren mit ihren Kräften.",
+    "confidence": "high",
+    "source": null
+  },
+  "dee_wraith": {
+    "abilities": "Wortkarger Tätowierer, der mehr über Naomis Herkunft weiß, als er zugibt.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "zumbado_johnson": {
+    "abilities": "Gebrauchtwagenhändler in Port Oswego mit geheimen Kenntnissen über Naomis Vergangenheit.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "greg_mcduffie_watson": {
+    "abilities": "Naomis fürsorglicher Adoptivvater, Militärangehöriger.",
+    "weaknesses": null,
+    "confidence": "medium",
+    "source": null
+  },
+  "jennifer_mcduffie_makkar": {
+    "abilities": "Naomis fürsorgliche Adoptivmutter.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "lourdes_moreno": {
+    "abilities": "Naomis beste Freundin, loyal und mutig.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "alfred_pennyworth_napier": {
+    "abilities": "Treuer Butler der Wayne-Familie, der Batmans Doppelleben deckt und in der Bathöhle hilft.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "james_gordon_hamilton": {
+    "abilities": "Polizeichef von Gotham City, der Batman über das rote Bat-Telefon zu Hilfe ruft.",
+    "weaknesses": "Ohne Batman meist ratlos gegenüber den Superschurken.",
+    "confidence": "high",
+    "source": null
+  },
+  "chief_ohara_repp": {
+    "abilities": "Irischstämmiger Polizeichef von Gotham und Gordons rechte Hand.",
+    "weaknesses": "Wenig Ermittlergespür.",
+    "confidence": "high",
+    "source": null
+  },
+  "barbara_gordon_craig": {
+    "abilities": "Bibliothekarin und Tochter von Commissioner Gordon, die als Batgirl mit Motorrad und Kampfgeschick Verbrecher jagt.",
+    "weaknesses": "Ohne Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "joker_romero": {
+    "abilities": "Lachender Clown-Verbrecher, der mit Scherzartikeln, Gags und verrückten Plänen Gotham terrorisiert.",
+    "weaknesses": "Überheblich und für seine Witze anfällig.",
+    "confidence": "high",
+    "source": null
+  },
+  "penguin_meredith": {
+    "abilities": "Gerissener Gangster mit Zylinder, Monokel und Regenschirmen voller Tricks.",
+    "weaknesses": "Eitel und überheblich.",
+    "confidence": "high",
+    "source": null
+  },
+  "riddler_gorshin": {
+    "abilities": "Verbrecher, der Batman mit Rätseln herausfordert und damit seine Taten ankündigt.",
+    "weaknesses": "Kann dem Drang nicht widerstehen, Hinweise zu hinterlassen.",
+    "confidence": "high",
+    "source": null
+  },
+  "catwoman_newmar": {
+    "abilities": "Elegante Juwelendiebin mit katzenhafter Gewandtheit und Charme.",
+    "weaknesses": "Hin- und hergerissen zwischen Verbrechen und ihrer Zuneigung zu Batman.",
+    "confidence": "high",
+    "source": null
+  },
+  "lois_lane_kidder": {
+    "abilities": "Furchtlose Starreporterin des Daily Planet mit großem Ehrgeiz.",
+    "weaknesses": "Leichtsinnig, gerät oft in Gefahr.",
+    "confidence": "high",
+    "source": null
+  },
+  "lex_luthor_hackman": {
+    "abilities": "Kriminelles Genie mit Vorliebe für Immobilien und großangelegte Verbrechen.",
+    "weaknesses": "Eitel und auf Helfer angewiesen.",
+    "confidence": "high",
+    "source": null
+  },
+  "jimmy_olsen_mcclure": {
+    "abilities": "Junger, eifriger Fotograf beim Daily Planet.",
+    "weaknesses": "Naiv und oft in Schwierigkeiten.",
+    "confidence": "high",
+    "source": null
+  },
+  "perry_white_cooper": {
+    "abilities": "Strenger, aber fairer Chefredakteur des Daily Planet.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "jor_el_brando": {
+    "abilities": "Wissenschaftler auf Krypton und Supermans Vater, der sein Wissen in Kristallen an ihn weitergibt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "jonathan_kent_ford": {
+    "abilities": "Supermans Adoptivvater, ein Farmer in Smallville, der ihm Werte vermittelt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "martha_kent_thaxter": {
+    "abilities": "Supermans Adoptivmutter, warmherzig und unterstützend.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "otis_beatty": {
+    "abilities": "Luthors tollpatschiger Handlanger.",
+    "weaknesses": "Unfähig und vergesslich.",
+    "confidence": "high",
+    "source": null
+  },
+  "eve_teschmacher_perrine": {
+    "abilities": "Luthors Gefährtin und Komplizin, klug und charmant.",
+    "weaknesses": "Hat Zweifel an Luthors Plänen.",
+    "confidence": "high",
+    "source": null
+  },
+  "zod_stamp": {
+    "abilities": "Kryptonischer General mit Superkräften unter der gelben Sonne der Erde.",
+    "weaknesses": "Machtgierig und arrogant.",
+    "confidence": "high",
+    "source": null
+  },
+  "ursa_douglas": {
+    "abilities": "Kryptonische Kriegerin mit Superkräften, Zods Gefährtin.",
+    "weaknesses": "Grausam und rücksichtslos.",
+    "confidence": "high",
+    "source": null
+  },
+  "non_ohalloran": {
+    "abilities": "Riesiger, stummer Kryptonier mit Superkräften unter der gelben Sonne.",
+    "weaknesses": "Einfältig und völlig von Zod abhängig.",
+    "confidence": "high",
+    "source": null
+  },
+  "gus_gorman_pryor": {
+    "abilities": "Computergenie, das für Ross Webster Systeme manipuliert und sogar falsches Kryptonit herstellt.",
+    "weaknesses": "Leicht verführbar durch Geld.",
+    "confidence": "high",
+    "source": null
+  },
+  "ross_webster_vaughn": {
+    "abilities": "Skrupelloser Industriemagnat, der den Markt mit Computern manipulieren will.",
+    "weaknesses": "Gier und Arroganz.",
+    "confidence": "high",
+    "source": null
+  },
+  "lana_lang_otoole": {
+    "abilities": "Clarks Jugendfreundin aus Smallville, eine alleinerziehende Mutter.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "lacy_warfield_hemingway": {
+    "abilities": "Tochter des neuen Besitzers des Daily Planet, die an Clark Interesse zeigt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "lenny_luthor_cryer": {
+    "abilities": "Lex Luthors flapsiger Neffe und Gehilfe.",
+    "weaknesses": "Ungeschickt und unreif.",
+    "confidence": "high",
+    "source": null
+  },
+  "nuclear_man_pillow": {
+    "abilities": "Von Lex Luthor erschaffenes Wesen mit Superkräften, das Sonnenenergie nutzt.",
+    "weaknesses": "Ohne Sonnenlicht verliert er seine Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "selena_dunaway": {
+    "abilities": "Machthungrige Hexe, die mit dem Omegahedron schwarze Magie einsetzt.",
+    "weaknesses": "Abhängig von Magie und launisch.",
+    "confidence": "high",
+    "source": null
+  },
+  "zaltar_otoole": {
+    "abilities": "Künstler und Wissenschaftler in Argo City, Karas Mentor.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "ethan_bochner": {
+    "abilities": "Gärtner in Midvale, der in den Bann von Selena gerät.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "bianca_vaccaro": {
+    "abilities": "Selenas Gefährtin und Helferin bei ihren Intrigen.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "nigel_cook": {
+    "abilities": "Lehrer und Hexer, Selenas Ex-Liebhaber mit magischen Kräften.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "lucy_lane_teefy": {
+    "abilities": "Lois Lanes jüngere Schwester, Freundin von Jimmy Olsen.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "richard_white_marsden": {
+    "abilities": "Pilot und Perry Whites Neffe, Lois' Lebensgefährte.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "jason_white_leabu": {
+    "abilities": "Lois' kleiner Sohn, still und wissbegierig.",
+    "weaknesses": "Häufig krank und leidet an Asthma.",
+    "confidence": "high",
+    "source": null
+  },
+  "kitty_kowalski_posey": {
+    "abilities": "Luthors Gefährtin und Komplizin.",
+    "weaknesses": "Zweifelt an Luthors Plänen.",
+    "confidence": "high",
+    "source": null
+  },
+  "alec_holland_durock": {
+    "abilities": "Wissenschaftler, der durch einen Unfall zu einem Sumpfwesen mit enormer Kraft und Selbstheilung wird.",
+    "weaknesses": "Braucht Sonnenlicht und Wasser; tragische Einsamkeit.",
+    "confidence": "high",
+    "source": null
+  },
+  "alice_cable_barbeau": {
+    "abilities": "Regierungsagentin, die in den Sümpfen ein Forschungsprojekt schützen soll.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "anton_arcane_jourdan": {
+    "abilities": "Skrupelloser Wissenschaftler und Bösewicht, der nach der Formel zur Unsterblichkeit strebt.",
+    "weaknesses": "Seine Gier nach Macht macht ihn unvorsichtig.",
+    "confidence": "high",
+    "source": null
+  },
+  "abby_arcane_locklear": {
+    "abilities": "Anton Arcanes Stieftochter, die den Sumpf aufsucht, um die Wahrheit über ihre Mutter zu erfahren.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "lana_zurrell_douglas": {
+    "abilities": "Wissenschaftlerin und Komplizin von Anton Arcane.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "joker_nicholson": {
+    "abilities": "Gangster, der nach einem Unfall zum grinsenden Joker wird und Gotham mit Giftgas und tödlichen Scherzen bedroht.",
+    "weaknesses": "Größenwahn und Eitelkeit.",
+    "confidence": "high",
+    "source": null
+  },
+  "vicki_vale_basinger": {
+    "abilities": "Fotojournalistin, die über Batman recherchiert und Bruce Wayne kennenlernt.",
+    "weaknesses": "Gerät oft in Gefahr.",
+    "confidence": "high",
+    "source": null
+  },
+  "alfred_pennyworth_gough": {
+    "abilities": "Bruce Waynes treuer Butler und Vertrauter.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "james_gordon_hingle": {
+    "abilities": "Polizeichef von Gotham, Verbündeter Batmans.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "harvey_dent_williams": {
+    "abilities": "Staatsanwalt von Gotham.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "carl_grissom_palance": {
+    "abilities": "Mafiaboss in Gotham, der die Unterwelt kontrolliert.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "penguin_devito": {
+    "abilities": "Ausgestoßener, der in der Kanalisation aufwuchs und mit Pinguinen und Waffen im Regenschirm Rache an Gotham sucht.",
+    "weaknesses": "Körperlich missgebildet; von Hass getrieben.",
+    "confidence": "high",
+    "source": null
+  },
+  "selina_kyle_pfeiffer": {
+    "abilities": "Ehemalige Sekretärin, die nach einem traumatischen Erlebnis als Catwoman mit Peitsche und akrobatischen Fähigkeiten Rache nimmt.",
+    "weaknesses": "Psychisch instabil.",
+    "confidence": "high",
+    "source": null
+  },
+  "max_shreck_walken": {
+    "abilities": "Skrupelloser Geschäftsmann, der Gotham mit seinem Kraftwerk ausbeuten will.",
+    "weaknesses": "Gier und Arroganz.",
+    "confidence": "high",
+    "source": null
+  },
+  "bruce_wayne_kilmer": {
+    "abilities": "Milliardär und Batman mit Gadgets, Batmobil und Kampfausbildung; ein guter Detektiv.",
+    "weaknesses": "Ohne Superkräfte; von Kindheitserinnerungen und Schuld belastet.",
+    "confidence": "high",
+    "source": null
+  },
+  "dick_grayson_odonnell": {
+    "abilities": "Zirkusakrobat, der nach einem Schicksalsschlag bei Bruce Wayne lebt und als Robin kämpft; gewandt und mutig.",
+    "weaknesses": "Impulsiv und von Rachegedanken getrieben.",
+    "confidence": "high",
+    "source": null
+  },
+  "harvey_dent_jones": {
+    "abilities": "Ehemaliger Staatsanwalt, der als Two-Face mit einer Münze über seine Verbrechen entscheidet.",
+    "weaknesses": "Zwanghaft an seine Münze gebunden.",
+    "confidence": "high",
+    "source": null
+  },
+  "edward_nygma_carrey": {
+    "abilities": "Exzentrischer Erfinder bei Wayne Enterprises, der mit einer Maschine Gedanken und Gehirnwellen ausliest.",
+    "weaknesses": "Besessen von Bruce Wayne und vom Wunsch nach Anerkennung.",
+    "confidence": "high",
+    "source": null
+  },
+  "chase_meridian_kidman": {
+    "abilities": "Psychiaterin, die sich auf gespaltene Persönlichkeiten spezialisiert hat und sich für Batman interessiert.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "barbara_wilson_silverstone": {
+    "abilities": "Alfreds Nichte, die als Batgirl mit Motorrad und Kampfgeschick Batman und Robin unterstützt.",
+    "weaknesses": "Ohne Superkräfte; noch unerfahren.",
+    "confidence": "high",
+    "source": null
+  },
+  "victor_fries_schwarzenegger": {
+    "abilities": "Wissenschaftler, der nur in einem Kälteanzug überleben kann und mit einer Gefrierkanone alles zu Eis erstarren lässt.",
+    "weaknesses": "Braucht ständige Kälte; ohne seinen Anzug stirbt er.",
+    "confidence": "high",
+    "source": null
+  },
+  "pamela_isley_thurman": {
+    "abilities": "Botanikerin, die nach einem Experiment Pflanzen beherrscht und mit giftigem Kuss und betörendem Duft manipuliert.",
+    "weaknesses": "Abhängig von Pflanzen und eitel.",
+    "confidence": "high",
+    "source": null
+  },
+  "bane_swenson": {
+    "abilities": "Durch eine Droge aufgepumpter Muskelprotz und Handlanger von Poison Ivy.",
+    "weaknesses": "Ohne das Venom geschwächt; kaum eigenständig.",
+    "confidence": "high",
+    "source": null
+  },
+  "tina_mcgee_pays": {
+    "abilities": "Wissenschaftlerin bei S.T.A.R. Labs, die Barry hilft, seine Kräfte zu verstehen.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "julio_mendez_desert": {
+    "abilities": "Barrys Kollege im Polizeilabor von Central City, ein Freund mit Humor.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "james_jesse_hamill": {
+    "abilities": "Wahnsinniger Verbrecher mit Clownsfaible und Trickwaffen.",
+    "weaknesses": "Psychisch instabil und besessen von The Flash.",
+    "confidence": "high",
+    "source": null
+  },
+  "nicholas_pike_nader": {
+    "abilities": "Ehemaliger Polizist und Anführer einer Motorradgang, der Central City terrorisiert.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "leonard_snart_champion": {
+    "abilities": "Profikiller mit einer Gefrierpistole.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "sam_scudder_cassidy": {
+    "abilities": "Verbrecher, der mit Hologrammen und Spiegeltechnik täuscht.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "megan_lockhart_hyser": {
+    "abilities": "Privatdetektivin, die mit Barry zusammenarbeitet.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "clark_kent_cain": {
+    "abilities": "Kryptonier mit Superkraft, Flug, Röntgen- und Hitzeblick; arbeitet als Reporter beim Daily Planet.",
+    "weaknesses": "Kryptonit raubt ihm die Kräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "lois_lane_hatcher": {
+    "abilities": "Ehrgeizige Starreporterin beim Daily Planet mit scharfem Verstand und großem Mut.",
+    "weaknesses": "Gerät durch ihren Eifer oft in Gefahr.",
+    "confidence": "high",
+    "source": null
+  },
+  "lex_luthor_shea": {
+    "abilities": "Milliardär und Wohltäter von Metropolis, der heimlich ein kriminelles Imperium führt.",
+    "weaknesses": "Arrogant und besessen von Lois.",
+    "confidence": "high",
+    "source": null
+  },
+  "jimmy_olsen_landes": {
+    "abilities": "Junger, eifriger Fotograf beim Daily Planet.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "perry_white_smith": {
+    "abilities": "Chefredakteur des Daily Planet und Elvis-Fan.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "cat_grant_scoggins": {
+    "abilities": "Klatschkolumnistin beim Daily Planet.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "jonathan_kent_jones": {
+    "abilities": "Clarks Adoptivvater, ein Farmer in Smallville.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "martha_kent_callan": {
+    "abilities": "Clarks Adoptivmutter, die auch sein Kostüm schneidert.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "tempus_davies": {
+    "abilities": "Zeitreisender aus der Zukunft mit Zeitmaschine und großem Wissen über die Geschichte.",
+    "weaknesses": "Selbstverliebt und zynisch.",
+    "confidence": "high",
+    "source": null
+  },
+  "john_henry_irons_oneal": {
+    "abilities": "Waffenspezialist der Armee, der in einer selbst gebauten Stahlrüstung mit Hammer gegen Kriminelle kämpft.",
+    "weaknesses": "Ohne Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "susan_sparks_gish": {
+    "abilities": "Technikgenie und frühere Soldatin, die vom Rollstuhl aus die Ausrüstung von Steel entwickelt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "nathaniel_burke_nelson": {
+    "abilities": "Ehemaliger Soldat, der Waffen an Gangster verkauft.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "lana_lang_kreuk": {
+    "abilities": "Clarks Jugendliebe aus Smallville, klug und mutig.",
+    "weaknesses": "Gerät durch ihre Nähe zu Clark und Lex oft in Gefahr.",
+    "confidence": "high",
+    "source": null
+  },
+  "lex_luthor_rosenbaum": {
+    "abilities": "Sohn eines Milliardärs, der in Smallville eine Fabrik leitet; brillant und ehrgeizig.",
+    "weaknesses": "Kämpft mit seinem Vater und seinem eigenen Machthunger.",
+    "confidence": "high",
+    "source": null
+  },
+  "lionel_luthor_glover": {
+    "abilities": "Skrupelloser Milliardär und Lex' Vater, ein Meister der Manipulation.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "chloe_sullivan_mack": {
+    "abilities": "Clarks beste Freundin, Chefredakteurin der Schülerzeitung und talentierte Rechercheurin und Hackerin.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "jonathan_kent_schneider": {
+    "abilities": "Clarks Adoptivvater, ein Farmer, der Clark Werte vermittelt.",
+    "weaknesses": "Stur und misstrauisch gegenüber den Luthors.",
+    "confidence": "high",
+    "source": null
+  },
+  "martha_kent_otoole": {
+    "abilities": "Clarks Adoptivmutter, warmherzig und engagiert.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "pete_ross_jones": {
+    "abilities": "Clarks bester Freund in Smallville.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "oliver_queen_hartley": {
+    "abilities": "Milliardär und Bogenschütze, der als Green Arrow gegen Verbrechen kämpft.",
+    "weaknesses": "Ohne Superkräfte.",
+    "confidence": "high",
+    "source": null
+  },
+  "tess_mercer_freeman": {
+    "abilities": "Ehrgeizige Managerin von LuthorCorp, klug und gut vernetzt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "kara_zorel_vandervoort": {
+    "abilities": "Kryptonierin mit Kräften wie Superkraft und Flug, Clarks Cousine.",
+    "weaknesses": "Kryptonit schwächt sie.",
+    "confidence": "high",
+    "source": null
+  },
+  "dinah_lance_skarsten": {
+    "abilities": "Junge Telepathin, die nach New Gotham kommt und sich den Birds of Prey anschließt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "harleen_quinzel_sara": {
+    "abilities": "Psychiaterin, die mit Hypnose und Manipulation New Gotham kontrollieren will.",
+    "weaknesses": "Besessen von Rache.",
+    "confidence": "high",
+    "source": null
+  },
+  "jesse_reese_moore": {
+    "abilities": "Detective der New Gotham Police, der mit den Birds of Prey zusammenarbeitet.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "alfred_pennyworth_abercrombie": {
+    "abilities": "Treuer Butler der Wayne-Familie, der die Birds of Prey unterstützt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "patience_phillips_berry": {
+    "abilities": "Schüchterne Grafikdesignerin, die katzenhafte Reflexe, Gewandtheit und Sinne erhält.",
+    "weaknesses": "Kämpft mit ihrer doppelten Identität.",
+    "confidence": "high",
+    "source": null
+  },
+  "laurel_hedare_stone": {
+    "abilities": "Frau des Kosmetikkonzernchefs und ehemaliges Model.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "george_hedare_wilson": {
+    "abilities": "Chef eines Kosmetikkonzerns.",
+    "weaknesses": "Arrogant und skrupellos.",
+    "confidence": "high",
+    "source": null
+  },
+  "tom_lone_bratt": {
+    "abilities": "Detective, der in einer Mordserie ermittelt und Patience nahekommt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "ophelia_powers_conroy": {
+    "abilities": "Katzenexpertin, die Patience über ihre Verwandlung aufklärt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "john_constantine_reeves": {
+    "abilities": "Okkultist und Exorzist, der Dämonen und Halbwesen sieht und bekämpft.",
+    "weaknesses": "Kettenraucher und schwer krank; zynisch.",
+    "confidence": "high",
+    "source": null
+  },
+  "angela_dodson_weisz": {
+    "abilities": "Detective beim LAPD mit verborgenen übersinnlichen Fähigkeiten.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "chas_kramer_labeouf": {
+    "abilities": "Constantines junger Fahrer und Lehrling.",
+    "weaknesses": "Unerfahren im Umgang mit dem Übernatürlichen.",
+    "confidence": "high",
+    "source": null
+  },
+  "gabriel_swinton": {
+    "abilities": "Halbengel mit großem Wissen über Himmel und Hölle.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "lucifer_stormare": {
+    "abilities": "Herrscher der Hölle mit großer übernatürlicher Macht.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "balthazar_rossdale": {
+    "abilities": "Halbdämon, der Menschen manipuliert und Constantine verhöhnt.",
+    "weaknesses": "Kann von heiligen Waffen verletzt werden.",
+    "confidence": "high",
+    "source": null
+  },
+  "papa_midnite_hounsou": {
+    "abilities": "Hexendoktor und Betreiber eines neutralen Clubs für Übernatürliche.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "bruce_wayne_bale": {
+    "abilities": "Milliardär, der als Batman mit Kampftraining, Hightech-Ausrüstung von Wayne Enterprises und Tumbler gegen Gothams Verbrechen kämpft.",
+    "weaknesses": "Ohne Superkräfte, körperlich verwundbar und von Schuld und Verlust geprägt.",
+    "confidence": "high",
+    "source": null
+  },
+  "alfred_pennyworth_caine": {
+    "abilities": "Bruce Waynes Butler, Ziehvater und Vertrauter mit militärischer Vergangenheit; ruhiger Ratgeber.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "james_gordon_oldman": {
+    "abilities": "Ehrlicher Polizist in einer korrupten Behörde, Batmans wichtigster Verbündeter bei der Polizei.",
+    "weaknesses": "Muss in einem korrupten System Kompromisse eingehen.",
+    "confidence": "high",
+    "source": null
+  },
+  "lucius_fox_freeman": {
+    "abilities": "Genialer Ingenieur bei Wayne Enterprises, der Batman mit Ausrüstung und Fahrzeugen versorgt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "rachel_dawes_holmes": {
+    "abilities": "Staatsanwältin in Gotham und Bruces Jugendfreundin, unbestechlich und mutig.",
+    "weaknesses": "Ohne besondere Kräfte; gerät durch ihre Nähe zu Bruce in Gefahr.",
+    "confidence": "high",
+    "source": null
+  },
+  "ras_al_ghul_neeson": {
+    "abilities": "Henri Ducard ist ein meisterhafter Kämpfer und Lehrer, der Bruce in Kampfkunst und Täuschungstechniken ausbildet.",
+    "weaknesses": "Fanatische Überzeugung, Gotham sei nicht zu retten.",
+    "confidence": "high",
+    "source": null
+  },
+  "jonathan_crane_murphy": {
+    "abilities": "Psychiater in Arkham, der mit einem Angstgas Halluzinationen und Panik auslöst.",
+    "weaknesses": "Körperlich schwach und ohne sein Gas leicht zu überwältigen.",
+    "confidence": "high",
+    "source": null
+  },
+  "carmine_falcone_wilkinson": {
+    "abilities": "Mächtiger Mafiaboss Gothams, der Polizei und Justiz in der Tasche hat.",
+    "weaknesses": "Überheblich gegenüber Batman.",
+    "confidence": "high",
+    "source": null
+  },
+  "joker_ledger": {
+    "abilities": "Anarchischer, brillanter Verbrecher, der mit Sprengstoff, Chaos und psychologischen Spielen Gotham terrorisiert.",
+    "weaknesses": "Ohne Superkräfte, aber völlig unberechenbar.",
+    "confidence": "high",
+    "source": null
+  },
+  "harvey_dent_eckhart": {
+    "abilities": "Charismatischer Staatsanwalt Gothams, der als „weißer Ritter“ gegen die Mafia kämpft.",
+    "weaknesses": "Sein Hang zum Zufall durch eine Münze und sein aufbrausendes Temperament.",
+    "confidence": "high",
+    "source": null
+  },
+  "sal_maroni_roberts": {
+    "abilities": "Mafiaboss in Gotham, der nach Falcone die Unterwelt anführt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "bane_hardy": {
+    "abilities": "Brutaler, extrem starker und taktisch brillanter Söldner mit einer Maske, die ihn mit schmerzstillendem Gas versorgt.",
+    "weaknesses": "Abhängig von seiner Maske.",
+    "confidence": "high",
+    "source": null
+  },
+  "selina_kyle_hathaway": {
+    "abilities": "Meisterdiebin mit akrobatischen Fähigkeiten, Charme und Nahkampfgeschick.",
+    "weaknesses": "Handelt aus Eigeninteresse und vertraut kaum jemandem.",
+    "confidence": "high",
+    "source": null
+  },
+  "talia_al_ghul_cotillard": {
+    "abilities": "Kluge, wohlhabende Strategin mit Kampfausbildung, die mit Täuschung arbeitet.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "john_blake_gordon_levitt": {
+    "abilities": "Junger Streifenpolizist mit scharfem Ermittlungssinn, der Bruce Wayne zur Rückkehr bewegen will.",
+    "weaknesses": "Noch unerfahren und eher idealistisch.",
+    "confidence": "high",
+    "source": null
+  },
+  "walter_kovacs_haley": {
+    "abilities": "Kompromissloser maskierter Selbstjustizler und Detektiv, der Verbrecher brutal bestraft.",
+    "weaknesses": "Paranoid und unfähig zu Kompromissen.",
+    "confidence": "high",
+    "source": null
+  },
+  "jon_osterman_crudup": {
+    "abilities": "Nach einem Unfall fast allmächtiges Wesen, das Materie verändern, sich teleportieren und Zeit gleichzeitig wahrnehmen kann.",
+    "weaknesses": "Entfremdet sich zunehmend von den Menschen.",
+    "confidence": "high",
+    "source": null
+  },
+  "dan_dreiberg_wilson": {
+    "abilities": "Ehemaliger Selbstjustizler mit Hightech-Ausrüstung und Flugschiff, ein Tüftler.",
+    "weaknesses": "Unsicher und zurückhaltend.",
+    "confidence": "high",
+    "source": null
+  },
+  "laurie_juspeczyk_akerman": {
+    "abilities": "Ehemalige Heldin mit Kampfkunst-Training, Tochter der ersten Silk Spectre.",
+    "weaknesses": "Fühlt sich in Dr. Manhattans Schatten gefangen.",
+    "confidence": "high",
+    "source": null
+  },
+  "adrian_veidt_goode": {
+    "abilities": "Genialer Geschäftsmann und ehemaliger Held, angeblich „klügster Mensch der Welt“, mit enormer Schnelligkeit und Kampfkunst.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "edward_blake_morgan": {
+    "abilities": "Zynischer Veteran und Söldner, der als Comedian für die Regierung kämpft.",
+    "weaknesses": "Gewalttätig und moralisch verkommen.",
+    "confidence": "high",
+    "source": null
+  },
+  "sally_jupiter_gugino": {
+    "abilities": "Ehemalige Heldin der ersten Generation von Superhelden.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "jonah_hex_brolin": {
+    "abilities": "Kopfgeldjäger mit Narben, Pistolen und der Fähigkeit, mit Toten zu sprechen.",
+    "weaknesses": "Getrieben von Rache.",
+    "confidence": "high",
+    "source": null
+  },
+  "quentin_turnbull_malkovich": {
+    "abilities": "Ehemaliger Südstaaten-General, der mit einer Superwaffe die USA bedroht.",
+    "weaknesses": "Von Rache getrieben.",
+    "confidence": "high",
+    "source": null
+  },
+  "lilah_fox": {
+    "abilities": "Prostituierte und geschickte Schützin, die Jonah nahesteht.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "burke_fassbender": {
+    "abilities": "Turnbulls brutaler, irischer Handlanger.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "hal_jordan_reynolds": {
+    "abilities": "Testpilot, der als Green Lantern mit seinem Machtring Energiekonstrukte erzeugt und fliegen kann.",
+    "weaknesses": "Unzuverlässig und von Angst und Selbstzweifeln geplagt.",
+    "confidence": "high",
+    "source": null
+  },
+  "carol_ferris_lively": {
+    "abilities": "Pilotin und Managerin bei Ferris Aircraft, Hals Freundin.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "thaal_sinestro_strong": {
+    "abilities": "Erfahrener und strenger Green Lantern, Anführer im Corps.",
+    "weaknesses": "Hält Furcht für ein nützliches Werkzeug.",
+    "confidence": "high",
+    "source": null
+  },
+  "hector_hammond_sarsgaard": {
+    "abilities": "Wissenschaftler, der nach einer Infektion telepathische und telekinetische Kräfte entwickelt.",
+    "weaknesses": "Körperlich entstellt und von Groll getrieben.",
+    "confidence": "high",
+    "source": null
+  },
+  "abin_sur_morrison": {
+    "abilities": "Erfahrener Green Lantern, der seinen Ring an Hal Jordan weitergibt.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "tomar_re_rush": {
+    "abilities": "Green Lantern und Hals Lehrer, ein fischähnlicher Alien.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "kilowog_duncan": {
+    "abilities": "Grober, kräftiger Green Lantern und Ausbilder neuer Rekruten.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "amanda_waller_bassett": {
+    "abilities": "Regierungswissenschaftlerin, die Außerirdisches erforscht.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  },
+  "parallax_brown": {
+    "abilities": "Kosmische Entität aus Angst, die Lebewesen aussaugt und ganze Planeten bedroht.",
+    "weaknesses": null,
+    "confidence": "high",
+    "source": null
+  }
+}

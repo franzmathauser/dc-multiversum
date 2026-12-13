@@ -1,0 +1,1298 @@
+{
+ "part": "klassik",
+ "universes": [
+  {
+   "id": "e66",
+   "label": "Erde-66",
+   "description": "Batman 1966 (Adam West)",
+   "color": null,
+   "designation": "Erde-66",
+   "number": 66,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Bezeichnung aus Crisis on Infinite Earths (2019, Teil 1).",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e96",
+   "label": "Erde-96",
+   "description": "Reeve-Superman · Superman Returns",
+   "color": null,
+   "designation": "Erde-96",
+   "number": 96,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Bezeichnung aus Crisis on Infinite Earths (2019, Teil 2); benannt nach Superman Returns (2006), das an Superman I/II anknüpft. Superman III/IV und Supergirl (1984) spielen in derselben Reeve-Kontinuität, werden von Superman Returns aber übergangen.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e89",
+   "label": "Erde-89",
+   "description": "Burton/Schumacher-Batman",
+   "color": null,
+   "designation": "Erde-89",
+   "number": 89,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Bezeichnung aus Crisis on Infinite Earths (2019, Teil 1, Alexander Knox). Die Schumacher-Filme hängen lose an (gleicher Alfred, gleicher Gordon).",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e90",
+   "label": "Erde-90",
+   "description": "The Flash (1990)",
+   "color": null,
+   "designation": "Erde-90",
+   "number": 90,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Bezeichnung aus dem Arrowverse-Crossover Elseworlds (2018).",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e167",
+   "label": "Erde-167",
+   "description": "Smallville",
+   "color": null,
+   "designation": "Erde-167",
+   "number": 167,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Bezeichnung aus Crisis on Infinite Earths (2019, Teil 2).",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e203",
+   "label": "Erde-203",
+   "description": "Birds of Prey (2002)",
+   "color": null,
+   "designation": "Erde-203",
+   "number": 203,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Bezeichnung aus Crisis on Infinite Earths (2019, Teil 3).",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "nolan",
+   "label": "Nolan-Trilogie",
+   "description": "The Dark Knight-Trilogie",
+   "color": null,
+   "designation": null,
+   "number": null,
+   "designation_source": null,
+   "kind": "universe",
+   "note": "Keine offizielle Erd-Nummer.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "solo",
+   "label": "Eigene Welten",
+   "description": "Einzelfilme und -serien ohne gemeinsames Universum",
+   "color": null,
+   "designation": null,
+   "number": null,
+   "designation_source": null,
+   "kind": "meta",
+   "note": "Sammelspur: jeder Titel hier spielt in seiner eigenen, unverbundenen Welt.",
+   "branch": null,
+   "ends_at": null
+  }
+ ],
+ "titles": [
+  {
+   "id": "batman_1966_series",
+   "order": null,
+   "section": null,
+   "title_de": "Batman",
+   "title_original": "Batman",
+   "type": "series",
+   "franchise": "batman_66",
+   "studio": "Greenway Productions / 20th Century Fox Television",
+   "platform": "abc",
+   "release_year": 1966,
+   "release_date": "1966-01-12",
+   "status": "released",
+   "setting": {
+    "label": "1966–1968",
+    "year_from": 1966,
+    "year_to": 1968
+   },
+   "appearances": [
+    {
+     "universe": "e66",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "3 Staffeln, 120 Folgen (1966–1968).",
+   "multiverse_relevant": true,
+   "sort_date": "1966-01-12"
+  },
+  {
+   "id": "batman_1966",
+   "order": null,
+   "section": null,
+   "title_de": "Batman hält die Welt in Atem",
+   "title_original": "Batman",
+   "type": "film",
+   "franchise": "batman_66",
+   "studio": "20th Century Fox",
+   "platform": "cinema",
+   "release_year": 1966,
+   "release_date": "1966-07-30",
+   "status": "released",
+   "setting": {
+    "label": "1966",
+    "year_from": 1966,
+    "year_to": 1966
+   },
+   "appearances": [
+    {
+     "universe": "e66",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Kinofilm zur Serie, gedreht zwischen Staffel 1 und 2.",
+   "multiverse_relevant": false,
+   "sort_date": "1966-07-30"
+  },
+  {
+   "id": "superman_1978",
+   "order": null,
+   "section": null,
+   "title_de": "Superman",
+   "title_original": "Superman",
+   "type": "film",
+   "franchise": "reeve_superman",
+   "studio": "Warner Bros. / Alexander & Ilya Salkind",
+   "platform": "cinema",
+   "release_year": 1978,
+   "release_date": "1978-12-15",
+   "status": "released",
+   "setting": {
+    "label": "Krypton-Prolog, Smallville, Metropolis 1978",
+    "year_from": 1978,
+    "year_to": 1978
+   },
+   "appearances": [
+    {
+     "universe": "e96",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": true,
+   "sort_date": "1978-12-15"
+  },
+  {
+   "id": "superman_ii",
+   "order": null,
+   "section": null,
+   "title_de": "Superman II – Allein gegen alle",
+   "title_original": "Superman II",
+   "type": "film",
+   "franchise": "reeve_superman",
+   "studio": "Warner Bros. / Alexander & Ilya Salkind",
+   "platform": "cinema",
+   "release_year": 1980,
+   "release_date": "1981-06-19",
+   "status": "released",
+   "setting": {
+    "label": "um 1980",
+    "year_from": 1980,
+    "year_to": 1980
+   },
+   "appearances": [
+    {
+     "universe": "e96",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Weltpremiere Dezember 1980 (Australien/Europa), US-Kinostart erst 19.06.1981. 2006 erschien zusätzlich der Richard Donner Cut.",
+   "multiverse_relevant": false,
+   "sort_date": "1981-06-19"
+  },
+  {
+   "id": "superman_iii",
+   "order": null,
+   "section": null,
+   "title_de": "Superman III – Der stählerne Blitz",
+   "title_original": "Superman III",
+   "type": "film",
+   "franchise": "reeve_superman",
+   "studio": "Warner Bros. / Alexander & Ilya Salkind",
+   "platform": "cinema",
+   "release_year": 1983,
+   "release_date": "1983-06-17",
+   "status": "released",
+   "setting": {
+    "label": "1983",
+    "year_from": 1983,
+    "year_to": 1983
+   },
+   "appearances": [
+    {
+     "universe": "e96",
+     "role": "primary",
+     "certainty": "confirmed",
+     "note": "Von Superman Returns (2006) übergangen"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false,
+   "sort_date": "1983-06-17"
+  },
+  {
+   "id": "supergirl_1984",
+   "order": null,
+   "section": null,
+   "title_de": "Supergirl",
+   "title_original": "Supergirl",
+   "type": "film",
+   "franchise": "reeve_superman",
+   "studio": "Tri-Star Pictures / Alexander & Ilya Salkind",
+   "platform": "cinema",
+   "release_year": 1984,
+   "release_date": "1984-11-21",
+   "status": "released",
+   "setting": {
+    "label": "1984",
+    "year_from": 1984,
+    "year_to": 1984
+   },
+   "appearances": [
+    {
+     "universe": "e96",
+     "role": "primary",
+     "certainty": "confirmed",
+     "note": "Spin-off der Reeve-Filme (Jimmy Olsen, Superman wird erwähnt)"
+    }
+   ],
+   "note": "In Großbritannien schon im Juli 1984 im Kino, US-Start 21.11.1984.",
+   "multiverse_relevant": true,
+   "sort_date": "1984-11-21"
+  },
+  {
+   "id": "superman_iv",
+   "order": null,
+   "section": null,
+   "title_de": "Superman IV – Die Welt am Abgrund",
+   "title_original": "Superman IV: The Quest for Peace",
+   "type": "film",
+   "franchise": "reeve_superman",
+   "studio": "Cannon Films / Warner Bros.",
+   "platform": "cinema",
+   "release_year": 1987,
+   "release_date": "1987-07-24",
+   "status": "released",
+   "setting": {
+    "label": "1987",
+    "year_from": 1987,
+    "year_to": 1987
+   },
+   "appearances": [
+    {
+     "universe": "e96",
+     "role": "primary",
+     "certainty": "confirmed",
+     "note": "Von Superman Returns (2006) übergangen"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false,
+   "sort_date": "1987-07-24"
+  },
+  {
+   "id": "swamp_thing_1982",
+   "order": null,
+   "section": null,
+   "title_de": "Das Ding aus dem Sumpf",
+   "title_original": "Swamp Thing",
+   "type": "film",
+   "franchise": "standalone",
+   "studio": "Embassy Pictures",
+   "platform": "cinema",
+   "release_year": 1982,
+   "release_date": "1982-02-19",
+   "status": "released",
+   "setting": {
+    "label": "um 1982",
+    "year_from": 1982,
+    "year_to": 1982
+   },
+   "appearances": [
+    {
+     "universe": "solo",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Regie: Wes Craven.",
+   "multiverse_relevant": false,
+   "sort_date": "1982-02-19"
+  },
+  {
+   "id": "return_of_swamp_thing",
+   "order": null,
+   "section": null,
+   "title_de": "Das grüne Ding aus dem Sumpf",
+   "title_original": "The Return of Swamp Thing",
+   "type": "film",
+   "franchise": "standalone",
+   "studio": "Lightyear Entertainment",
+   "platform": "cinema",
+   "release_year": 1989,
+   "release_date": "1989-05-12",
+   "status": "released",
+   "setting": {
+    "label": "um 1989",
+    "year_from": 1989,
+    "year_to": 1989
+   },
+   "appearances": [
+    {
+     "universe": "solo",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false,
+   "sort_date": "1989-05-12"
+  },
+  {
+   "id": "batman_1989",
+   "order": null,
+   "section": null,
+   "title_de": "Batman",
+   "title_original": "Batman",
+   "type": "film",
+   "franchise": "burton_schumacher",
+   "studio": "Warner Bros.",
+   "platform": "cinema",
+   "release_year": 1989,
+   "release_date": "1989-06-23",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart (Ende 1980er)",
+    "year_from": 1989,
+    "year_to": 1989
+   },
+   "appearances": [
+    {
+     "universe": "e89",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": true,
+   "sort_date": "1989-06-23"
+  },
+  {
+   "id": "flash_1990",
+   "order": null,
+   "section": null,
+   "title_de": "Flash – Der rote Blitz",
+   "title_original": "The Flash",
+   "type": "series",
+   "franchise": "other_series",
+   "studio": "Pet Fly Productions / Warner Bros. Television",
+   "platform": "cbs",
+   "release_year": 1990,
+   "release_date": "1990-09-20",
+   "status": "released",
+   "setting": {
+    "label": "1990–1991",
+    "year_from": 1990,
+    "year_to": 1991
+   },
+   "appearances": [
+    {
+     "universe": "e90",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "1 Staffel, 22 Folgen. John Wesley Shipp kehrt später im Arrowverse zurück.",
+   "multiverse_relevant": true,
+   "sort_date": "1990-09-20"
+  },
+  {
+   "id": "batman_returns",
+   "order": null,
+   "section": null,
+   "title_de": "Batmans Rückkehr",
+   "title_original": "Batman Returns",
+   "type": "film",
+   "franchise": "burton_schumacher",
+   "studio": "Warner Bros.",
+   "platform": "cinema",
+   "release_year": 1992,
+   "release_date": "1992-06-19",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart (Weihnachten)",
+    "year_from": 1992,
+    "year_to": 1992
+   },
+   "appearances": [
+    {
+     "universe": "e89",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": true,
+   "sort_date": "1992-06-19"
+  },
+  {
+   "id": "lois_clark",
+   "order": null,
+   "section": null,
+   "title_de": "Superman – Die Abenteuer von Lois & Clark",
+   "title_original": "Lois & Clark: The New Adventures of Superman",
+   "type": "series",
+   "franchise": "other_series",
+   "studio": "December 3rd Productions / Warner Bros. Television",
+   "platform": "abc",
+   "release_year": 1993,
+   "release_date": "1993-09-12",
+   "status": "released",
+   "setting": {
+    "label": "1993–1997",
+    "year_from": 1993,
+    "year_to": 1997
+   },
+   "appearances": [
+    {
+     "universe": "solo",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "4 Staffeln, 87 Folgen. Keine offizielle Erd-Nummer.",
+   "multiverse_relevant": false,
+   "sort_date": "1993-09-12"
+  },
+  {
+   "id": "batman_forever",
+   "order": null,
+   "section": null,
+   "title_de": "Batman Forever",
+   "title_original": "Batman Forever",
+   "type": "film",
+   "franchise": "burton_schumacher",
+   "studio": "Warner Bros.",
+   "platform": "cinema",
+   "release_year": 1995,
+   "release_date": "1995-06-16",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart (Mitte 1990er)",
+    "year_from": 1995,
+    "year_to": 1995
+   },
+   "appearances": [
+    {
+     "universe": "e89",
+     "role": "primary",
+     "certainty": "confirmed",
+     "note": "Lose Fortsetzung (Alfred und Gordon gleich besetzt); Erde-89 offiziell nur über die Burton-Filme benannt"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false,
+   "sort_date": "1995-06-16"
+  },
+  {
+   "id": "batman_robin",
+   "order": null,
+   "section": null,
+   "title_de": "Batman & Robin",
+   "title_original": "Batman & Robin",
+   "type": "film",
+   "franchise": "burton_schumacher",
+   "studio": "Warner Bros.",
+   "platform": "cinema",
+   "release_year": 1997,
+   "release_date": "1997-06-20",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart (späte 1990er)",
+    "year_from": 1997,
+    "year_to": 1997
+   },
+   "appearances": [
+    {
+     "universe": "e89",
+     "role": "primary",
+     "certainty": "confirmed",
+     "note": "Lose Fortsetzung von Batman Forever"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false,
+   "sort_date": "1997-06-20"
+  },
+  {
+   "id": "steel_1997",
+   "order": null,
+   "section": null,
+   "title_de": "Steel",
+   "title_original": "Steel",
+   "type": "film",
+   "franchise": "standalone",
+   "studio": "Warner Bros.",
+   "platform": "cinema",
+   "release_year": 1997,
+   "release_date": "1997-08-15",
+   "status": "released",
+   "setting": {
+    "label": "um 1997",
+    "year_from": 1997,
+    "year_to": 1997
+   },
+   "appearances": [
+    {
+     "universe": "solo",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Deutscher Titel nicht verifiziert (vermutlich nur Videoveröffentlichung unter Originaltitel).",
+   "multiverse_relevant": false,
+   "sort_date": "1997-08-15"
+  },
+  {
+   "id": "smallville",
+   "order": null,
+   "section": null,
+   "title_de": "Smallville",
+   "title_original": "Smallville",
+   "type": "series",
+   "franchise": "smallville",
+   "studio": "Tollin/Robbins Productions / Millar Gough Ink / Warner Bros. Television",
+   "platform": "wb_network",
+   "release_year": 2001,
+   "release_date": "2001-10-16",
+   "status": "released",
+   "setting": {
+    "label": "2001–2011 (Finale mit Sprung 7 Jahre in die Zukunft)",
+    "year_from": 2001,
+    "year_to": 2011
+   },
+   "appearances": [
+    {
+     "universe": "e167",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "10 Staffeln, 217 Folgen. Staffel 1–5 auf The WB, ab Staffel 6 (2006) auf The CW.",
+   "multiverse_relevant": true,
+   "sort_date": "2001-10-16"
+  },
+  {
+   "id": "birds_of_prey_2002",
+   "order": null,
+   "section": null,
+   "title_de": "Birds of Prey",
+   "title_original": "Birds of Prey",
+   "type": "series",
+   "franchise": "other_series",
+   "studio": "Tollin/Robbins Productions / Warner Bros. Television",
+   "platform": "wb_network",
+   "release_year": 2002,
+   "release_date": "2002-10-09",
+   "status": "released",
+   "setting": {
+    "label": "um 2002 (New Gotham, Jahre nach Batmans Verschwinden)",
+    "year_from": 2002,
+    "year_to": 2003
+   },
+   "appearances": [
+    {
+     "universe": "e203",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "1 Staffel, 13 Folgen.",
+   "multiverse_relevant": true,
+   "sort_date": "2002-10-09"
+  },
+  {
+   "id": "catwoman_2004",
+   "order": null,
+   "section": null,
+   "title_de": "Catwoman",
+   "title_original": "Catwoman",
+   "type": "film",
+   "franchise": "standalone",
+   "studio": "Warner Bros.",
+   "platform": "cinema",
+   "release_year": 2004,
+   "release_date": "2004-07-23",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart",
+    "year_from": 2004,
+    "year_to": 2004
+   },
+   "appearances": [
+    {
+     "universe": "solo",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false,
+   "sort_date": "2004-07-23"
+  },
+  {
+   "id": "constantine_2005",
+   "order": null,
+   "section": null,
+   "title_de": "Constantine",
+   "title_original": "Constantine",
+   "type": "film",
+   "franchise": "standalone",
+   "studio": "Warner Bros. / Village Roadshow Pictures",
+   "platform": "cinema",
+   "release_year": 2005,
+   "release_date": "2005-02-18",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart (Los Angeles)",
+    "year_from": 2005,
+    "year_to": 2005
+   },
+   "appearances": [
+    {
+     "universe": "solo",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Nicht verbunden mit der NBC-Serie Constantine (2014) und Matt Ryans Arrowverse-Constantine.",
+   "multiverse_relevant": false,
+   "sort_date": "2005-02-18"
+  },
+  {
+   "id": "batman_begins",
+   "order": null,
+   "section": null,
+   "title_de": "Batman Begins",
+   "title_original": "Batman Begins",
+   "type": "film",
+   "franchise": "nolan",
+   "studio": "Warner Bros. / Legendary Pictures / Syncopy",
+   "platform": "cinema",
+   "release_year": 2005,
+   "release_date": "2005-06-15",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart (Rückblenden in Bruces Kindheit)",
+    "year_from": 2005,
+    "year_to": 2005
+   },
+   "appearances": [
+    {
+     "universe": "nolan",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false,
+   "sort_date": "2005-06-15"
+  },
+  {
+   "id": "superman_returns",
+   "order": null,
+   "section": null,
+   "title_de": "Superman Returns",
+   "title_original": "Superman Returns",
+   "type": "film",
+   "franchise": "reeve_superman",
+   "studio": "Warner Bros. / Legendary Pictures",
+   "platform": "cinema",
+   "release_year": 2006,
+   "release_date": "2006-06-28",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart, fünf Jahre nach Supermans Abreise",
+    "year_from": 2006,
+    "year_to": 2006
+   },
+   "appearances": [
+    {
+     "universe": "e96",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Lose Fortsetzung von Superman I und II; Superman III, IV und Supergirl werden übergangen. Brandon Routh kehrt als Superman von Erde-96 in Crisis on Infinite Earths (2019) zurück.",
+   "multiverse_relevant": true,
+   "sort_date": "2006-06-28"
+  },
+  {
+   "id": "the_dark_knight",
+   "order": null,
+   "section": null,
+   "title_de": "The Dark Knight",
+   "title_original": "The Dark Knight",
+   "type": "film",
+   "franchise": "nolan",
+   "studio": "Warner Bros. / Legendary Pictures / Syncopy",
+   "platform": "cinema",
+   "release_year": 2008,
+   "release_date": "2008-07-18",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart",
+    "year_from": 2008,
+    "year_to": 2008
+   },
+   "appearances": [
+    {
+     "universe": "nolan",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false,
+   "sort_date": "2008-07-18"
+  },
+  {
+   "id": "watchmen_2009",
+   "order": null,
+   "section": null,
+   "title_de": "Watchmen – Die Wächter",
+   "title_original": "Watchmen",
+   "type": "film",
+   "franchise": "standalone",
+   "studio": "Warner Bros. / Paramount Pictures / Legendary Pictures",
+   "platform": "cinema",
+   "release_year": 2009,
+   "release_date": "2009-03-06",
+   "status": "released",
+   "setting": {
+    "label": "Alternatives 1985 (Rückblenden ab den 1940ern)",
+    "year_from": 1985,
+    "year_to": 1985
+   },
+   "appearances": [
+    {
+     "universe": "solo",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Die HBO-Serie Watchmen (2019) setzt den Comic fort, nicht den Film.",
+   "multiverse_relevant": false,
+   "sort_date": "2009-03-06"
+  },
+  {
+   "id": "jonah_hex",
+   "order": null,
+   "section": null,
+   "title_de": "Jonah Hex",
+   "title_original": "Jonah Hex",
+   "type": "film",
+   "franchise": "standalone",
+   "studio": "Warner Bros. / Legendary Pictures",
+   "platform": "cinema",
+   "release_year": 2010,
+   "release_date": "2010-06-18",
+   "status": "released",
+   "setting": {
+    "label": "1876 (nach dem Bürgerkrieg)",
+    "year_from": 1876,
+    "year_to": 1876
+   },
+   "appearances": [
+    {
+     "universe": "solo",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false,
+   "sort_date": "2010-06-18"
+  },
+  {
+   "id": "green_lantern_2011",
+   "order": null,
+   "section": null,
+   "title_de": "Green Lantern",
+   "title_original": "Green Lantern",
+   "type": "film",
+   "franchise": "standalone",
+   "studio": "Warner Bros. / DC Entertainment",
+   "platform": "cinema",
+   "release_year": 2011,
+   "release_date": "2011-06-17",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart",
+    "year_from": 2011,
+    "year_to": 2011
+   },
+   "appearances": [
+    {
+     "universe": "solo",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Kein Teil des DCEU.",
+   "multiverse_relevant": false,
+   "sort_date": "2011-06-17"
+  },
+  {
+   "id": "the_dark_knight_rises",
+   "order": null,
+   "section": null,
+   "title_de": "The Dark Knight Rises",
+   "title_original": "The Dark Knight Rises",
+   "type": "film",
+   "franchise": "nolan",
+   "studio": "Warner Bros. / Legendary Pictures / Syncopy",
+   "platform": "cinema",
+   "release_year": 2012,
+   "release_date": "2012-07-20",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart, acht Jahre nach The Dark Knight",
+    "year_from": 2012,
+    "year_to": 2012
+   },
+   "appearances": [
+    {
+     "universe": "nolan",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false,
+   "sort_date": "2012-07-20"
+  }
+ ],
+ "relations": [
+  {
+   "id": "klassik-001",
+   "type": "continuation",
+   "from": "batman_1966_series",
+   "to": "batman_1966",
+   "from_universe": "e66",
+   "to_universe": "e66",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Batman",
+    "Robin"
+   ],
+   "description": "Kinofilm mit Serienbesetzung",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-002",
+   "type": "continuation",
+   "from": "superman_1978",
+   "to": "superman_ii",
+   "from_universe": "e96",
+   "to_universe": "e96",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Clark Kent",
+    "Lois Lane",
+    "General Zod"
+   ],
+   "description": "Direkte Fortsetzung; Zod aus dem Prolog kehrt zurück",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-003",
+   "type": "continuation",
+   "from": "superman_ii",
+   "to": "superman_iii",
+   "from_universe": "e96",
+   "to_universe": "e96",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Clark Kent"
+   ],
+   "description": "Neues Abenteuer derselben Figuren",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-004",
+   "type": "reference",
+   "from": "superman_iii",
+   "to": "supergirl_1984",
+   "from_universe": "e96",
+   "to_universe": "e96",
+   "mechanism": "dialogue",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Jimmy Olsen"
+   ],
+   "description": "Spin-off in derselben Welt: Jimmy Olsen tritt auf, Superman wird erwähnt",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-005",
+   "type": "continuation",
+   "from": "superman_iii",
+   "to": "superman_iv",
+   "from_universe": "e96",
+   "to_universe": "e96",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Clark Kent",
+    "Lex Luthor"
+   ],
+   "description": "Letzter Reeve-Film",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-006",
+   "type": "continuation",
+   "from": "superman_ii",
+   "to": "superman_returns",
+   "from_universe": "e96",
+   "to_universe": "e96",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Clark Kent",
+    "Lois Lane",
+    "Lex Luthor"
+   ],
+   "description": "Knüpft an Superman I/II an; III und IV werden übergangen",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-007",
+   "type": "continuation",
+   "from": "swamp_thing_1982",
+   "to": "return_of_swamp_thing",
+   "from_universe": "solo",
+   "to_universe": "solo",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Swamp Thing",
+    "Anton Arcane"
+   ],
+   "description": "Fortsetzung, Arcane kehrt zurück",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-008",
+   "type": "continuation",
+   "from": "batman_1989",
+   "to": "batman_returns",
+   "from_universe": "e89",
+   "to_universe": "e89",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Bruce Wayne",
+    "Alfred"
+   ],
+   "description": "Burtons zweiter Batman-Film",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-009",
+   "type": "continuation",
+   "from": "batman_returns",
+   "to": "batman_forever",
+   "from_universe": "e89",
+   "to_universe": "e89",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Alfred",
+    "Commissioner Gordon"
+   ],
+   "description": "Lose Fortsetzung mit neuem Batman-Darsteller",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-010",
+   "type": "continuation",
+   "from": "batman_forever",
+   "to": "batman_robin",
+   "from_universe": "e89",
+   "to_universe": "e89",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Batman",
+    "Robin"
+   ],
+   "description": "Fortsetzung mit Robin (Dick Grayson)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-011",
+   "type": "continuation",
+   "from": "batman_begins",
+   "to": "the_dark_knight",
+   "from_universe": "nolan",
+   "to_universe": "nolan",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Bruce Wayne",
+    "Jim Gordon"
+   ],
+   "description": "Direkte Fortsetzung; Joker-Karte am Ende von Begins",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-012",
+   "type": "continuation",
+   "from": "the_dark_knight",
+   "to": "the_dark_knight_rises",
+   "from_universe": "nolan",
+   "to_universe": "nolan",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Bruce Wayne",
+    "Jim Gordon"
+   ],
+   "description": "Acht Jahre nach The Dark Knight",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-013",
+   "type": "reference",
+   "from": "batman_returns",
+   "to": "catwoman_2004",
+   "from_universe": "e89",
+   "to_universe": "solo",
+   "mechanism": "archive_footage",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Selina Kyle"
+   ],
+   "description": "Unter den früheren Catwomen wird ein Foto von Michelle Pfeiffer gezeigt",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-014",
+   "type": "crossover",
+   "from": "flash_1990",
+   "to": "flash_s5",
+   "from_universe": "e90",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Barry Allen (John Wesley Shipp)"
+   ],
+   "description": "Elseworlds (2018): der Flash von Erde-90 flieht vor dem Monitor",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-015",
+   "type": "crossover",
+   "from": "flash_1990",
+   "to": "flash_s6",
+   "from_universe": "e90",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Barry Allen (John Wesley Shipp)"
+   ],
+   "description": "Crisis on Infinite Earths, Teil 3: Rolle des Erde-90-Flash im Kampf gegen die Krise",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-016",
+   "type": "reference",
+   "from": "batman_1989",
+   "to": "supergirl_s5",
+   "from_universe": "e89",
+   "to_universe": "e89",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Alexander Knox"
+   ],
+   "description": "Crisis, Teil 1: Kurzbesuch auf Erde-89 (Robert Wuhl)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-017",
+   "type": "reference",
+   "from": "batman_1966_series",
+   "to": "supergirl_s5",
+   "from_universe": "e66",
+   "to_universe": "e66",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Dick Grayson (Burt Ward)"
+   ],
+   "description": "Crisis, Teil 1: Kurzbesuch auf Erde-66",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-018",
+   "type": "crossover",
+   "from": "superman_returns",
+   "to": "batwoman_s1",
+   "from_universe": "e96",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Clark Kent / Superman (Brandon Routh)"
+   ],
+   "description": "Crisis, Teil 2: der ältere Superman von Erde-96 schließt sich den Helden an",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-019",
+   "type": "reference",
+   "from": "smallville",
+   "to": "batwoman_s1",
+   "from_universe": "e167",
+   "to_universe": "e167",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Clark Kent (Tom Welling)",
+    "Lois Lane (Erica Durance)"
+   ],
+   "description": "Crisis, Teil 2: Besuch auf Erde-167",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-020",
+   "type": "reference",
+   "from": "birds_of_prey_2002",
+   "to": "flash_s6",
+   "from_universe": "e203",
+   "to_universe": "e203",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Helena Kyle / Huntress (Ashley Scott)"
+   ],
+   "description": "Crisis, Teil 3: Kurzbesuch auf Erde-203",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-021",
+   "type": "crossover",
+   "from": "batman_returns",
+   "to": "flash_2023",
+   "from_universe": "e89",
+   "to_universe": "dceu",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Bruce Wayne / Batman (Michael Keaton)"
+   ],
+   "description": "Keatons Batman spielt in The Flash eine Hauptrolle; in welcher Welt genau, legt der Film nicht mit einer Erd-Nummer fest",
+   "certainty": "disputed"
+  },
+  {
+   "id": "klassik-022",
+   "type": "reference",
+   "from": "superman_1978",
+   "to": "flash_2023",
+   "from_universe": "e96",
+   "to_universe": "dceu",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Superman (Christopher Reeve, digital)"
+   ],
+   "description": "Kurzer digitaler Gastauftritt beim Zusammenbruch des Multiversums",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-023",
+   "type": "reference",
+   "from": "supergirl_1984",
+   "to": "flash_2023",
+   "from_universe": "e96",
+   "to_universe": "dceu",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Supergirl (Helen Slater, digital)"
+   ],
+   "description": "Kurzer Gastauftritt beim Zusammenbruch des Multiversums",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "klassik-024",
+   "type": "reference",
+   "from": "batman_1966_series",
+   "to": "flash_2023",
+   "from_universe": "e66",
+   "to_universe": "dceu",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Batman (Adam West, digital)"
+   ],
+   "description": "Kurzer digitaler Gastauftritt beim Zusammenbruch des Multiversums",
+   "certainty": "confirmed"
+  }
+ ]
+}

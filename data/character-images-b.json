@@ -1,0 +1,722 @@
+{
+ "rama_khan_pileggi": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/1/1e/Rama_Khan_civilian.png/revision/latest/scale-to-width-down/300?cb=20191130154512",
+  "page_url": "https://arrow.fandom.com/wiki/Rama_Khan",
+  "wiki": "arrow",
+  "note": null
+ },
+ "gamemnae_buono": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/9/97/Gamemnae%27s_alien_form.png/revision/latest/scale-to-width-down/300?cb=20210906004148",
+  "page_url": "https://arrow.fandom.com/wiki/Gamemnae",
+  "wiki": "arrow",
+  "note": "Bild zeigt die Alien-Gestalt, nicht Cara Buono in Menschengestalt."
+ },
+ "nyxly_sergeant": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/3/31/Nyxlygsptlnz.png/revision/latest/scale-to-width-down/300?cb=20230619164456",
+  "page_url": "https://arrow.fandom.com/wiki/Nyxlygsptlnz",
+  "wiki": "arrow",
+  "note": "Wiki führt Nyxly unter vollem Namen Nyxlygsptlnz."
+ },
+ "zor_el_behr": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/f/fd/Zor-El.png/revision/latest/scale-to-width-down/300?cb=20210821235800",
+  "page_url": "https://arrow.fandom.com/wiki/Zor-El",
+  "wiki": "arrow",
+  "note": null
+ },
+ "clark_kent_welling": {
+  "image_url": "https://static.wikia.nocookie.net/smallville/images/7/7d/Clark_kent_profile.png/revision/latest/scale-to-width-down/300?cb=20200124045236",
+  "page_url": "https://smallville.fandom.com/wiki/Clark_Kent",
+  "wiki": "smallville",
+  "note": null
+ },
+ "lois_lane_durance": {
+  "image_url": "https://static.wikia.nocookie.net/smallville/images/7/7f/1021Smallville3093.jpg/revision/latest/scale-to-width-down/300?cb=20170212034730",
+  "page_url": "https://smallville.fandom.com/wiki/Lois_Lane",
+  "wiki": "smallville",
+  "note": null
+ },
+ "bruce_wayne_conroy": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/b/be/Bruce_Wayne_%28Earth-99%29.png/revision/latest/scale-to-width-down/300?cb=20210824213848",
+  "page_url": "https://arrow.fandom.com/wiki/Bruce_Wayne_(Earth-99)",
+  "wiki": "arrow",
+  "note": null
+ },
+ "dick_grayson_ward": {
+  "image_url": "https://static.wikia.nocookie.net/batman/images/5/59/Batman_%2766_-_Burt_Ward_as_Robin.jpg/revision/latest/scale-to-width-down/201?cb=20140322174122",
+  "page_url": "https://batman.fandom.com/wiki/Robin_(Dozierverse)",
+  "wiki": "batman",
+  "note": "Batman-Wiki nennt die 1966er-Continuity \"Dozierverse\"."
+ },
+ "alexander_knox_wuhl": {
+  "image_url": "https://static.wikia.nocookie.net/batman/images/2/22/Batman_1989_%28J._Sawyer%29_-_Alexander_Knox_4.jpg/revision/latest/scale-to-width-down/195?cb=20150103185940",
+  "page_url": "https://batman.fandom.com/wiki/Alexander_Knox",
+  "wiki": "batman",
+  "note": null
+ },
+ "hank_hall_ritchson": {
+  "image_url": "https://static.wikia.nocookie.net/marvel_dc/images/e/e1/Henry_Hall_Titans_TV_Series_0003.jpg/revision/latest/scale-to-width-down/206?cb=20210916172428",
+  "page_url": "https://dc.fandom.com/wiki/Henry_Hall_(Titans_TV_Series)",
+  "wiki": "dc",
+  "note": null
+ },
+ "dawn_granger_kelly": {
+  "image_url": "https://static.wikia.nocookie.net/marvel_dc/images/8/8f/Dawn_Granger_Titans_TV_Series_0003.jpg/revision/latest/scale-to-width-down/185?cb=20210916172202",
+  "page_url": "https://dc.fandom.com/wiki/Dawn_Granger_(Titans_TV_Series)",
+  "wiki": "dc",
+  "note": null
+ },
+ "jason_todd_walters": {
+  "image_url": "https://static.wikia.nocookie.net/marvel_dc/images/8/8a/Jason_Todd_Titans_TV_Series_0002.jpg/revision/latest/scale-to-width-down/188?cb=20210812165010",
+  "page_url": "https://dc.fandom.com/wiki/Jason_Todd_(Titans_TV_Series)",
+  "wiki": "dc",
+  "note": null
+ },
+ "dick_grayson_thwaites": {
+  "image_url": "https://static.wikia.nocookie.net/marvel_dc/images/6/6c/Richard_Grayson_Titans_TV_Series_004.jpg/revision/latest/scale-to-width-down/225?cb=20200210020502",
+  "page_url": "https://dc.fandom.com/wiki/Richard_Grayson_(Titans_TV_Series)",
+  "wiki": "dc",
+  "note": null
+ },
+ "rachel_roth_croft": {
+  "image_url": "https://static.wikia.nocookie.net/marvel_dc/images/9/9b/Rachel_Roth_Titans_003.jpg/revision/latest/scale-to-width-down/191?cb=20191102163020",
+  "page_url": "https://dc.fandom.com/wiki/Rachel_Roth_(Titans_TV_Series)",
+  "wiki": "dc",
+  "note": null
+ },
+ "cliff_steele_fraser": {
+  "image_url": "https://static.wikia.nocookie.net/doompatrol/images/5/5f/Cliff_Steele_%28Season_4%29.png/revision/latest/scale-to-width-down/300?cb=20221218044402",
+  "page_url": "https://doompatrol.fandom.com/wiki/Cliff_Steele",
+  "wiki": "doompatrol",
+  "note": null
+ },
+ "kay_challis_guerrero": {
+  "image_url": "https://static.wikia.nocookie.net/doompatrol/images/d/d0/Surfaced_Kay_Challis.gif/revision/latest/scale-to-width-down/300?cb=20211026005153",
+  "page_url": "https://doompatrol.fandom.com/wiki/Kay_Challis",
+  "wiki": "doompatrol",
+  "note": "Seitenbild ist ein GIF."
+ },
+ "rita_farr_bowlby": {
+  "image_url": "https://static.wikia.nocookie.net/doompatrol/images/2/28/Rita_Farr_%28season_4%29.png/revision/latest/scale-to-width-down/300?cb=20231112205914",
+  "page_url": "https://doompatrol.fandom.com/wiki/Rita_Farr",
+  "wiki": "doompatrol",
+  "note": null
+ },
+ "victor_stone_wade": {
+  "image_url": "https://static.wikia.nocookie.net/doompatrol/images/0/04/Cyborg_%28season_4%29.png/revision/latest/scale-to-width-down/300?cb=20231103050145",
+  "page_url": "https://doompatrol.fandom.com/wiki/Vic_Stone",
+  "wiki": "doompatrol",
+  "note": null
+ },
+ "larry_trainor_bomer": {
+  "image_url": "https://static.wikia.nocookie.net/doompatrol/images/2/27/Negative_Man_%28Season_4%29.png/revision/latest/scale-to-width-down/300?cb=20221230074117",
+  "page_url": "https://doompatrol.fandom.com/wiki/Larry_Trainor",
+  "wiki": "doompatrol",
+  "note": null
+ },
+ "swamp_thing_mears": {
+  "image_url": "https://static.wikia.nocookie.net/marvel_dc/images/c/cc/Alec_Holland_Swamp_Thing_2019_TV_Series_0001.jpg/revision/latest/scale-to-width-down/200?cb=20190531162535",
+  "page_url": "https://dc.fandom.com/wiki/Swamp_Thing_(Swamp_Thing_2019_TV_Series)",
+  "wiki": "dc",
+  "note": null
+ },
+ "courtney_whitmore_bassinger": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/a/a1/Courtney_Whitmore.png/revision/latest/scale-to-width-down/300?cb=20241214182306",
+  "page_url": "https://arrow.fandom.com/wiki/Courtney_Whitmore",
+  "wiki": "arrow",
+  "note": null
+ },
+ "yolanda_montez_monreal": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/3/3f/Wildcat_%28civilian%29.png/revision/latest/scale-to-width-down/225?cb=20230902192246",
+  "page_url": "https://arrow.fandom.com/wiki/Wildcat_(Earth-2)",
+  "wiki": "arrow",
+  "note": "Arrowverse-Wiki führt Yolanda unter \"Wildcat (Earth-2)\" (Darstellerin Yvette Monreal)."
+ },
+ "beth_chapel_washington": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/a/aa/Dr._Mid-Nite_%28civilian%29.png/revision/latest/scale-to-width-down/218?cb=20220517200200",
+  "page_url": "https://arrow.fandom.com/wiki/Dr._Mid-Nite_(Earth-2)",
+  "wiki": "arrow",
+  "note": "Arrowverse-Wiki führt Beth unter \"Dr. Mid-Nite (Earth-2)\" (Darstellerin Anjelika Washington)."
+ },
+ "rick_tyler_gellman": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/0/01/Hourman_%28civilian%29.png/revision/latest/scale-to-width-down/235?cb=20220517200426",
+  "page_url": "https://arrow.fandom.com/wiki/Hourman_(Earth-2)",
+  "wiki": "arrow",
+  "note": "Arrowverse-Wiki führt Rick unter \"Hourman (Earth-2)\" (Darsteller Cameron Gellman)."
+ },
+ "rip_hunter_darvill": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/4/44/Rip_Hunter.png/revision/latest/scale-to-width-down/300?cb=20220208225702",
+  "page_url": "https://arrow.fandom.com/wiki/Rip_Hunter",
+  "wiki": "arrow",
+  "note": null
+ },
+ "jefferson_jackson_drameh": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/9/9b/Jefferson_Jackson.png/revision/latest/scale-to-width-down/300?cb=20250527183200",
+  "page_url": "https://arrow.fandom.com/wiki/Jefferson_Jackson",
+  "wiki": "arrow",
+  "note": null
+ },
+ "nate_heywood_zano": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/1/1d/Nate_Heywood.png/revision/latest/scale-to-width-down/300?cb=20230917220909",
+  "page_url": "https://arrow.fandom.com/wiki/Nate_Heywood",
+  "wiki": "arrow",
+  "note": null
+ },
+ "amaya_jiwe_richardson_sellers": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/9/9e/Amaya_Jiwe.png/revision/latest/scale-to-width-down/300?cb=20181017041833",
+  "page_url": "https://arrow.fandom.com/wiki/Amaya_Jiwe",
+  "wiki": "arrow",
+  "note": null
+ },
+ "zari_tomaz_ashe": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/1/14/Zari_Tomaz.png/revision/latest/scale-to-width-down/300?cb=20211203050754",
+  "page_url": "https://arrow.fandom.com/wiki/Zari_Tomaz",
+  "wiki": "arrow",
+  "note": "Zari Tarazi (Zeitlinien-Variante) hat eine eigene Seite: https://arrow.fandom.com/wiki/Zari_Tarazi"
+ },
+ "ava_sharpe_macallan": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/e/e3/Ava_Sharpe.png/revision/latest/scale-to-width-down/300?cb=20220209224703",
+  "page_url": "https://arrow.fandom.com/wiki/Ava_Sharpe",
+  "wiki": "arrow",
+  "note": null
+ },
+ "nora_darhk_ford": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/f/f2/Nora_Darhk.png/revision/latest/scale-to-width-down/300?cb=20241112025451",
+  "page_url": "https://arrow.fandom.com/wiki/Nora_Darhk",
+  "wiki": "arrow",
+  "note": null
+ },
+ "mallus": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/3/38/Mallus.png/revision/latest/scale-to-width-down/300?cb=20180403014538",
+  "page_url": "https://arrow.fandom.com/wiki/Mallus",
+  "wiki": "arrow",
+  "note": null
+ },
+ "gary_green_tsekhman": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/8/8a/Gary_Green_alien_form.png/revision/latest/scale-to-width-down/300?cb=20220125212418",
+  "page_url": "https://arrow.fandom.com/wiki/Gary_Green",
+  "wiki": "arrow",
+  "note": null
+ },
+ "charlie_richardson_sellers": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/3/3b/Charlie_as_Amaya_Jiwe.png/revision/latest/scale-to-width-down/300?cb=20200615042336",
+  "page_url": "https://arrow.fandom.com/wiki/Charlie",
+  "wiki": "arrow",
+  "note": "Seitenbild zeigt Charlie in Amaya-Gestalt (Maisie Richardson-Sellers)."
+ },
+ "mona_wu_young": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/6/6f/Mona_Wu.png/revision/latest/scale-to-width-down/300?cb=20210303045659",
+  "page_url": "https://arrow.fandom.com/wiki/Mona_Wu",
+  "wiki": "arrow",
+  "note": null
+ },
+ "neron_cocquerel": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/5/5a/Neron_soul_form.png/revision/latest/scale-to-width-down/300?cb=20190430180135",
+  "page_url": "https://arrow.fandom.com/wiki/Neron",
+  "wiki": "arrow",
+  "note": "Seitenbild zeigt die Dämonengestalt. Arrowverse-Wiki nennt als Darsteller Christian Keyes (in Desmond), Matt Ryan (als Constantine) und Brandon Routh (in Ray Palmer), NICHT Thomas Cocquerel; actor in characters.json prüfen."
+ },
+ "hank_heywood_wilson": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/c/c5/Hank_Heywood.png/revision/latest/scale-to-width-down/300?cb=20190113134626",
+  "page_url": "https://arrow.fandom.com/wiki/Hank_Heywood",
+  "wiki": "arrow",
+  "note": null
+ },
+ "astra_logue_swann": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/7/7f/Astra_Logue.png/revision/latest/scale-to-width-down/300?cb=20220127111825",
+  "page_url": "https://arrow.fandom.com/wiki/Astra_Logue",
+  "wiki": "arrow",
+  "note": null
+ },
+ "behrad_tarazi_sobhian": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/e/e2/Behrad_Tarazi.png/revision/latest/scale-to-width-down/300?cb=20241112025903",
+  "page_url": "https://arrow.fandom.com/wiki/Behrad_Tarazi",
+  "wiki": "arrow",
+  "note": null
+ },
+ "esperanza_cruz_chavez": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/f/f4/Esperanza_Cruz.png/revision/latest/scale-to-width-down/300?cb=20211203044048",
+  "page_url": "https://arrow.fandom.com/wiki/Esperanza_Cruz",
+  "wiki": "arrow",
+  "note": null
+ },
+ "bishop_barsoumian": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/f/f0/Bishop.png/revision/latest/scale-to-width-down/300?cb=20211203025811",
+  "page_url": "https://arrow.fandom.com/wiki/Bishop",
+  "wiki": "arrow",
+  "note": null
+ },
+ "gideon_pemberton": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/c/cb/Gideon_human_form.png/revision/latest/scale-to-width-down/300?cb=20241112025615",
+  "page_url": "https://arrow.fandom.com/wiki/Gideon_(Waverider)",
+  "wiki": "arrow",
+  "note": null
+ },
+ "gwyn_davies_ryan": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/b/b4/Gwyn_Davies.png/revision/latest/scale-to-width-down/300?cb=20241112030549",
+  "page_url": "https://arrow.fandom.com/wiki/Gwyn_Davies",
+  "wiki": "arrow",
+  "note": null
+ },
+ "anissa_pierce_williams": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/b/b3/Anissa_Pierce.png/revision/latest/scale-to-width-down/300?cb=20200201010443",
+  "page_url": "https://arrow.fandom.com/wiki/Anissa_Pierce",
+  "wiki": "arrow",
+  "note": null
+ },
+ "jennifer_pierce_mcclain": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/d/d9/Jennifer_Pierce.png/revision/latest/scale-to-width-down/300?cb=20210620140544",
+  "page_url": "https://arrow.fandom.com/wiki/Jennifer_Pierce",
+  "wiki": "arrow",
+  "note": null
+ },
+ "lynn_stewart_adams": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/a/a1/Lynn_Stewart.png/revision/latest/scale-to-width-down/300?cb=20210225125739",
+  "page_url": "https://arrow.fandom.com/wiki/Lynn_Stewart",
+  "wiki": "arrow",
+  "note": null
+ },
+ "peter_gambi_remar": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/6/65/Peter_Gambi.png/revision/latest/scale-to-width-down/300?cb=20210620140051",
+  "page_url": "https://arrow.fandom.com/wiki/Peter_Gambi",
+  "wiki": "arrow",
+  "note": null
+ },
+ "tobias_whale_jones": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/a/a5/Tobias_Whale.png/revision/latest/scale-to-width-down/300?cb=20210904231930",
+  "page_url": "https://arrow.fandom.com/wiki/Tobias_Whale",
+  "wiki": "arrow",
+  "note": null
+ },
+ "lala_catlett": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/c/c9/Latavious_Johnson.png/revision/latest/scale-to-width-down/300?cb=20200201005826",
+  "page_url": "https://arrow.fandom.com/wiki/Latavious_Johnson",
+  "wiki": "arrow",
+  "note": "Lala heißt im Wiki Latavious Johnson (William Catlett); \"Lawanda White\" ist eine andere Figur."
+ },
+ "khalil_payne_calloway": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/2/2a/Khalil_Payne.png/revision/latest/scale-to-width-down/300?cb=20241112030027",
+  "page_url": "https://arrow.fandom.com/wiki/Khalil_Payne",
+  "wiki": "arrow",
+  "note": null
+ },
+ "martin_proctor_henry": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/b/b2/Martin_Proctor.png/revision/latest/scale-to-width-down/300?cb=20200113221128",
+  "page_url": "https://arrow.fandom.com/wiki/Martin_Proctor",
+  "wiki": "arrow",
+  "note": null
+ },
+ "lady_eve_scott": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/3/3f/Evelyn_Stillwater-Ferguson.png/revision/latest/scale-to-width-down/300?cb=20200201005931",
+  "page_url": "https://arrow.fandom.com/wiki/Evelyn_Stillwater-Ferguson",
+  "wiki": "arrow",
+  "note": "Lady Eve heißt im Wiki Evelyn Stillwater-Ferguson (Jill Scott)."
+ },
+ "grace_choi_thuy": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/f/fc/Grace_Choi.png/revision/latest/scale-to-width-down/300?cb=20210903021259",
+  "page_url": "https://arrow.fandom.com/wiki/Grace_Choi",
+  "wiki": "arrow",
+  "note": null
+ },
+ "percy_odell_duke": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/6/60/Odell.png/revision/latest/scale-to-width-down/300?cb=20200115004449",
+  "page_url": "https://arrow.fandom.com/wiki/Odell",
+  "wiki": "arrow",
+  "note": null
+ },
+ "gravedigger_brady": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/9/98/Tyson_Sykes.png/revision/latest/scale-to-width-down/300?cb=20261119213832",
+  "page_url": "https://arrow.fandom.com/wiki/Tyson_Sykes",
+  "wiki": "arrow",
+  "note": "DATENFEHLER in characters.json: Gravedigger (Wayne Brady) heißt Tyson Sykes, nicht Tori Whale (Tori Whale ist Tobias' Schwester, gespielt von Edwina Findley). name sollte korrigiert werden."
+ },
+ "beth_kane_skarsten": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/9/95/Beth_Kane.png/revision/latest/scale-to-width-down/300?cb=20220731125736",
+  "page_url": "https://arrow.fandom.com/wiki/Beth_Kane",
+  "wiki": "arrow",
+  "note": null
+ },
+ "luke_fox_johnson": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/4/47/Luke_Fox.png/revision/latest/scale-to-width-down/300?cb=20220210002846",
+  "page_url": "https://arrow.fandom.com/wiki/Luke_Fox",
+  "wiki": "arrow",
+  "note": null
+ },
+ "mary_hamilton_kang": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/f/f0/Mary_Hamilton.png/revision/latest/scale-to-width-down/300?cb=20220731130723",
+  "page_url": "https://arrow.fandom.com/wiki/Mary_Hamilton",
+  "wiki": "arrow",
+  "note": null
+ },
+ "jacob_kane_scott": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/d/dc/Jacob_Kane.png/revision/latest/scale-to-width-down/300?cb=20210818234821",
+  "page_url": "https://arrow.fandom.com/wiki/Jacob_Kane",
+  "wiki": "arrow",
+  "note": null
+ },
+ "sophie_moore_tandy": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/9/9a/Sophie_Moore.png/revision/latest/scale-to-width-down/300?cb=20220210002957",
+  "page_url": "https://arrow.fandom.com/wiki/Sophie_Moore",
+  "wiki": "arrow",
+  "note": null
+ },
+ "catherine_hamilton_kane_anweis": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/4/48/Catherine_Hamilton-Kane.png/revision/latest/scale-to-width-down/300?cb=20191008133050",
+  "page_url": "https://arrow.fandom.com/wiki/Catherine_Hamilton-Kane",
+  "wiki": "arrow",
+  "note": null
+ },
+ "tommy_elliot_mann": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/f/ff/Tommy_Elliot_as_Bruce_Wayne.png/revision/latest/scale-to-width-down/300?cb=20210203111018",
+  "page_url": "https://arrow.fandom.com/wiki/Tommy_Elliot",
+  "wiki": "arrow",
+  "note": "Seitenbild zeigt Tommy Elliot als falscher Bruce Wayne (Warren Christie)."
+ },
+ "jonathan_cartwright_littlefield": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/4/48/Jonathan_Cartwright.png/revision/latest/scale-to-width-down/300?cb=20200519210912",
+  "page_url": "https://arrow.fandom.com/wiki/Jonathan_Cartwright",
+  "wiki": "arrow",
+  "note": null
+ },
+ "roman_sionis_outerbridge": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/b/bf/Roman_Sionis.png/revision/latest/scale-to-width-down/300?cb=20210402022741",
+  "page_url": "https://arrow.fandom.com/wiki/Roman_Sionis",
+  "wiki": "arrow",
+  "note": null
+ },
+ "safiyah_sohail_ghai": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/4/49/Safiyah_Sohail.png/revision/latest/scale-to-width-down/300?cb=20210628135630",
+  "page_url": "https://arrow.fandom.com/wiki/Safiyah_Sohail",
+  "wiki": "arrow",
+  "note": null
+ },
+ "pamela_isley_regan": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/c/c3/Pamela_Isley.png/revision/latest/scale-to-width-down/300?cb=20220113163508",
+  "page_url": "https://arrow.fandom.com/wiki/Pamela_Isley",
+  "wiki": "arrow",
+  "note": null
+ },
+ "marquis_jet_creegan": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/d/d5/Marquis_Jet.png/revision/latest/scale-to-width-down/300?cb=20220306140901",
+  "page_url": "https://arrow.fandom.com/wiki/Marquis_Jet",
+  "wiki": "arrow",
+  "note": null
+ },
+ "jada_jet_givens": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/5/52/Jada_Jet.png/revision/latest/scale-to-width-down/300?cb=20220301000259",
+  "page_url": "https://arrow.fandom.com/wiki/Jada_Jet",
+  "wiki": "arrow",
+  "note": null
+ },
+ "renee_montoya_cartagena": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/d/d0/Renee_Montoya.png/revision/latest/scale-to-width-down/300?cb=20211019170528",
+  "page_url": "https://arrow.fandom.com/wiki/Renee_Montoya",
+  "wiki": "arrow",
+  "note": null
+ },
+ "jonathan_kent_elsass": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/c/c9/Jonathan_Kent.png/revision/latest/scale-to-width-down/300?cb=20261118225438",
+  "page_url": "https://arrow.fandom.com/wiki/Jonathan_Kent",
+  "wiki": "arrow",
+  "note": null
+ },
+ "jordan_kent_garfin": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/0/07/Jordan_Kent.png/revision/latest/scale-to-width-down/300?cb=20261118231355",
+  "page_url": "https://arrow.fandom.com/wiki/Jordan_Kent",
+  "wiki": "arrow",
+  "note": null
+ },
+ "lana_lang_chriqui": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/9/95/Lana_Lang.png/revision/latest/scale-to-width-down/300?cb=20241106134022",
+  "page_url": "https://arrow.fandom.com/wiki/Lana_Lang",
+  "wiki": "arrow",
+  "note": null
+ },
+ "kyle_cushing_valdez": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/9/95/Kyle_Cushing.png/revision/latest/scale-to-width-down/300?cb=20210702122600",
+  "page_url": "https://arrow.fandom.com/wiki/Kyle_Cushing",
+  "wiki": "arrow",
+  "note": null
+ },
+ "sarah_cushing_navarrette": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/4/4a/Sarah_Cortez.png/revision/latest/scale-to-width-down/300?cb=20241112030439",
+  "page_url": "https://arrow.fandom.com/wiki/Sarah_Cortez",
+  "wiki": "arrow",
+  "note": "Wiki-Seite heißt inzwischen \"Sarah Cortez\" (Inde Navarrette); Weiterleitung von Sarah Cushing."
+ },
+ "sam_lane_walsh": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/e/e4/Sam_Lane.png/revision/latest/scale-to-width-down/300?cb=20220308030827",
+  "page_url": "https://arrow.fandom.com/wiki/Sam_Lane",
+  "wiki": "arrow",
+  "note": null
+ },
+ "john_henry_irons_parks": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/7/74/John_Henry_Irons.png/revision/latest/scale-to-width-down/300?cb=20261124185625",
+  "page_url": "https://arrow.fandom.com/wiki/John_Henry_Irons",
+  "wiki": "arrow",
+  "note": "Der Steel von Superman & Lois' eigener Erde hat eine separate Seite \"John Henry Irons (Earth-TUD25)\"."
+ },
+ "natalie_irons_buck": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/9/92/Natalie_Lane_Irons.png/revision/latest/scale-to-width-down/300?cb=20241007232541",
+  "page_url": "https://arrow.fandom.com/wiki/Natalie_Lane_Irons",
+  "wiki": "arrow",
+  "note": null
+ },
+ "tal_rho_rayner": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/1/19/Tal-Rho.png/revision/latest/scale-to-width-down/300?cb=20241007213259",
+  "page_url": "https://arrow.fandom.com/wiki/Tal-Rho",
+  "wiki": "arrow",
+  "note": null
+ },
+ "ally_allston_kihlstedt": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/a/a5/Ally_Allston.png/revision/latest/scale-to-width-down/300?cb=20220223211513",
+  "page_url": "https://arrow.fandom.com/wiki/Ally_Allston",
+  "wiki": "arrow",
+  "note": null
+ },
+ "bizarro_hoechlin": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/4/40/Doomsday.png/revision/latest/scale-to-width-down/300?cb=20241126161544",
+  "page_url": "https://arrow.fandom.com/wiki/Kal-El_(Inverse_World)",
+  "wiki": "arrow",
+  "note": "Bizarro aus Superman & Lois = Kal-El (Inverse World); Seitenbild zeigt jedoch seine spätere Doomsday-Gestalt. Zweifelhaft als Bizarro-Bild."
+ },
+ "lucy_lane_dewan": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/a/ae/Lucy_Lane.png/revision/latest/scale-to-width-down/300?cb=20220626201921",
+  "page_url": "https://arrow.fandom.com/wiki/Lucy_Lane",
+  "wiki": "arrow",
+  "note": null
+ },
+ "chrissy_beppo_hasmik": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/a/a5/Chrissy_Beppo.png/revision/latest/scale-to-width-down/300?cb=20261116222448",
+  "page_url": "https://arrow.fandom.com/wiki/Chrissy_Beppo",
+  "wiki": "arrow",
+  "note": null
+ },
+ "bruno_mannheim_coleman": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/d/d9/Bruno_Mannheim_%28Earth-TUD25%29.png/revision/latest/scale-to-width-down/300?cb=20230621151224",
+  "page_url": "https://arrow.fandom.com/wiki/Bruno_Mannheim_(Earth-TUD25)",
+  "wiki": "arrow",
+  "note": "Arrowverse-Wiki bezeichnet die Superman-&-Lois-Erde als Earth-TUD25."
+ },
+ "lex_luthor_cudlitz": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/f/fb/Lex_Luthor_%28Earth-TUD25%29.png/revision/latest/scale-to-width-down/300?cb=20241119191042",
+  "page_url": "https://arrow.fandom.com/wiki/Lex_Luthor_(Earth-TUD25)",
+  "wiki": "arrow",
+  "note": "Arrowverse-Wiki bezeichnet die Superman-&-Lois-Erde als Earth-TUD25; \"Lex Luthor\" ist dort Jon Cryers Version (Erde-38)."
+ },
+ "doomsday_sl": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/4/40/Doomsday.png/revision/latest/scale-to-width-down/300?cb=20241126161544",
+  "page_url": "https://arrow.fandom.com/wiki/Kal-El_(Inverse_World)",
+  "wiki": "arrow",
+  "note": "Doomsday in Superman & Lois ist der umgewandelte Kal-El der Inverse World (Spoiler); gleiche Seite wie bizarro_hoechlin."
+ },
+ "gordon_godfrey_cavanagh": {
+  "image_url": "https://static.wikia.nocookie.net/arrow/images/1/10/Gordon_Godfrey.png/revision/latest/scale-to-width-down/300?cb=20261118214817",
+  "page_url": "https://arrow.fandom.com/wiki/Gordon_Godfrey",
+  "wiki": "arrow",
+  "note": null
+ },
+ "clark_kent_cavill": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/6/6c/Superman_-_Black_Adam_scene.jpg/revision/latest/scale-to-width-down/197?cb=20221025102605",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Superman",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "lois_lane_adams": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/9/9a/BvS_-_Lois_Lane_Textless_Poster.jpg/revision/latest/scale-to-width-down/203?cb=20230629205255",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Lois_Lane",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "martha_kent_lane": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/a/ae/Martha_takes_a_look_at_a_resurrected_Clark.png/revision/latest/scale-to-width-down/203?cb=20210318131544",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Martha_Kent",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "jonathan_kent_costner": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/5/52/Jonathan_Kent.jpg/revision/latest/scale-to-width-down/186?cb=20130620000936",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Jonathan_Kent",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "jor_el_crowe": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/6/6e/Jor-El.png/revision/latest/scale-to-width-down/206?cb=20150105021046",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Jor-El",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "general_zod_shannon": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/e/e6/Zod_Profile.jpg/revision/latest/scale-to-width-down/198?cb=20240124034030",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Dru-Zod",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "faora_ul_traue": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/f/fd/MoS-Faora-1.jpg/revision/latest/scale-to-width-down/211?cb=20200821150857",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Faora-Ul",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "perry_white_fishburne": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/3/3e/Perry_White_from_Man_of_Steel.png/revision/latest/scale-to-width-down/240?cb=20200428085643",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Perry_White",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "jonn_jonzz_lennix": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/1/15/Martian_Manhunter.png/revision/latest/scale-to-width-down/244?cb=20240630202553",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Martian_Manhunter",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "bruce_wayne_affleck": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/2/2e/Batman_-_Justice_League_-_promo.jpg/revision/latest/scale-to-width-down/213?cb=20191214215631",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Batman",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "alfred_pennyworth_irons": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/7/71/Alfred_Pennyworth_-_Jeremy_Irons_-_Batman_v_Superman_-_promo.jpg/revision/latest/scale-to-width-down/213?cb=20160407082205",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Alfred_Pennyworth",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "lex_luthor_eisenberg": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/9/92/Alexander_Luthor_Jr.png/revision/latest/scale-to-width-down/217?cb=20260603230525",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Lex_Luthor",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "diana_prince_gadot": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/6/6f/JL_Wonder_Woman.jpg/revision/latest/scale-to-width-down/219?cb=20160914003449",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Wonder_Woman",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "doomsday_downes": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/5/58/Doomsday_Profile.jpg/revision/latest/scale-to-width-down/214?cb=20240124232841",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Doomsday",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "amanda_waller_davis": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/1/16/The_Suicide_Squad_Amanda_Waller_Textless_Poster.jpg/revision/latest/scale-to-width-down/200?cb=20210327003928",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Amanda_Waller",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "floyd_lawton_smith": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/3/39/Suicide_Squad_Deadshot_Textless_Poster.jpg/revision/latest/scale-to-width-down/212?cb=20210404013336",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Deadshot",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "harleen_quinzel_robbie": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/6/6b/The_Suicide_Squad_Harley_Quinn_Textless_Poster.jpg/revision/latest/scale-to-width-down/200?cb=20210327001947",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Harley_Quinn",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "joker_leto": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/a/a3/Joker_Suicide_Squad_Black_Tuxedo_90711_zoom.jpg/revision/latest/scale-to-width-down/225?cb=20200926175433",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Joker",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "rick_flag_kinnaman": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/4/43/The_Suicide_Squad_Rick_Flag_Textless_Poster.jpg/revision/latest/scale-to-width-down/200?cb=20210327002955",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Rick_Flag",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "digger_harkness_courtney": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/b/b8/The_Suicide_Squad_Captain_Boomerang_Textless_Poster.jpg/revision/latest/scale-to-width-down/200?cb=20210327003313",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Captain_Boomerang",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "chato_santana_hernandez": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/f/fa/Suicide_Squad_El_Diablo_Textless_Poster.jpg/revision/latest/scale-to-width-down/212?cb=20210404015443",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/El_Diablo",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "waylon_jones_akinnuoye_agbaje": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/1/17/Suicide_Squad_Killer_Croc_Textless_Poster.jpg/revision/latest/scale-to-width-down/212?cb=20210404013006",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Killer_Croc",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "june_moone_delevingne": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/1/13/SS_-_June_Moone_portrait.jpg/revision/latest/scale-to-width-down/200?cb=20200930061532",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/June_Moone",
+  "wiki": "dcextendeduniverse",
+  "note": "Enchantress hat eine eigene Seite: https://dcextendeduniverse.fandom.com/wiki/Enchantress"
+ },
+ "tatsu_yamashiro_fukuhara": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/0/0f/Suicide_Squad_Katana_Textless_Poster.jpg/revision/latest/scale-to-width-down/212?cb=20210404014550",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Katana",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "steve_trevor_pine": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/1/13/Steve_Trevor_-_WW84.png/revision/latest/scale-to-width-down/199?cb=20191208235707",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Steve_Trevor",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "hippolyta_nielsen": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/6/6b/Hippolyta_Profile.png/revision/latest/scale-to-width-down/200?cb=20230910005433",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Hippolyta",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "antiope_wright": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/3/3d/Antiope_file.png/revision/latest/scale-to-width-down/182?cb=20210205124546",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Antiope",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "ares_thewlis": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/3/3c/Ares99.png/revision/latest/scale-to-width-down/246?cb=20240316084510",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Ares",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "erich_ludendorff_huston": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/5/5b/General_Ludendorff.png/revision/latest/scale-to-width-down/236?cb=20200830162139",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Erich_Ludendorff",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "isabel_maru_anaya": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/3/3d/Doctor_Poison_Clay_Enos.jpg/revision/latest/scale-to-width-down/200?cb=20220201180217",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Doctor_Poison",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "etta_candy_davis": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/3/3c/Etta_Candy_Profile.jpg/revision/latest/scale-to-width-down/211?cb=20240328145852",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Etta_Candy",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "arthur_curry_momoa": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/e/e1/Aquaman%26theLostKingdom_-_textless_German_Poster.jpg/revision/latest/scale-to-width-down/210?cb=20231124005303",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Aquaman",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "victor_stone_fisher": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/5/52/Cyborg-Promo-JL.jpg/revision/latest/scale-to-width-down/227?cb=20210425231915",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Cyborg",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ },
+ "steppenwolf_hinds": {
+  "image_url": "https://static.wikia.nocookie.net/dccu/images/f/f7/Steppenwolf_Profile.jpg/revision/latest/scale-to-width-down/240?cb=20231018023643",
+  "page_url": "https://dcextendeduniverse.fandom.com/wiki/Steppenwolf",
+  "wiki": "dcextendeduniverse",
+  "note": null
+ }
+}

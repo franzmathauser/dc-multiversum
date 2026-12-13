@@ -1,0 +1,322 @@
+{
+  "suicide_squad_2016": {
+    "tmdb_id": "movie/297761",
+    "poster_url": "https://image.tmdb.org/t/p/w500/776JexgbbcjJkWRvZMLrJcQzeiZ.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "flash_s3": {
+    "tmdb_id": "tv/60735",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7P1JffFJ7j7xv14dRKqwYK7OcBh.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 3 poster"
+  },
+  "supergirl_s2": {
+    "tmdb_id": "tv/62688",
+    "poster_url": "https://image.tmdb.org/t/p/w500/uifXB5A93SM0N1hqveWWHXw8yVR.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 2 poster"
+  },
+  "legends_s2": {
+    "tmdb_id": "tv/62643",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ctflPgoKjMGcgER83LZoWURxxPI.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 2 poster"
+  },
+  "wonder_woman_2017": {
+    "tmdb_id": "movie/297762",
+    "poster_url": "https://image.tmdb.org/t/p/w500/c67v9Zbz6IPhoXuqJUPfFv6Q2tY.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "supergirl_s3": {
+    "tmdb_id": "tv/62688",
+    "poster_url": "https://image.tmdb.org/t/p/w500/vVWCaYvNSiSV5YZ8qVQSu8igQHd.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 3 poster"
+  },
+  "flash_s4": {
+    "tmdb_id": "tv/60735",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5ud9oO6BQGmeCceg6GBcj0Pt3EL.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 4 poster"
+  },
+  "legends_s3": {
+    "tmdb_id": "tv/62643",
+    "poster_url": "https://image.tmdb.org/t/p/w500/a5fiy9J9AniKhwBRa2fxwQNiXBJ.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 3 poster"
+  },
+  "justice_league_2017": {
+    "tmdb_id": "movie/141052",
+    "poster_url": "https://image.tmdb.org/t/p/w500/k7Jt6Y9tzK3kXdd8xY32wp7WTcl.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "FSK of the 2017 theatrical cut (fsk.de lists it as \"The Justice League\")"
+  },
+  "black_lightning_s1": {
+    "tmdb_id": "tv/71663",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3ajDguFdaFHDGtfae0eSwLCtIq9.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 1 poster"
+  },
+  "flash_s5": {
+    "tmdb_id": "tv/60735",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iS5ba8KShAqiLaOkf21ds0rUoTK.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 5 poster"
+  },
+  "supergirl_s4": {
+    "tmdb_id": "tv/62688",
+    "poster_url": "https://image.tmdb.org/t/p/w500/iZYwxbeDugR5rZ5ScmQdFIyzZmp.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 4 poster"
+  },
+  "aquaman_2018": {
+    "tmdb_id": "movie/297802",
+    "poster_url": "https://image.tmdb.org/t/p/w500/foOczPFOrVtjOSNUOjhUI5vNBAq.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "shazam_2019": {
+    "tmdb_id": "movie/287947",
+    "poster_url": "https://image.tmdb.org/t/p/w500/tCAM08vM6DDSMImdf6ECitEhV0u.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "joker_2019": {
+    "tmdb_id": "movie/475557",
+    "poster_url": "https://image.tmdb.org/t/p/w500/t3ZtGpIqoQgMY5hMHSLJSD8aguU.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "supergirl_s5": {
+    "tmdb_id": "tv/62688",
+    "poster_url": "https://image.tmdb.org/t/p/w500/uCuBhJuMUmgGM4iGTmFhDHQ1I3c.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 5 poster"
+  },
+  "flash_s6": {
+    "tmdb_id": "tv/60735",
+    "poster_url": "https://image.tmdb.org/t/p/w500/m9a7S6yu0bAFMvfvrQcfeQ5v5fA.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 6 poster"
+  },
+  "birds_of_prey_2020": {
+    "tmdb_id": "movie/495764",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wL3LTdEpggDlyalpT7T2Mfh9i3Y.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "wonder_woman_1984": {
+    "tmdb_id": "movie/464052",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fSkiWLmSZJS5NBJBjztcMvfWNvS.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "flash_s7": {
+    "tmdb_id": "tv/60735",
+    "poster_url": "https://image.tmdb.org/t/p/w500/d9QEneZdyMhGdbUP4O7SDhqPpJj.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 7 poster"
+  },
+  "arrow_s5": {
+    "tmdb_id": "tv/1412",
+    "poster_url": "https://image.tmdb.org/t/p/w500/uzGRZtaDTh0nKruS0raXVZnGQAj.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German season poster on TMDB; season 5 poster"
+  },
+  "arrow_s6": {
+    "tmdb_id": "tv/1412",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wVWsK34umDltQPaYsfhW1mZhkN0.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German season poster on TMDB; season 6 poster"
+  },
+  "arrow_s7": {
+    "tmdb_id": "tv/1412",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ggkzHq0CBRcCwY5NL2MLaUzGXGW.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German season poster on TMDB; season 7 poster; FSK disputed: fsk.de has 193067/V (2019) = 12 and a later entry 293822 = 16; higher/newer used"
+  },
+  "arrow_s8": {
+    "tmdb_id": "tv/1412",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gKG5QGz5Ngf8fgWpBsWtlg5L2SF.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German season poster on TMDB; season 8 poster"
+  },
+  "black_lightning_s2": {
+    "tmdb_id": "tv/71663",
+    "poster_url": "https://image.tmdb.org/t/p/w500/7R3jEEfRV2a3ElvMzrY4DnYJS8I.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German season poster on TMDB; season 2 poster"
+  },
+  "black_lightning_s3": {
+    "tmdb_id": "tv/71663",
+    "poster_url": "https://image.tmdb.org/t/p/w500/90QFKG1QK7szgMIB2SxFADY1pvy.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German season poster on TMDB; season 3 poster; FSK unknown: no season-3 entry on fsk.de, none on de.wikipedia"
+  },
+  "black_lightning_s4": {
+    "tmdb_id": "tv/71663",
+    "poster_url": "https://image.tmdb.org/t/p/w500/h1xbvvO6oqchfLe6xh0yLNnQxeM.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German season poster on TMDB; season 4 poster; FSK unknown: no season-4 entry on fsk.de, none on de.wikipedia"
+  },
+  "titans_s1": {
+    "tmdb_id": "tv/75450",
+    "poster_url": "https://image.tmdb.org/t/p/w500/oCK6fykCZUQjTJG4IDhfWCxcXqG.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German season poster on TMDB; season 1 poster"
+  },
+  "titans_s2": {
+    "tmdb_id": "tv/75450",
+    "poster_url": "https://image.tmdb.org/t/p/w500/amUmjoFt4dBsk2kIzGegG6guTNj.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German season poster on TMDB; season 2 poster"
+  },
+  "legends_s4": {
+    "tmdb_id": "tv/62643",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9fbzQvft6ZZuP7awGNxCfjsq3Bd.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 4 poster; fsk.de lists episode ratings 12-16 for this season; highest (box) rating used"
+  },
+  "legends_s5": {
+    "tmdb_id": "tv/62643",
+    "poster_url": "https://image.tmdb.org/t/p/w500/pcF0nzGgo1dDsQ5pYeswWauiITz.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 5 poster; fsk.de lists episode ratings 6-16 for this season; highest (box) rating used"
+  },
+  "doom_patrol_s1": {
+    "tmdb_id": "tv/79501",
+    "poster_url": "https://image.tmdb.org/t/p/w500/s5ObKCXVzlsAe9AXqcfczNcXSYe.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German season poster on TMDB; season 1 poster; fsk.de lists episode ratings 12-16 for this season; highest (box) rating used"
+  },
+  "doom_patrol_s2": {
+    "tmdb_id": "tv/79501",
+    "poster_url": "https://image.tmdb.org/t/p/w500/jAE8EBxIW2JFuDHK4NotdjulGm9.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German season poster on TMDB; season 2 poster"
+  },
+  "batwoman_s1": {
+    "tmdb_id": "tv/89247",
+    "poster_url": "https://image.tmdb.org/t/p/w500/reY4gJiMSNoL2THKJcPJk1E2KTq.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German season poster on TMDB; season 1 poster; fsk.de lists episode ratings 12-16 for this season; highest (box) rating used"
+  },
+  "batwoman_s2": {
+    "tmdb_id": "tv/89247",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5qazdW8H20AlGpF1opHvGgKFPGD.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German season poster on TMDB; season 2 poster"
+  },
+  "stargirl_s1": {
+    "tmdb_id": "tv/80986",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nPXo3mGt51wDeZt5YbT3evMqDiH.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "no German season poster on TMDB; season 1 poster"
+  },
+  "krypton": {
+    "tmdb_id": "tv/71340",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kMMWb4zIZKBnO3lOpVBXCL1BeNI.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "series poster; no German poster on TMDB; FSK from season 1 only (episodes 12-16, highest used); no fsk.de entry found for season 2"
+  },
+  "swamp_thing_2019": {
+    "tmdb_id": "tv/79240",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dD3HcMczLC9wNvfNzx4pZVyl6q8.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "series poster; no German poster on TMDB"
+  },
+  "pennyworth": {
+    "tmdb_id": "tv/79588",
+    "poster_url": "https://image.tmdb.org/t/p/w500/mEHMfWe7pCWMelEkdrtRvVULopT.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "series poster; no German poster on TMDB; FSK 16 for seasons 1 and 2 on fsk.de, no entry found for season 3"
+  },
+  "watchmen_2019": {
+    "tmdb_id": "tv/79788",
+    "poster_url": "https://image.tmdb.org/t/p/w500/m8rWq3j73ZGhDuSCZWMMoE9ePH1.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "series poster; no German poster on TMDB; fsk.de lists episode ratings 12-16 for this season; highest (box) rating used"
+  }
+}

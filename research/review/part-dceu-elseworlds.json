@@ -1,0 +1,68 @@
+{
+  "part": "dceu-elseworlds",
+  "corrections": [
+    {
+      "file": "dc-multiverse.json",
+      "op": "fix_relation",
+      "target": "r060",
+      "patch": {"mechanism": "cameo", "spoiler": true},
+      "reason": "Die Beschreibung verrät den Superman-Auftritt am Ende von Shazam! (Twist-Cameo), spoiler steht aber auf false. Die gefilterte Ansicht (relations.filter(!spoiler)) zeigt den Twist also an. Die eigentliche Verbindung ist der Cameo, nicht ein Dialog.",
+      "confidence": "high",
+      "source": null
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "fix_relation",
+      "target": "r130",
+      "patch": {"strength": "helpful"},
+      "reason": "Laut DATENMODELL heißt essential 'vorher schauen!'. The Flash (2023) ist ohne Batman Returns voll verständlich; Keatons Batman wird im Film neu eingeführt. Die anderen Chronobowl- und Multiversum-Kanten zu flash_2023 sind ebenfalls helpful.",
+      "confidence": "medium",
+      "source": null
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_relation",
+      "target": "suicide_squad_2016->zack_snyders_justice_league",
+      "patch": {"type": "reference", "from": "suicide_squad_2016", "to": "zack_snyders_justice_league", "from_universe": null, "to_universe": null, "mechanism": "cameo", "strength": "helpful", "spoiler": true, "characters": ["Joker (Jared Leto)"], "description": "Leto-Joker trifft Batman im Epilog (Knightmare)", "certainty": "confirmed"},
+      "reason": "Jared Letos Joker hat in ZSJL einen Cameo (joker_leto steht für zack_snyders_justice_league schon in characters.json), aber keine Kante führt aus Suicide Squad (2016), seinem einzigen früheren Auftritt, dorthin.",
+      "confidence": "high",
+      "source": "https://en.wikipedia.org/wiki/Zack_Snyder%27s_Justice_League"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_relation",
+      "target": "wonder_woman_2017->zack_snyders_justice_league",
+      "patch": {"type": "continuation", "from": "wonder_woman_2017", "to": "zack_snyders_justice_league", "from_universe": null, "to_universe": null, "mechanism": "plot", "strength": "helpful", "spoiler": false, "characters": ["Diana Prince"], "description": "Diana schließt sich dem Team an", "certainty": "confirmed"},
+      "reason": "Die Kinofassung hat die Kante r048 (wonder_woman_2017 -> justice_league_2017), die alternative Snyder-Fassung nicht. Wer der Empfehlung 'eine von beiden reicht' folgt und nur ZSJL schaut, verliert die Wonder-Woman-Verbindung.",
+      "confidence": "medium",
+      "source": null
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_appearance",
+      "target": "the_suicide_squad",
+      "patch": {"universe": "dcu", "role": "secondary", "certainty": "disputed"},
+      "reason": "Passt sonst nicht zu den eigenen Daten: Die Notiz zum Universum dceu sagt 'Peacemaker S1 und Teile von The Suicide Squad gelten laut James Gunn weitgehend als DCU-Kanon', und r141 verbindet the_suicide_squad mit creature_commandos_s1 (Rick Flag Sr. trauert um seinen Sohn). peacemaker_s1 hat bereits eine dcu-Erscheinung als secondary.",
+      "confidence": "medium",
+      "source": null
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "zack_snyders_justice_league",
+      "patch": {"character": "nuidis_vulko_dafoe", "title": "zack_snyders_justice_league", "role": "cameo", "certainty": "confirmed"},
+      "reason": "Willem Dafoes Vulko-Szenen (mit Mera in Atlantis) wurden für die Kinofassung geschnitten und in ZSJL wiederhergestellt. Er fehlt in der ZSJL-Besetzung.",
+      "confidence": "high",
+      "source": "https://en.wikipedia.org/wiki/Zack_Snyder%27s_Justice_League"
+    },
+    {
+      "file": "characters",
+      "op": "fix_character",
+      "target": "gilda_dent_johansson",
+      "patch": {"name": "Gilda Dent", "note": "Besetzung von Scarlett Johansson von Matt Reeves bestätigt; Rollenname offiziell nicht genannt, 'Gilda Dent' nur berichtet (Stand 2026)"},
+      "reason": "Reeves hat Johanssons Besetzung bestätigt, ihre Rolle aber nicht benannt. 'Gilda Dent' ist Presse-Spekulation, keine bestätigte Rolle. Das Rollen-Label sollte als unbestätigt gekennzeichnet sein.",
+      "confidence": "medium",
+      "source": "https://www.cinemablend.com/movies/im-not-convinced-the-batman-part-ii-sebastian-stan-and-scarlett-johansson-are-playing-who-we-think"
+    }
+  ]
+}

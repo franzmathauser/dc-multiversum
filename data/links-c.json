@@ -1,0 +1,326 @@
+{
+  "superman_lois_s1": {
+    "imdb_id": "tt11192306",
+    "imdb_url": "https://www.imdb.com/title/tt11192306/",
+    "trailer_url": "https://www.youtube.com/watch?v=SJPJPUpNvDw",
+    "trailer_lang": "en",
+    "trailer_channel": "DC",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 1; no German trailer found; official English trailer"
+  },
+  "zack_snyders_justice_league": {
+    "imdb_id": "tt12361974",
+    "imdb_url": "https://www.imdb.com/title/tt12361974/",
+    "trailer_url": "https://www.youtube.com/watch?v=s16fTocI2MU",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "supergirl_s6": {
+    "imdb_id": "tt4016454",
+    "imdb_url": "https://www.imdb.com/title/tt4016454/",
+    "trailer_url": "https://www.youtube.com/watch?v=-wZEzFZdVNI",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 6; no German trailer found; English trailer 'The Final Season' (press-channel upload of official trailer)"
+  },
+  "legends_s6": {
+    "imdb_id": "tt4532368",
+    "imdb_url": "https://www.imdb.com/title/tt4532368/",
+    "trailer_url": "https://www.youtube.com/watch?v=GiEeOvLNFoE",
+    "trailer_lang": "en",
+    "trailer_channel": "DC",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 6; no German trailer found; official English trailer (SDCC 2021)"
+  },
+  "the_suicide_squad": {
+    "imdb_id": "tt6334354",
+    "imdb_url": "https://www.imdb.com/title/tt6334354/",
+    "trailer_url": "https://www.youtube.com/watch?v=HA5A8KG0_ZM",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck",
+    "verified": true,
+    "note": "no official-channel German upload found; third-party German trailer upload (KinoCheck)"
+  },
+  "stargirl_s2": {
+    "imdb_id": "tt8722888",
+    "imdb_url": "https://www.imdb.com/title/tt8722888/",
+    "trailer_url": "https://www.youtube.com/watch?v=EkXTVjJUfgQ",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 2; no German trailer found; English trailer 'Balance' (press-channel upload of official trailer)"
+  },
+  "titans_s3": {
+    "imdb_id": "tt1043813",
+    "imdb_url": "https://www.imdb.com/title/tt1043813/",
+    "trailer_url": "https://www.youtube.com/watch?v=8nAtYaKkFzk",
+    "trailer_lang": "en",
+    "trailer_channel": "DC",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 3; official English trailer; a German-titled upload exists only on an unidentified channel ('Serien', https://www.youtube.com/watch?v=gCAFH357O2w), not used"
+  },
+  "doom_patrol_s3": {
+    "imdb_id": "tt8416494",
+    "imdb_url": "https://www.imdb.com/title/tt8416494/",
+    "trailer_url": "https://www.youtube.com/watch?v=vZBvahTZAVg",
+    "trailer_lang": "en",
+    "trailer_channel": "IGN",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 3; no German trailer found; English teaser trailer (press-channel upload of official teaser)"
+  },
+  "batwoman_s3": {
+    "imdb_id": "tt8712204",
+    "imdb_url": "https://www.imdb.com/title/tt8712204/",
+    "trailer_url": "https://www.youtube.com/watch?v=qFLHJ-5afvM",
+    "trailer_lang": "en",
+    "trailer_channel": "Warner Bros. TV",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 3; no German trailer found; official English trailer"
+  },
+  "legends_s7": {
+    "imdb_id": "tt4532368",
+    "imdb_url": "https://www.imdb.com/title/tt4532368/",
+    "trailer_url": "https://www.youtube.com/watch?v=WPbZj8IwqkI",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 7; no German trailer found; English trailer 'New Year, New Legends' (press-channel upload of official trailer)"
+  },
+  "flash_s8": {
+    "imdb_id": "tt3107288",
+    "imdb_url": "https://www.imdb.com/title/tt3107288/",
+    "trailer_url": "https://www.youtube.com/watch?v=iF74LB_E3Y4",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 8; no German trailer found; English trailer 'Journey' (press-channel upload of official trailer)"
+  },
+  "naomi": {
+    "imdb_id": "tt13624900",
+    "imdb_url": "https://www.imdb.com/title/tt13624900/",
+    "trailer_url": "https://www.youtube.com/watch?v=boneRTgdorM",
+    "trailer_lang": "en",
+    "trailer_channel": "DC",
+    "verified": true,
+    "note": "IMDb: series page; no German trailer found; official English teaser trailer"
+  },
+  "superman_lois_s2": {
+    "imdb_id": "tt11192306",
+    "imdb_url": "https://www.imdb.com/title/tt11192306/",
+    "trailer_url": "https://www.youtube.com/watch?v=b1DQSnbT3WU",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 2; no German trailer found; English season trailer 'Allegiance' (press-channel upload of official trailer)"
+  },
+  "peacemaker_s1": {
+    "imdb_id": "tt13146488",
+    "imdb_url": "https://www.imdb.com/title/tt13146488/",
+    "trailer_url": "https://www.youtube.com/watch?v=TMkHb7F9r8U",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck Archiv",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 1; no official-channel German upload found; third-party German trailer upload (KinoCheck Archiv)"
+  },
+  "the_batman_2022": {
+    "imdb_id": "tt1877830",
+    "imdb_url": "https://www.imdb.com/title/tt1877830/",
+    "trailer_url": "https://www.youtube.com/watch?v=jGRnbHmrP7M",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "Offizieller Trailer #2"
+  },
+  "stargirl_s3": {
+    "imdb_id": "tt8722888",
+    "imdb_url": "https://www.imdb.com/title/tt8722888/",
+    "trailer_url": "https://www.youtube.com/watch?v=crjn4rRGdlM",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 3; no German trailer found; English trailer 'Unstoppable' (press-channel upload of official trailer)"
+  },
+  "black_adam": {
+    "imdb_id": "tt6443346",
+    "imdb_url": "https://www.imdb.com/title/tt6443346/",
+    "trailer_url": "https://www.youtube.com/watch?v=zR-FbA-tuyE",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck",
+    "verified": true,
+    "note": "no official-channel German upload found; third-party German trailer upload (KinoCheck)"
+  },
+  "titans_s4": {
+    "imdb_id": "tt1043813",
+    "imdb_url": "https://www.imdb.com/title/tt1043813/",
+    "trailer_url": "https://www.youtube.com/watch?v=zh2hkv3wL1k",
+    "trailer_lang": "en",
+    "trailer_channel": "HBO Max",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 4; no German trailer found; official English teaser"
+  },
+  "doom_patrol_s4": {
+    "imdb_id": "tt8416494",
+    "imdb_url": "https://www.imdb.com/title/tt8416494/",
+    "trailer_url": "https://www.youtube.com/watch?v=e6HQv4Ls2bo",
+    "trailer_lang": "en",
+    "trailer_channel": "IGN",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 4; no German trailer found; English trailer (press-channel upload of official trailer)"
+  },
+  "flash_s9": {
+    "imdb_id": "tt3107288",
+    "imdb_url": "https://www.imdb.com/title/tt3107288/",
+    "trailer_url": "https://www.youtube.com/watch?v=2mW6nJ_e0P4",
+    "trailer_lang": "en",
+    "trailer_channel": "TV Promos",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 9; no German trailer found; no official-channel upload found; third-party upload of the CW final-season trailer (many search hits for S9 are fan-made concepts)"
+  },
+  "superman_lois_s3": {
+    "imdb_id": "tt11192306",
+    "imdb_url": "https://www.imdb.com/title/tt11192306/",
+    "trailer_url": "https://www.youtube.com/watch?v=_HhNCXxBZyw",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 3; no German trailer found; English season trailer (press-channel upload of official trailer)"
+  },
+  "shazam_fury_of_the_gods": {
+    "imdb_id": "tt10151854",
+    "imdb_url": "https://www.imdb.com/title/tt10151854/",
+    "trailer_url": "https://www.youtube.com/watch?v=E0iMOzU-z2g",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck",
+    "verified": true,
+    "note": "no official-channel German upload found; third-party German trailer upload (KinoCheck)"
+  },
+  "flash_2023": {
+    "imdb_id": "tt0439572",
+    "imdb_url": "https://www.imdb.com/title/tt0439572/",
+    "trailer_url": "https://www.youtube.com/watch?v=8d8D7SrE6SY",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck Action",
+    "verified": true,
+    "note": "Trailer 3; no official-channel German upload found; third-party German trailer upload (KinoCheck)"
+  },
+  "blue_beetle": {
+    "imdb_id": "tt9362930",
+    "imdb_url": "https://www.imdb.com/title/tt9362930/",
+    "trailer_url": "https://www.youtube.com/watch?v=6v8hTJjYLdY",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "Trailer #2"
+  },
+  "aquaman_lost_kingdom": {
+    "imdb_id": "tt9663764",
+    "imdb_url": "https://www.imdb.com/title/tt9663764/",
+    "trailer_url": "https://www.youtube.com/watch?v=icD3FaK8Pbo",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "Trailer #2"
+  },
+  "the_penguin": {
+    "imdb_id": "tt15435876",
+    "imdb_url": "https://www.imdb.com/title/tt15435876/",
+    "trailer_url": "https://www.youtube.com/watch?v=pNSJG1EEEIo",
+    "trailer_lang": "de",
+    "trailer_channel": "Sky Deutschland",
+    "verified": true,
+    "note": "IMDb: series page; German distributor Sky/WOW; 'Offizieller Trailer' (German-titled official upload, dub vs. subtitles not checked)"
+  },
+  "joker_folie_a_deux": {
+    "imdb_id": "tt11315808",
+    "imdb_url": "https://www.imdb.com/title/tt11315808/",
+    "trailer_url": "https://www.youtube.com/watch?v=_4FtwFaGR88",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "superman_lois_s4": {
+    "imdb_id": "tt11192306",
+    "imdb_url": "https://www.imdb.com/title/tt11192306/",
+    "trailer_url": "https://www.youtube.com/watch?v=JkQNzCL9yVU",
+    "trailer_lang": "en",
+    "trailer_channel": "The CW Network",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 4; no German trailer found; official English Comic-Con teaser 'Enjoy The Moment'"
+  },
+  "creature_commandos_s1": {
+    "imdb_id": "tt26545355",
+    "imdb_url": "https://www.imdb.com/title/tt26545355/",
+    "trailer_url": "https://www.youtube.com/watch?v=VdahDEpqPA8",
+    "trailer_lang": "en",
+    "trailer_channel": "HBO Max",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 1; no German trailer found; official English trailer"
+  },
+  "superman_2025": {
+    "imdb_id": "tt5950044",
+    "imdb_url": "https://www.imdb.com/title/tt5950044/",
+    "trailer_url": "https://www.youtube.com/watch?v=68WheVsODCk",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "Official Teaser Trailer"
+  },
+  "peacemaker_s2": {
+    "imdb_id": "tt13146488",
+    "imdb_url": "https://www.imdb.com/title/tt13146488/",
+    "trailer_url": "https://www.youtube.com/watch?v=Co-f2F4P_UE",
+    "trailer_lang": "en",
+    "trailer_channel": "HBO Max",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 2; no German trailer found; official English trailer"
+  },
+  "supergirl_2026": {
+    "imdb_id": "tt8814476",
+    "imdb_url": "https://www.imdb.com/title/tt8814476/",
+    "trailer_url": "https://www.youtube.com/watch?v=toDKuGAcVaU",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "lanterns_s1": {
+    "imdb_id": "tt26545992",
+    "imdb_url": "https://www.imdb.com/title/tt26545992/",
+    "trailer_url": "https://www.youtube.com/watch?v=IbltXCjdRSM",
+    "trailer_lang": "de",
+    "trailer_channel": "HBO Max Deutschland",
+    "verified": true,
+    "note": "IMDb: series page; Staffel 1; 'Offizieller Trailer' (German-titled official upload, dub vs. subtitles not checked)"
+  },
+  "clayface": {
+    "imdb_id": "tt34890576",
+    "imdb_url": "https://www.imdb.com/title/tt34890576/",
+    "trailer_url": "https://www.youtube.com/watch?v=XBsuNTt98Vk",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "man_of_tomorrow": {
+    "imdb_id": "tt37833661",
+    "imdb_url": "https://www.imdb.com/title/tt37833661/",
+    "trailer_url": null,
+    "trailer_lang": null,
+    "trailer_channel": null,
+    "verified": false,
+    "note": "no trailer released as of 2026-12-13 (film due 2027)"
+  },
+  "the_batman_part_ii": {
+    "imdb_id": "tt19850008",
+    "imdb_url": "https://www.imdb.com/title/tt19850008/",
+    "trailer_url": null,
+    "trailer_lang": null,
+    "trailer_channel": null,
+    "verified": false,
+    "note": "no YouTube trailer as of 2026-12-13; only a short 'Camera Test' teaser posted by Matt Reeves via Vimeo/X (July 2026)"
+  }
+}

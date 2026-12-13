@@ -1,0 +1,104 @@
+{
+  "part": "dcu-serien",
+  "corrections": [
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_relation",
+      "target": "superman_2025->man_of_tomorrow",
+      "patch": {"id": "NEW (next free after r150)", "type": "continuation", "from": "superman_2025", "to": "man_of_tomorrow", "from_universe": "dcu", "to_universe": "dcu", "mechanism": "plot", "strength": "essential", "spoiler": false, "characters": ["Superman", "Lex Luthor", "Lois Lane", "Jimmy Olsen"], "description": "Direkte Fortsetzung von Superman (2025); Superman und Luthor müssen sich gegen eine größere Bedrohung verbünden", "certainty": "announced"},
+      "reason": "Man of Tomorrow is the direct Superman sequel (same director, same cast) but has no relation from superman_2025; only Peacemaker S2 and Lanterns S1 link to it.",
+      "confidence": "high",
+      "source": "https://www.thewrap.com/creative-content/movies/lars-eidinger-to-star-as-brainiac-in-james-gunns-man-of-tomorrow/"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "fix_relation",
+      "target": "r148",
+      "patch": {"characters": ["John Stewart", "Guy Gardner"], "description": "John Stewart (Aaron Pierre) und Guy Gardner sollen in Man of Tomorrow auftreten", "spoiler": false},
+      "reason": "Hal Jordan is killed in Lanterns episode 1 and is still dead at the end of season 1; no Man of Tomorrow appearance is announced for him. Pierre's John Stewart is reported for Man of Tomorrow, and Fillion's Guy Gardner is in its cast (characters.json already lists guy_gardner_fillion in man_of_tomorrow).",
+      "confidence": "high",
+      "source": "https://www.inverse.com/entertainment/lanterns-episode-1-ending-explained-hal-jordan-dead"
+    },
+    {
+      "file": "characters",
+      "op": "fix_character",
+      "target": "guy_gardner_fillion@lanterns_s1",
+      "patch": {"character": "guy_gardner_fillion", "title": "lanterns_s1", "role": "supporting", "certainty": "confirmed"},
+      "reason": "Lanterns S1 has aired; certainty 'announced' is stale. Guy Gardner appears in episode 6 ('Bad Optics') and in the finale (episode 8).",
+      "confidence": "high",
+      "source": "https://www.tvline.com/2263270/lanterns-season-1-episode-6-guy-gardner-nathan-fillion/"
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "christopher_smith_cena@superman_2025",
+      "patch": {"character": "christopher_smith_cena", "title": "superman_2025", "role": "cameo", "certainty": "confirmed", "note": "Kurzer TV-Auftritt, in dem Peacemaker über Superman herzieht"},
+      "reason": "John Cena's Peacemaker has a confirmed TV-screen cameo in Superman (2025). It is missing from the character appearances.",
+      "confidence": "high",
+      "source": "https://www.cinemablend.com/superheroes/john-cena-explains-story-behind-last-minute-superman-cameo"
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "judomaster_le@peacemaker_s1",
+      "patch": {"character": "judomaster_le", "title": "peacemaker_s1", "role": "supporting", "certainty": "confirmed"},
+      "reason": "Judomaster (Nhut Le) debuts in Peacemaker season 1, where he is a recurring antagonist from episode 3 on. Only his S2 appearance is listed, although his home_universe 'dceu' already assumes S1.",
+      "confidence": "high",
+      "source": null
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "fix_relation",
+      "target": "r147",
+      "patch": {"certainty": "announced", "description": "Finale: Flag Sr. verbündet sich mit Luthor; laut James Gunn Teil der Geschichte, die u. a. in Man of Tomorrow weitergeht"},
+      "reason": "'unconfirmed' plus 'critics see' is too weak. Gunn himself said on Threads that the Rick/Lex partnership and Salvation are part of the future, including Man of Tomorrow.",
+      "confidence": "medium",
+      "source": "https://www.gamesradar.com/entertainment/dc-tv-shows/how-does-the-peacemaker-season-2-finale-set-up-james-gunns-upcoming-superman-sequel-man-of-tomorrow/"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_relation",
+      "target": "peacemaker_s1->superman_2025",
+      "patch": {"id": "NEW (next free after r150)", "type": "reference", "from": "peacemaker_s1", "to": "superman_2025", "from_universe": "dceu", "to_universe": "dcu", "mechanism": "cameo", "strength": "helpful", "spoiler": true, "characters": ["Peacemaker"], "description": "Peacemaker taucht in Superman kurz im Fernsehen auf", "certainty": "confirmed"},
+      "reason": "This crossover cameo is the first in-film link between the Peacemaker series and the DCU film, and it is missing.",
+      "confidence": "medium",
+      "source": "https://www.cinemablend.com/superheroes/john-cena-explains-story-behind-last-minute-superman-cameo"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_relation",
+      "target": "superman_2025->lanterns_s1",
+      "patch": {"id": "NEW (next free after r150)", "type": "reference", "from": "superman_2025", "to": "lanterns_s1", "from_universe": "dcu", "to_universe": "dcu", "mechanism": "cameo", "strength": "helpful", "spoiler": false, "characters": ["Guy Gardner"], "description": "Guy Gardner aus Supermans Justice Gang taucht in Lanterns auf", "certainty": "confirmed"},
+      "reason": "Lanterns has no incoming relation, although Fillion's Guy Gardner from Superman appears in episodes 6 and 8.",
+      "confidence": "medium",
+      "source": "https://www.tvline.com/2263270/lanterns-season-1-episode-6-guy-gardner-nathan-fillion/"
+    },
+    {
+      "file": "characters",
+      "op": "fix_character",
+      "target": "maxwell_lord_gunn@superman_2025",
+      "patch": {"character": "maxwell_lord_gunn", "title": "superman_2025", "role": "cameo", "certainty": "confirmed"},
+      "reason": "In Superman, Maxwell Lord appears only briefly on a TV screen near the end, so his role is a cameo, not supporting. His real introduction is Peacemaker S2.",
+      "confidence": "medium",
+      "source": "https://www.slashfilm.com/1909034/james-gunn-superman-movie-cameos-explained"
+    },
+    {
+      "file": "characters",
+      "op": "fix_character",
+      "target": "clark_kent_corenswet@supergirl_2026",
+      "patch": {"character": "clark_kent_corenswet", "title": "supergirl_2026", "role": "supporting", "certainty": "confirmed"},
+      "reason": "Director Gillespie and post-release coverage say Superman has several scenes in Supergirl, including flashbacks to Kara's arrival on Earth, which is more than a cameo. The same fix applies to the 'Kurzauftritt' wording in the supergirl_2026 note and in r146.",
+      "confidence": "medium",
+      "source": "https://tribune.com.pk/story/2615083/david-corenswets-superman-plays-bigger-role-in-supergirl-than-fans-expected"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "fix_title",
+      "target": "supergirl_2026",
+      "patch": {"note": "Mit Milly Alcock; Superman (Corenswet) hat mehrere Szenen (u. a. Rückblenden), Lobo (Jason Momoa) eine Nebenrolle. Keine Abspannszene."},
+      "reason": "The note calls Superman's appearance a 'Kurzauftritt', which understates it (see the fix above). The film also has no mid- or post-credits scene, which is useful information for the watch order.",
+      "confidence": "medium",
+      "source": "https://www.gamesradar.com/entertainment/dc-movies/supergirl-post-credits-scenes-explained-dc/"
+    }
+  ]
+}

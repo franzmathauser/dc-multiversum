@@ -1,0 +1,362 @@
+{
+  "batman_1966_series": {
+    "imdb_id": "tt0059968",
+    "imdb_url": "https://www.imdb.com/title/tt0059968/",
+    "trailer_url": null,
+    "trailer_lang": null,
+    "trailer_channel": null,
+    "verified": false,
+    "note": "IMDb: series page; no trailer exists for the 1966 series; third-party upload of the original opening sequence: https://www.youtube.com/watch?v=GL7A-vLD9l4"
+  },
+  "batman_1966": {
+    "imdb_id": "tt0060153",
+    "imdb_url": "https://www.imdb.com/title/tt0060153/",
+    "trailer_url": "https://www.youtube.com/watch?v=nh1VNWlluy8",
+    "trailer_lang": "de",
+    "trailer_channel": "VHS Trailer Park",
+    "verified": true,
+    "note": "no official German upload found; third-party upload of the German cinema trailer"
+  },
+  "superman_1978": {
+    "imdb_id": "tt0078346",
+    "imdb_url": "https://www.imdb.com/title/tt0078346/",
+    "trailer_url": "https://www.youtube.com/watch?v=TMrEhnA1Kl0",
+    "trailer_lang": "de",
+    "trailer_channel": "MovieTrailerPlanet",
+    "verified": true,
+    "note": "no official German upload found; third-party upload of the German trailer"
+  },
+  "superman_ii": {
+    "imdb_id": "tt0081573",
+    "imdb_url": "https://www.imdb.com/title/tt0081573/",
+    "trailer_url": "https://www.youtube.com/watch?v=Wx4olayufgc",
+    "trailer_lang": "de",
+    "trailer_channel": "Hypenswert™",
+    "verified": true,
+    "note": "no official German upload found; third-party upload titled as German trailer"
+  },
+  "swamp_thing_1982": {
+    "imdb_id": "tt0084745",
+    "imdb_url": "https://www.imdb.com/title/tt0084745/",
+    "trailer_url": "https://www.youtube.com/watch?v=ACRYTSXxr58",
+    "trailer_lang": "de",
+    "trailer_channel": "InsaneJericho66",
+    "verified": true,
+    "note": "no official German upload found; third-party upload of a German trailer (from an Austrian Blu-ray mediabook); official English trailer: https://www.youtube.com/watch?v=aIiZFa4xw5w (Scream Factory)"
+  },
+  "superman_iii": {
+    "imdb_id": "tt0086393",
+    "imdb_url": "https://www.imdb.com/title/tt0086393/",
+    "trailer_url": "https://www.youtube.com/watch?v=Ip7S6Or_KCk",
+    "trailer_lang": "de",
+    "trailer_channel": "MovieTrailerPlanet",
+    "verified": false,
+    "note": "no official German upload found; third-party upload with German title/description, spoken language not verified"
+  },
+  "supergirl_1984": {
+    "imdb_id": "tt0088206",
+    "imdb_url": "https://www.imdb.com/title/tt0088206/",
+    "trailer_url": "https://www.youtube.com/watch?v=adCgWhhn0g0",
+    "trailer_lang": "de",
+    "trailer_channel": "Trailer World",
+    "verified": true,
+    "note": "no official upload found; third-party upload of the German trailer"
+  },
+  "superman_iv": {
+    "imdb_id": "tt0094074",
+    "imdb_url": "https://www.imdb.com/title/tt0094074/",
+    "trailer_url": "https://www.youtube.com/watch?v=VNxY6IIGD80",
+    "trailer_lang": "en",
+    "trailer_channel": "Screen One / Essential Cinema",
+    "verified": true,
+    "note": "no German or official upload found; third-party upload of the original 1987 English trailer"
+  },
+  "return_of_swamp_thing": {
+    "imdb_id": "tt0098193",
+    "imdb_url": "https://www.imdb.com/title/tt0098193/",
+    "trailer_url": "https://www.youtube.com/watch?v=xnVrJXv4M1U",
+    "trailer_lang": "en",
+    "trailer_channel": "Screenbound Pictures",
+    "verified": true,
+    "note": "no German trailer found; English trailer from UK home-video distributor Screenbound Pictures"
+  },
+  "batman_1989": {
+    "imdb_id": "tt0096895",
+    "imdb_url": "https://www.imdb.com/title/tt0096895/",
+    "trailer_url": "https://www.youtube.com/watch?v=xUKxmS5F8IM",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "flash_1990": {
+    "imdb_id": "tt0098798",
+    "imdb_url": "https://www.imdb.com/title/tt0098798/",
+    "trailer_url": null,
+    "trailer_lang": null,
+    "trailer_channel": null,
+    "verified": false,
+    "note": "IMDb: series page; no German or official trailer found; third-party uploads only: German opening titles https://www.youtube.com/watch?v=XIIEtRb2xsk, English promo https://www.youtube.com/watch?v=WbVwE1xVp-4"
+  },
+  "batman_returns": {
+    "imdb_id": "tt0103776",
+    "imdb_url": "https://www.imdb.com/title/tt0103776/",
+    "trailer_url": "https://www.youtube.com/watch?v=kSCueVFlYqI",
+    "trailer_lang": "de",
+    "trailer_channel": "BATMAN NEWS DE",
+    "verified": true,
+    "note": "no official Warner Bros. DE upload found; third-party upload of the German cinema trailer"
+  },
+  "lois_clark": {
+    "imdb_id": "tt0106057",
+    "imdb_url": "https://www.imdb.com/title/tt0106057/",
+    "trailer_url": "https://www.youtube.com/watch?v=elPNI7yXmII",
+    "trailer_lang": "en",
+    "trailer_channel": "The Duke Mitchell Film Club",
+    "verified": true,
+    "note": "IMDb: series page; no German or official trailer found; third-party upload of the 1993 US TV promo"
+  },
+  "batman_forever": {
+    "imdb_id": "tt0112462",
+    "imdb_url": "https://www.imdb.com/title/tt0112462/",
+    "trailer_url": "https://www.youtube.com/watch?v=Edw-dioZR94",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "batman_robin": {
+    "imdb_id": "tt0118688",
+    "imdb_url": "https://www.imdb.com/title/tt0118688/",
+    "trailer_url": "https://www.youtube.com/watch?v=e03GmbudpMk",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "steel_1997": {
+    "imdb_id": "tt0120207",
+    "imdb_url": "https://www.imdb.com/title/tt0120207/",
+    "trailer_url": "https://www.youtube.com/watch?v=qP8d6W2lThM",
+    "trailer_lang": "en",
+    "trailer_channel": "Chas Blankenship",
+    "verified": true,
+    "note": "no German or official upload found; third-party upload of the US home-video trailer"
+  },
+  "smallville": {
+    "imdb_id": "tt0279600",
+    "imdb_url": "https://www.imdb.com/title/tt0279600/",
+    "trailer_url": "https://www.youtube.com/watch?v=Gt4J4Ba7Pmc",
+    "trailer_lang": "de",
+    "trailer_channel": "TSNeo21",
+    "verified": true,
+    "note": "IMDb: series page; no official German upload found; third-party upload of the RTL II season 1 promo"
+  },
+  "birds_of_prey_2002": {
+    "imdb_id": "tt0312098",
+    "imdb_url": "https://www.imdb.com/title/tt0312098/",
+    "trailer_url": "https://www.youtube.com/watch?v=-BasZA0iXog",
+    "trailer_lang": "en",
+    "trailer_channel": "90s Nostalgia",
+    "verified": true,
+    "note": "IMDb: series page; no German or official trailer found; third-party upload of the 2002 WB promo"
+  },
+  "catwoman_2004": {
+    "imdb_id": "tt0327554",
+    "imdb_url": "https://www.imdb.com/title/tt0327554/",
+    "trailer_url": "https://www.youtube.com/watch?v=hNM3JZgter4",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "constantine_2005": {
+    "imdb_id": "tt0360486",
+    "imdb_url": "https://www.imdb.com/title/tt0360486/",
+    "trailer_url": "https://www.youtube.com/watch?v=AWBRelPvko4",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "batman_begins": {
+    "imdb_id": "tt0372784",
+    "imdb_url": "https://www.imdb.com/title/tt0372784/",
+    "trailer_url": "https://www.youtube.com/watch?v=55AUfim4H8E",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "superman_returns": {
+    "imdb_id": "tt0348150",
+    "imdb_url": "https://www.imdb.com/title/tt0348150/",
+    "trailer_url": "https://www.youtube.com/watch?v=FgTHBTumwjQ",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "the_dark_knight": {
+    "imdb_id": "tt0468569",
+    "imdb_url": "https://www.imdb.com/title/tt0468569/",
+    "trailer_url": "https://www.youtube.com/watch?v=8vvYFwO0VQQ",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck Heimkino",
+    "verified": true,
+    "note": "no official-channel German upload found; third-party German trailer upload (KinoCheck)"
+  },
+  "watchmen_2009": {
+    "imdb_id": "tt0409459",
+    "imdb_url": "https://www.imdb.com/title/tt0409459/",
+    "trailer_url": "https://www.youtube.com/watch?v=GB6vCIqrl3E",
+    "trailer_lang": "de",
+    "trailer_channel": "MovieC",
+    "verified": true,
+    "note": "no official Warner Bros. DE upload found; third-party upload of the German trailer"
+  },
+  "jonah_hex": {
+    "imdb_id": "tt1075747",
+    "imdb_url": "https://www.imdb.com/title/tt1075747/",
+    "trailer_url": "https://www.youtube.com/watch?v=PGD6AThT09s",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "green_lantern_2011": {
+    "imdb_id": "tt1133985",
+    "imdb_url": "https://www.imdb.com/title/tt1133985/",
+    "trailer_url": "https://www.youtube.com/watch?v=8roodAnhuiU",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "the_dark_knight_rises": {
+    "imdb_id": "tt1345836",
+    "imdb_url": "https://www.imdb.com/title/tt1345836/",
+    "trailer_url": "https://www.youtube.com/watch?v=zqpJcle3S_8",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck",
+    "verified": true,
+    "note": "no official-channel German upload found; third-party German trailer upload (KinoCheck)"
+  },
+  "arrow_s1": {
+    "imdb_id": "tt2193021",
+    "imdb_url": "https://www.imdb.com/title/tt2193021/",
+    "trailer_url": "https://www.youtube.com/watch?v=eZgBeF0XYqU",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 1; German home-video trailer for season 1"
+  },
+  "man_of_steel": {
+    "imdb_id": "tt0770828",
+    "imdb_url": "https://www.imdb.com/title/tt0770828/",
+    "trailer_url": "https://www.youtube.com/watch?v=F3ZVuOivdBo",
+    "trailer_lang": "de",
+    "trailer_channel": "KinoCheck",
+    "verified": true,
+    "note": "no official-channel German upload found; third-party German trailer 3 upload (KinoCheck)"
+  },
+  "arrow_s2": {
+    "imdb_id": "tt2193021",
+    "imdb_url": "https://www.imdb.com/title/tt2193021/",
+    "trailer_url": "https://www.youtube.com/watch?v=DG5MQLpq9ZE",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 2"
+  },
+  "gotham": {
+    "imdb_id": "tt3749900",
+    "imdb_url": "https://www.imdb.com/title/tt3749900/",
+    "trailer_url": "https://www.youtube.com/watch?v=5zdj6CR_FJc",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page; season 1 trailer"
+  },
+  "flash_s1": {
+    "imdb_id": "tt3107288",
+    "imdb_url": "https://www.imdb.com/title/tt3107288/",
+    "trailer_url": "https://www.youtube.com/watch?v=JWhwhaq2Y8U",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 1"
+  },
+  "arrow_s3": {
+    "imdb_id": "tt2193021",
+    "imdb_url": "https://www.imdb.com/title/tt2193021/",
+    "trailer_url": "https://www.youtube.com/watch?v=la2egoFb17c",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 3"
+  },
+  "constantine_2014": {
+    "imdb_id": "tt3489184",
+    "imdb_url": "https://www.imdb.com/title/tt3489184/",
+    "trailer_url": "https://www.youtube.com/watch?v=vtbinTXw9-s",
+    "trailer_lang": "en",
+    "trailer_channel": "Series Trailer MP",
+    "verified": false,
+    "note": "IMDb: series page; no German or official-channel trailer found; third-party upload (moviepilot series channel) of the 2014 NBC series trailer, German description, English audio not verified"
+  },
+  "flash_s2": {
+    "imdb_id": "tt3107288",
+    "imdb_url": "https://www.imdb.com/title/tt3107288/",
+    "trailer_url": "https://www.youtube.com/watch?v=F8GyHqqSXPc",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 2"
+  },
+  "arrow_s4": {
+    "imdb_id": "tt2193021",
+    "imdb_url": "https://www.imdb.com/title/tt2193021/",
+    "trailer_url": "https://www.youtube.com/watch?v=husY560YYa8",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 4"
+  },
+  "supergirl_s1": {
+    "imdb_id": "tt4016454",
+    "imdb_url": "https://www.imdb.com/title/tt4016454/",
+    "trailer_url": "https://www.youtube.com/watch?v=asSX5ac5V-8",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 1"
+  },
+  "legends_s1": {
+    "imdb_id": "tt4532368",
+    "imdb_url": "https://www.imdb.com/title/tt4532368/",
+    "trailer_url": "https://www.youtube.com/watch?v=upiTWPdtp1k",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 1"
+  },
+  "lucifer": {
+    "imdb_id": "tt4052886",
+    "imdb_url": "https://www.imdb.com/title/tt4052886/",
+    "trailer_url": "https://www.youtube.com/watch?v=dB0QI6-grG8",
+    "trailer_lang": "de",
+    "trailer_channel": "Amazon Prime Video Deutschland",
+    "verified": true,
+    "note": "IMDb: series page; official German trailer for the Prime Video DE premiere of season 1 (2016)"
+  },
+  "batman_v_superman": {
+    "imdb_id": "tt2975590",
+    "imdb_url": "https://www.imdb.com/title/tt2975590/",
+    "trailer_url": "https://www.youtube.com/watch?v=_sdPVZSBSDc",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  }
+}

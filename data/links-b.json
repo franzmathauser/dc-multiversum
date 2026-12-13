@@ -1,0 +1,362 @@
+{
+  "suicide_squad_2016": {
+    "imdb_id": "tt1386697",
+    "imdb_url": "https://www.imdb.com/title/tt1386697/",
+    "trailer_url": "https://www.youtube.com/watch?v=kV4rLgNlUIQ",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "flash_s3": {
+    "imdb_id": "tt3107288",
+    "imdb_url": "https://www.imdb.com/title/tt3107288/",
+    "trailer_url": "https://www.youtube.com/watch?v=xBm1wGFeqwQ",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 3; home-video season trailer"
+  },
+  "arrow_s5": {
+    "imdb_id": "tt2193021",
+    "imdb_url": "https://www.imdb.com/title/tt2193021/",
+    "trailer_url": "https://www.youtube.com/watch?v=mBXWPyaAEfA",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 5; home-video season trailer"
+  },
+  "supergirl_s2": {
+    "imdb_id": "tt4016454",
+    "imdb_url": "https://www.imdb.com/title/tt4016454/",
+    "trailer_url": "https://www.youtube.com/watch?v=KTmkw88PY8o",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 2; home-video season trailer"
+  },
+  "legends_s2": {
+    "imdb_id": "tt4532368",
+    "imdb_url": "https://www.imdb.com/title/tt4532368/",
+    "trailer_url": "https://www.youtube.com/watch?v=uRvE-cdsaUQ",
+    "trailer_lang": "en",
+    "trailer_channel": "KinoCheck.com",
+    "verified": true,
+    "note": "IMDb: series page, season 2; no German trailer found; third-party English upload (KinoCheck.com)"
+  },
+  "wonder_woman_2017": {
+    "imdb_id": "tt0451279",
+    "imdb_url": "https://www.imdb.com/title/tt0451279/",
+    "trailer_url": "https://www.youtube.com/watch?v=Dk9hgqqGlWU",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "Trailer #3"
+  },
+  "supergirl_s3": {
+    "imdb_id": "tt4016454",
+    "imdb_url": "https://www.imdb.com/title/tt4016454/",
+    "trailer_url": "https://www.youtube.com/watch?v=GqE_hm5KsAs",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 3; home-video season trailer"
+  },
+  "flash_s4": {
+    "imdb_id": "tt3107288",
+    "imdb_url": "https://www.imdb.com/title/tt3107288/",
+    "trailer_url": "https://www.youtube.com/watch?v=23xOlTg75NQ",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 4; home-video season trailer"
+  },
+  "legends_s3": {
+    "imdb_id": "tt4532368",
+    "imdb_url": "https://www.imdb.com/title/tt4532368/",
+    "trailer_url": "https://www.youtube.com/watch?v=aFlQgnPWGbo",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 3; home-video season trailer"
+  },
+  "arrow_s6": {
+    "imdb_id": "tt2193021",
+    "imdb_url": "https://www.imdb.com/title/tt2193021/",
+    "trailer_url": "https://www.youtube.com/watch?v=BZM1s6rW3vU",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 6; home-video season trailer"
+  },
+  "justice_league_2017": {
+    "imdb_id": "tt0974015",
+    "imdb_url": "https://www.imdb.com/title/tt0974015/",
+    "trailer_url": "https://www.youtube.com/watch?v=UZf0eVOrMtA",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "Official Heroes Trailer"
+  },
+  "black_lightning_s1": {
+    "imdb_id": "tt6045840",
+    "imdb_url": "https://www.imdb.com/title/tt6045840/",
+    "trailer_url": "https://www.youtube.com/watch?v=wfULJ8ytgKo",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 1; home-video season trailer"
+  },
+  "krypton": {
+    "imdb_id": "tt4276624",
+    "imdb_url": "https://www.imdb.com/title/tt4276624/",
+    "trailer_url": "https://www.youtube.com/watch?v=tQM_tHqKOOc",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page; home-video trailer for season 1; series ran 2 seasons"
+  },
+  "black_lightning_s2": {
+    "imdb_id": "tt6045840",
+    "imdb_url": "https://www.imdb.com/title/tt6045840/",
+    "trailer_url": "https://www.youtube.com/watch?v=OVdJMC4Jiok",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page, season 2; no German or official-channel (The CW/Warner Bros.) upload found; third-party English upload"
+  },
+  "flash_s5": {
+    "imdb_id": "tt3107288",
+    "imdb_url": "https://www.imdb.com/title/tt3107288/",
+    "trailer_url": "https://www.youtube.com/watch?v=eTTBIttJckc",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 5; home-video season trailer"
+  },
+  "titans_s1": {
+    "imdb_id": "tt1043813",
+    "imdb_url": "https://www.imdb.com/title/tt1043813/",
+    "trailer_url": "https://www.youtube.com/watch?v=uzSlyKGeQxg",
+    "trailer_lang": "de",
+    "trailer_channel": "Netflix Deutschland, Österreich und Schweiz",
+    "verified": true,
+    "note": "IMDb: series page, season 1"
+  },
+  "supergirl_s4": {
+    "imdb_id": "tt4016454",
+    "imdb_url": "https://www.imdb.com/title/tt4016454/",
+    "trailer_url": "https://www.youtube.com/watch?v=tsxyujuDRTs",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "IMDb: series page, season 4; home-video season trailer"
+  },
+  "arrow_s7": {
+    "imdb_id": "tt2193021",
+    "imdb_url": "https://www.imdb.com/title/tt2193021/",
+    "trailer_url": "https://www.youtube.com/watch?v=oDMpl8ZYJLI",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page, season 7; no German or official-channel (The CW/Warner Bros.) upload found; third-party English upload (Comic-Con trailer)"
+  },
+  "legends_s4": {
+    "imdb_id": "tt4532368",
+    "imdb_url": "https://www.imdb.com/title/tt4532368/",
+    "trailer_url": "https://www.youtube.com/watch?v=xxOY9CC3WsM",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page, season 4; no German or official-channel (The CW/Warner Bros.) upload found; third-party English upload (extended trailer)"
+  },
+  "aquaman_2018": {
+    "imdb_id": "tt1477834",
+    "imdb_url": "https://www.imdb.com/title/tt1477834/",
+    "trailer_url": "https://www.youtube.com/watch?v=xQS3YvEoy7w",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "doom_patrol_s1": {
+    "imdb_id": "tt8416494",
+    "imdb_url": "https://www.imdb.com/title/tt8416494/",
+    "trailer_url": "https://www.youtube.com/watch?v=6MpKQTxctok",
+    "trailer_lang": "de",
+    "trailer_channel": "Amazon Prime Video Deutschland",
+    "verified": true,
+    "note": "IMDb: series page, season 1"
+  },
+  "shazam_2019": {
+    "imdb_id": "tt0448115",
+    "imdb_url": "https://www.imdb.com/title/tt0448115/",
+    "trailer_url": "https://www.youtube.com/watch?v=4RUBEW9q9vg",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "Offizieller Trailer #2"
+  },
+  "swamp_thing_2019": {
+    "imdb_id": "tt8362852",
+    "imdb_url": "https://www.imdb.com/title/tt8362852/",
+    "trailer_url": "https://www.youtube.com/watch?v=BlI7ZgXBzC0",
+    "trailer_lang": "de",
+    "trailer_channel": "Sky Österreich",
+    "verified": true,
+    "note": "IMDb: series page; audio language assumed German (German title), not watched"
+  },
+  "pennyworth": {
+    "imdb_id": "tt8425532",
+    "imdb_url": "https://www.imdb.com/title/tt8425532/",
+    "trailer_url": "https://www.youtube.com/watch?v=te-OMJBYoKo",
+    "trailer_lang": "de",
+    "trailer_channel": "FILM.TV",
+    "verified": true,
+    "note": "IMDb: series page; no official German upload found; third-party German trailer upload (season 1); season 2: https://www.youtube.com/watch?v=Y_ZX5aWoaW4 (FILM.TV)"
+  },
+  "titans_s2": {
+    "imdb_id": "tt1043813",
+    "imdb_url": "https://www.imdb.com/title/tt1043813/",
+    "trailer_url": "https://www.youtube.com/watch?v=lULgyPaGRLg",
+    "trailer_lang": "en",
+    "trailer_channel": "DC",
+    "verified": true,
+    "note": "IMDb: series page, season 2; no German trailer found; official English full trailer (DC Universe)"
+  },
+  "joker_2019": {
+    "imdb_id": "tt7286456",
+    "imdb_url": "https://www.imdb.com/title/tt7286456/",
+    "trailer_url": "https://www.youtube.com/watch?v=A_EfIIde4Mg",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": "Final Trailer #2"
+  },
+  "supergirl_s5": {
+    "imdb_id": "tt4016454",
+    "imdb_url": "https://www.imdb.com/title/tt4016454/",
+    "trailer_url": "https://www.youtube.com/watch?v=GG33Bjwcqxw",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page, season 5; no German or official-channel (The CW/Warner Bros.) upload found; third-party English upload (Comic-Con trailer)"
+  },
+  "batwoman_s1": {
+    "imdb_id": "tt8712204",
+    "imdb_url": "https://www.imdb.com/title/tt8712204/",
+    "trailer_url": "https://www.youtube.com/watch?v=i7torSzEOKE",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page, season 1; no German or official-channel (The CW/Warner Bros.) upload found; third-party English upload"
+  },
+  "black_lightning_s3": {
+    "imdb_id": "tt6045840",
+    "imdb_url": "https://www.imdb.com/title/tt6045840/",
+    "trailer_url": "https://www.youtube.com/watch?v=Rx687Ycmmgc",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page, season 3; no German or official-channel (The CW/Warner Bros.) upload found; third-party English upload"
+  },
+  "flash_s6": {
+    "imdb_id": "tt3107288",
+    "imdb_url": "https://www.imdb.com/title/tt3107288/",
+    "trailer_url": "https://www.youtube.com/watch?v=ovKDzxsgsvI",
+    "trailer_lang": "en",
+    "trailer_channel": "Warner Bros. TV",
+    "verified": true,
+    "note": "IMDb: series page, season 6; no German trailer found; official English season trailer (YouTube shows auto-translated German title)"
+  },
+  "arrow_s8": {
+    "imdb_id": "tt2193021",
+    "imdb_url": "https://www.imdb.com/title/tt2193021/",
+    "trailer_url": "https://www.youtube.com/watch?v=_a3dNB2riKE",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page, season 8; no German or official-channel (The CW/Warner Bros.) upload found; third-party English upload (Comic-Con trailer)"
+  },
+  "watchmen_2019": {
+    "imdb_id": "tt7049682",
+    "imdb_url": "https://www.imdb.com/title/tt7049682/",
+    "trailer_url": "https://www.youtube.com/watch?v=OP2CbTXFS3k",
+    "trailer_lang": "de",
+    "trailer_channel": "Sky Österreich",
+    "verified": true,
+    "note": "IMDb: series page; audio language assumed German (German title), not watched; alt German: https://www.youtube.com/watch?v=5aL40cvMbS4 (KinoCheck Heimkino)"
+  },
+  "legends_s5": {
+    "imdb_id": "tt4532368",
+    "imdb_url": "https://www.imdb.com/title/tt4532368/",
+    "trailer_url": "https://www.youtube.com/watch?v=3LRYlic7DaY",
+    "trailer_lang": "en",
+    "trailer_channel": "TV Promos",
+    "verified": true,
+    "note": "IMDb: series page, season 5; no German or official-channel (The CW/Warner Bros.) upload found; third-party English upload (promo aggregator channel)"
+  },
+  "birds_of_prey_2020": {
+    "imdb_id": "tt7713068",
+    "imdb_url": "https://www.imdb.com/title/tt7713068/",
+    "trailer_url": "https://www.youtube.com/watch?v=e7Nlgud1qYE",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "stargirl_s1": {
+    "imdb_id": "tt8722888",
+    "imdb_url": "https://www.imdb.com/title/tt8722888/",
+    "trailer_url": "https://www.youtube.com/watch?v=cUkRQ-aujHo",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page, season 1; no German or official-channel (The CW/Warner Bros.) upload found; third-party English upload; beware: KinoCheck 'STARGIRL Trailer German' is the unrelated 2020 Disney film"
+  },
+  "doom_patrol_s2": {
+    "imdb_id": "tt8416494",
+    "imdb_url": "https://www.imdb.com/title/tt8416494/",
+    "trailer_url": "https://www.youtube.com/watch?v=uDTF7fc3Vfg",
+    "trailer_lang": "en",
+    "trailer_channel": "DC",
+    "verified": true,
+    "note": "IMDb: series page, season 2; no German trailer found; official English extended trailer"
+  },
+  "wonder_woman_1984": {
+    "imdb_id": "tt7126948",
+    "imdb_url": "https://www.imdb.com/title/tt7126948/",
+    "trailer_url": "https://www.youtube.com/watch?v=ubBRv6jTZS8",
+    "trailer_lang": "de",
+    "trailer_channel": "Warner Bros. DE",
+    "verified": true,
+    "note": null
+  },
+  "batwoman_s2": {
+    "imdb_id": "tt8712204",
+    "imdb_url": "https://www.imdb.com/title/tt8712204/",
+    "trailer_url": "https://www.youtube.com/watch?v=Io3J-1MketY",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page, season 2; no German or official-channel (The CW/Warner Bros.) upload found; third-party English upload"
+  },
+  "black_lightning_s4": {
+    "imdb_id": "tt6045840",
+    "imdb_url": "https://www.imdb.com/title/tt6045840/",
+    "trailer_url": "https://www.youtube.com/watch?v=DoHXq8NK8Jg",
+    "trailer_lang": "en",
+    "trailer_channel": "Rotten Tomatoes TV",
+    "verified": true,
+    "note": "IMDb: series page, season 4; no German or official-channel (The CW/Warner Bros.) upload found; third-party English upload"
+  },
+  "flash_s7": {
+    "imdb_id": "tt3107288",
+    "imdb_url": "https://www.imdb.com/title/tt3107288/",
+    "trailer_url": "https://www.youtube.com/watch?v=MLxOpbRM1dk",
+    "trailer_lang": "en",
+    "trailer_channel": "Warner Bros. TV",
+    "verified": true,
+    "note": "IMDb: series page, season 7; no German trailer found; official English season trailer (YouTube shows auto-translated German title)"
+  }
+}

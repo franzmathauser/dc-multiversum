@@ -1,0 +1,290 @@
+{
+  "superman_lois_s1": {
+    "tmdb_id": "tv/95057",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 1 (tv/95057/season/1); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "zack_snyders_justice_league": {
+    "tmdb_id": "movie/791373",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "supergirl_s6": {
+    "tmdb_id": "tv/62688",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 6 (tv/62688/season/6); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "legends_s6": {
+    "tmdb_id": "tv/62643",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 6 (tv/62643/season/6); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; season release rated 12-16; highest = 16; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "the_suicide_squad": {
+    "tmdb_id": "movie/436969",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "stargirl_s2": {
+    "tmdb_id": "tv/80986",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 2 (tv/80986/season/2); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "titans_s3": {
+    "tmdb_id": "tv/75450",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 3 (tv/75450/season/3); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; season 3 not in FSK database (only S1/S2, both 16); de.wikipedia has no rating; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "doom_patrol_s3": {
+    "tmdb_id": "tv/79501",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 3 (tv/79501/season/3); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "batwoman_s3": {
+    "tmdb_id": "tv/89247",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 3 (tv/89247/season/3); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "legends_s7": {
+    "tmdb_id": "tv/62643",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 7 (tv/62643/season/7); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; season release rated 12-16; highest = 16; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "flash_s8": {
+    "tmdb_id": "tv/60735",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 8 (tv/60735/season/8); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "naomi": {
+    "tmdb_id": "tv/125474",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": null,
+    "fsk_source": null,
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; not in FSK database; de.wikipedia has no rating; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "superman_lois_s2": {
+    "tmdb_id": "tv/95057",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 2 (tv/95057/season/2); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "peacemaker_s1": {
+    "tmdb_id": "tv/110492",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 1 (tv/110492/season/1); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "the_batman_2022": {
+    "tmdb_id": "movie/414906",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "stargirl_s3": {
+    "tmdb_id": "tv/80986",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 3 (tv/80986/season/3); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "black_adam": {
+    "tmdb_id": "movie/436270",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gZwQ8QxQB7zIhkjujAP9dhnoBhW.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "titans_s4": {
+    "tmdb_id": "tv/75450",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 4 (tv/75450/season/4); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; season 4 not in FSK database (only S1/S2, both 16); de.wikipedia has no rating; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "doom_patrol_s4": {
+    "tmdb_id": "tv/79501",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 4 (tv/79501/season/4); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; season 4 not in FSK database (S1-S3 rated 12-16); tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "flash_s9": {
+    "tmdb_id": "tv/60735",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 9 (tv/60735/season/9); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; season release rated 12-16; highest = 16; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "superman_lois_s3": {
+    "tmdb_id": "tv/95057",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 3 (tv/95057/season/3); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; season 3 not in FSK database; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "shazam_fury_of_the_gods": {
+    "tmdb_id": "movie/594767",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "flash_2023": {
+    "tmdb_id": "movie/298618",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "blue_beetle": {
+    "tmdb_id": "movie/565770",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "aquaman_lost_kingdom": {
+    "tmdb_id": "movie/572802",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "the_penguin": {
+    "tmdb_id": "tv/194764",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "joker_folie_a_deux": {
+    "tmdb_id": "movie/889737",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "superman_lois_s4": {
+    "tmdb_id": "tv/95057",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 4 (tv/95057/season/4); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; season 4 not in FSK database; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "creature_commandos_s1": {
+    "tmdb_id": "tv/219543",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": null,
+    "fsk_source": null,
+    "note": "season 1 (tv/219543/season/1); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; not in FSK database; de.wikipedia has no rating; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "superman_2025": {
+    "tmdb_id": "movie/1061474",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "peacemaker_s2": {
+    "tmdb_id": "tv/110492",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 2 (tv/110492/season/2); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "supergirl_2026": {
+    "tmdb_id": "movie/1081003",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "lanterns_s1": {
+    "tmdb_id": "tv/95350",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 1 (tv/95350/season/1); poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; season release rated 12-16; highest = 16; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "clayface": {
+    "tmdb_id": "movie/1400940",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "man_of_tomorrow": {
+    "tmdb_id": "movie/1523140",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": null,
+    "fsk_source": null,
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; unreleased (2027-07-09); not yet rated; tmdb_id via Wikidata (P4947/P4983)"
+  },
+  "the_batman_part_ii": {
+    "tmdb_id": "movie/806704",
+    "poster_url": null,
+    "poster_lang": null,
+    "fsk": null,
+    "fsk_source": null,
+    "note": "poster not fetched: themoviedb.org returned a bot challenge and scraping past it was blocked; no TMDB API key available; unreleased (2028-02-18); not yet rated; tmdb_id via Wikidata (P4947/P4983)"
+  }
+}

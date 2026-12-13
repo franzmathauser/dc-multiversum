@@ -1,0 +1,176 @@
+{
+  "part": "arrowverse-a",
+  "corrections": [
+    {
+      "file": "dc-multiverse.json",
+      "op": "fix_title",
+      "target": "flash_s7",
+      "patch": {"release_date": "2021-03-02", "order": 81},
+      "reason": "The Flash S7 startete am 02.03.2021 ('All's Wells That Ends Wells'), nicht am 23.02.2021 (das war der Start von Superman & Lois). Nach der Regel 'Staffeln nach Staffelstart' gehört flash_s7 hinter superman_lois_s1. Die Reihenfolge tauschen: flash_s7 81, superman_lois_s1 80. Keine Relation wird dadurch ungültig (r095 flash_s6->flash_s7, r110 flash_s7->flash_s8, r096/r113 bei superman_lois_s1 bleiben in Ordnung).",
+      "confidence": "high",
+      "source": "https://www.rottentomatoes.com/tv/the_flash/s07/e01"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "fix_title",
+      "target": "superman_lois_s1",
+      "patch": {"order": 80},
+      "reason": "Gegenstück zum Tausch mit flash_s7 (Superman & Lois S1 startete am 23.02.2021, The Flash S7 erst am 02.03.2021).",
+      "confidence": "high",
+      "source": "https://www.rottentomatoes.com/tv/the_flash/s07/e01"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_relation",
+      "target": "flash_s4->arrow_s6",
+      "patch": {"type": "continuation", "from": "flash_s4", "to": "arrow_s6", "from_universe": "e1", "to_universe": "e1", "mechanism": "plot", "strength": "essential", "spoiler": false, "characters": ["Oliver Queen", "Barry Allen", "Kara Danvers"], "description": "Crossover „Crisis on Earth-X“: Teil 2 (Arrow S6 F8) und Teil 3 (The Flash S4 F8) gehören direkt zusammen; Teil 2 zuerst schauen", "certainty": "confirmed"},
+      "reason": "In der Crisis-on-Earth-X-Kette fehlt die Kante zwischen Teil 2 (Arrow S6) und Teil 3 (Flash S4). Vorhanden sind nur supergirl_s3->arrow_s6, supergirl_s3->flash_s4 und flash_s4->legends_s3. Bei allen anderen Crossovern (Flash vs. Arrow, Heroes Join Forces, Invasion!, Elseworlds, Crisis) sind Flash und Arrow verbunden. Weil flash_s4 (48) vor arrow_s6 (50) liegt, muss die Kante von flash_s4 nach arrow_s6 zeigen.",
+      "confidence": "high",
+      "source": null
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "fix_relation",
+      "target": "r073",
+      "patch": {"mechanism": "plot", "description": "Zeitungsartikel aus 2024 („Flash vermisst – verschwindet in Crisis“) ab der Pilotfolge von S1 deutet die Crisis an"},
+      "reason": "Die Zeitung ist ein Requisit in der Handlung und kein archive_footage (das wäre wiederverwendetes Filmmaterial). Sie wird schon am Ende der Pilotfolge (S1 F1) in Wells' Geheimraum gezeigt, nicht erst im Finale.",
+      "confidence": "high",
+      "source": null
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_appearance",
+      "target": "flash_s6",
+      "patch": {"universe": "e96", "role": "cameo", "certainty": "confirmed", "note": "Brandon Rouths Kal-El (Erde-96) als Paragon in Crisis Teil 3"},
+      "reason": "arrow_s8 führt e96 für Rouths Superman. Laut CW-Pressefotos ist er aber schon in Teil 3 (The Flash S6 F9) dabei, also fehlt die Erde-96-Spur bei flash_s6.",
+      "confidence": "medium",
+      "source": "https://tvline.com/gallery/crisis-on-infinite-earths-photos-arrowverse-crossover/crisis-on-infinite-earths-harbinger/"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "fix_title",
+      "target": "flash_s3",
+      "patch": {"appearances": [{"universe": "e1", "role": "primary", "certainty": "confirmed"}, {"universe": "e38", "role": "secondary", "certainty": "confirmed", "note": "Kara in „Invasion!“ und im Musical „Duet“"}, {"universe": "e2a", "role": "secondary", "certainty": "confirmed", "note": "Harry und Jesse Wells; Doppelfolge auf Erde-2 (Gorilla City, F13/F14)"}]},
+      "reason": "Erde-2 ist in S3 kein Cameo: Harry und Jesse Wells kehren mehrfach wieder, und die Doppelfolge 'Attack on Gorilla City' spielt auf Erde-2. Die Rolle muss secondary sein, wie bei flash_s2.",
+      "confidence": "medium",
+      "source": null
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "clark_kent_reeve",
+      "patch": {"character": "clark_kent_reeve", "title": "arrow_s8", "role": "supporting", "certainty": "confirmed"},
+      "reason": "arrow_s8 hat die Spur e96 ('Brandon Rouths Superman als Paragon, Crisis Teil 4'), die passende Figur fehlt aber bei arrow_s8. Kal-El (Erde-96) ist in Teil 4 ein zentraler Paragon (Kampf am Anbeginn der Zeit).",
+      "confidence": "high",
+      "source": "https://www.imdb.com/title/tt9641260/fullcredits/cast"
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "clark_kent_reeve",
+      "patch": {"character": "clark_kent_reeve", "title": "flash_s6", "role": "cameo", "certainty": "confirmed"},
+      "reason": "Rouths Kal-El ist laut CW-Fotos in Crisis Teil 3 (The Flash S6 F9) dabei; gehört zum add_appearance e96 bei flash_s6.",
+      "confidence": "medium",
+      "source": "https://tvline.com/gallery/crisis-on-infinite-earths-photos-arrowverse-crossover/crisis-on-infinite-earths-harbinger/"
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "kate_kane_rose",
+      "patch": {"character": "kate_kane_rose", "title": "arrow_s8", "role": "supporting", "certainty": "confirmed"},
+      "reason": "Kate Kane/Batwoman ist in Crisis Teil 4 (Arrow S8 F8) einer der Paragons, der in der Vanishing Point überlebt (Paragon des Mutes). Sie fehlt bei arrow_s8.",
+      "confidence": "high",
+      "source": "https://comicbookmovie.com/tv/dc/arrow/crisis-on-infinite-earths-part-4-stills-put-multiverses-final-heroes-on-the-ropes-against-the-anti-monitor-a172479"
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "sara_lance_lotz",
+      "patch": {"character": "sara_lance_lotz", "title": "arrow_s8", "role": "supporting", "certainty": "confirmed"},
+      "reason": "Sara Lance/White Canary ist in Crisis Teil 4 Paragon und steht in den IMDb-Credits; sie fehlt bei arrow_s8.",
+      "confidence": "high",
+      "source": "https://www.imdb.com/title/tt9641260/fullcredits/cast"
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "jonn_jonzz_harewood",
+      "patch": {"character": "jonn_jonzz_harewood", "title": "arrow_s8", "role": "supporting", "certainty": "confirmed"},
+      "reason": "J'onn J'onzz ist in Crisis Teil 4 (Paragon der Ehre) und steht in den IMDb-Credits; er fehlt bei arrow_s8.",
+      "confidence": "high",
+      "source": "https://www.imdb.com/title/tt9641260/fullcredits/cast"
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "ryan_choi_chau",
+      "patch": {"character": "ryan_choi_chau", "title": "arrow_s8", "role": "supporting", "certainty": "confirmed"},
+      "reason": "Ryan Choi (Paragon der Menschlichkeit) ist laut Pressefotos in Crisis Teil 4 dabei; er steht bei flash_s6, fehlt aber bei arrow_s8.",
+      "confidence": "high",
+      "source": "https://comicbookmovie.com/tv/dc/arrow/crisis-on-infinite-earths-part-4-stills-put-multiverses-final-heroes-on-the-ropes-against-the-anti-monitor-a172479"
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "rene_ramirez_gonzalez",
+      "patch": {"character": "rene_ramirez_gonzalez", "title": "arrow_s8", "role": "lead", "certainty": "confirmed"},
+      "reason": "Rick Gonzalez gehört auch in der letzten Staffel zur Hauptbesetzung (Rene in den Vorblenden nach 2040 als Bürgermeister). Er steht bei arrow_s5 bis s7, fehlt aber bei arrow_s8.",
+      "confidence": "high",
+      "source": null
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "kate_kane_rose",
+      "patch": {"character": "kate_kane_rose", "title": "flash_s6", "role": "supporting", "certainty": "confirmed"},
+      "reason": "Kate Kane ist in Crisis Teil 3 bei den Paragons dabei (nach Teil 2 auf Erde-99). Bei flash_s6 stehen die anderen Crisis-Helden schon, sie fehlt.",
+      "confidence": "medium",
+      "source": null
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "sara_lance_lotz",
+      "patch": {"character": "sara_lance_lotz", "title": "flash_s6", "role": "supporting", "certainty": "confirmed"},
+      "reason": "Sara Lance ist in Crisis Teil 3 dabei (sie holt mit Constantine Olivers Seele, die Lucifer-Szene auf Erde-666 gehört dazu). Sie fehlt bei flash_s6.",
+      "confidence": "medium",
+      "source": null
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "john_diggle_ramsey",
+      "patch": {"character": "john_diggle_ramsey", "title": "flash_s9", "role": "cameo", "certainty": "confirmed"},
+      "reason": "Die Flash-Folge S9 F9 ('It's My Party and I'll Die If I Want To') bringt neben Oliver auch Diggle zurück.",
+      "confidence": "high",
+      "source": "https://www.etonline.com/stephen-amell-the-flash-909-return-interview-exclusive"
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "wally_west_lonsdale",
+      "patch": {"character": "wally_west_lonsdale", "title": "flash_s9", "role": "supporting", "certainty": "confirmed"},
+      "reason": "Wally West/Kid Flash kehrt in S9 F9 zurück (gemeinsam mit Oliver und Diggle).",
+      "confidence": "high",
+      "source": "https://www.etonline.com/stephen-amell-the-flash-909-return-interview-exclusive"
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "ramsey_rosso_ramamurthy",
+      "patch": {"character": "ramsey_rosso_ramamurthy", "title": "flash_s9", "role": "supporting", "certainty": "confirmed"},
+      "reason": "Bloodwork (Sendhil Ramamurthy) ist der Gegner in S9 F9 (Folge mit Olivers Rückkehr).",
+      "confidence": "high",
+      "source": "https://www.etonline.com/stephen-amell-the-flash-909-return-interview-exclusive"
+    },
+    {
+      "file": "characters",
+      "op": "add_appearance",
+      "target": "hunter_zolomon_sears",
+      "patch": {"character": "hunter_zolomon_sears", "title": "flash_s9", "role": "cameo", "certainty": "confirmed"},
+      "reason": "Zoom (Teddy Sears) kehrt im Serienfinale 'A New World, Part Four' zurück.",
+      "confidence": "high",
+      "source": "https://en.wikipedia.org/wiki/A_New_World_(The_Flash)"
+    }
+  ]
+}

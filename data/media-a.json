@@ -1,0 +1,322 @@
+{
+  "batman_1966": {
+    "tmdb_id": "movie/2661",
+    "poster_url": "https://image.tmdb.org/t/p/w500/scjIUtH5iMCnxUWy8HEuhuEEKQx.jpg",
+    "poster_lang": "de",
+    "fsk": 6,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "superman_1978": {
+    "tmdb_id": "movie/1924",
+    "poster_url": "https://image.tmdb.org/t/p/w500/k3JcogZOGWZWuTXJZrjqgMVxUjG.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "standard and Expanded Edition rated 12; Special Edition home video rated 6"
+  },
+  "superman_ii": {
+    "tmdb_id": "movie/8536",
+    "poster_url": "https://image.tmdb.org/t/p/w500/dCtiAR6H5qyihppxbqfBqVKMnkH.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "superman_iii": {
+    "tmdb_id": "movie/9531",
+    "poster_url": "https://image.tmdb.org/t/p/w500/O2ArdmW04KHFxHbz800b7WhknE.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "supergirl_1984": {
+    "tmdb_id": "movie/9651",
+    "poster_url": "https://image.tmdb.org/t/p/w500/wuFcn3GzYzpNcyEf8dbRutnyeeX.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "fsk.de lists two home-video releases rated 6 and 12; higher value used (matches Wikidata)"
+  },
+  "superman_iv": {
+    "tmdb_id": "movie/11411",
+    "poster_url": "https://image.tmdb.org/t/p/w500/v9ftZxNn5f1aQsj3kGf0Vvbhxsl.jpg",
+    "poster_lang": "de",
+    "fsk": 6,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "batman_1989": {
+    "tmdb_id": "movie/268",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qzLEB9gs673dFe66DDkdf0R02f0.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "batman_returns": {
+    "tmdb_id": "movie/364",
+    "poster_url": "https://image.tmdb.org/t/p/w500/AvNTT6HWrqdpN30Uq767womeDNM.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "catwoman_2004": {
+    "tmdb_id": "movie/314",
+    "poster_url": "https://image.tmdb.org/t/p/w500/rsSBnBp2KP8Re9zcAvDZfpMXDsJ.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "constantine_2005": {
+    "tmdb_id": "movie/561",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ubOpCkI2HAWvyy8RpowCLWnQhm4.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "batman_begins": {
+    "tmdb_id": "movie/272",
+    "poster_url": "https://image.tmdb.org/t/p/w500/b3UIToGx8JIpRqUTGkaoyaNLuU3.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "superman_returns": {
+    "tmdb_id": "movie/1452",
+    "poster_url": "https://image.tmdb.org/t/p/w500/319jLYLTuOME7xRWExjKFfP8pnN.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "the_dark_knight": {
+    "tmdb_id": "movie/155",
+    "poster_url": "https://image.tmdb.org/t/p/w500/z1DfRQf2CgnROyhVZ6ch8FbWt71.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "watchmen_2009": {
+    "tmdb_id": "movie/13183",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8ApzIqghxQElB77n8OXpdEqoGod.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "theatrical version 16; Ultimate Cut rated 18"
+  },
+  "jonah_hex": {
+    "tmdb_id": "movie/20533",
+    "poster_url": "https://image.tmdb.org/t/p/w500/71BDCklwsv6xk4F2LDG7h9RqpXD.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "green_lantern_2011": {
+    "tmdb_id": "movie/44912",
+    "poster_url": "https://image.tmdb.org/t/p/w500/c1tmZfYBusl4IFrvHOCE9jxonCz.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "the_dark_knight_rises": {
+    "tmdb_id": "movie/49026",
+    "poster_url": "https://image.tmdb.org/t/p/w500/9NyCuhyvFKTqGRLcr4r8fWXnu9v.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "man_of_steel": {
+    "tmdb_id": "movie/49521",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qtLU8Kcs6SG9Fd8pHJseX2GB9ft.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "batman_v_superman": {
+    "tmdb_id": "movie/209112",
+    "poster_url": "https://image.tmdb.org/t/p/w500/aUeAOUq6vf5p83RjopwreAN5HZ8.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": null
+  },
+  "arrow_s1": {
+    "tmdb_id": "tv/1412",
+    "poster_url": "https://image.tmdb.org/t/p/w500/whwZH0I5KMTYJJdZk2NYKQcv6rc.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 1 poster (tv/1412/season/1); season box rated 16 (episodes 12-16)"
+  },
+  "arrow_s2": {
+    "tmdb_id": "tv/1412",
+    "poster_url": "https://image.tmdb.org/t/p/w500/5xt9eR9QVBULnOamm5i7FxOzlsx.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 2 poster (tv/1412/season/2); season rated 16 (episodes 12-16)"
+  },
+  "arrow_s3": {
+    "tmdb_id": "tv/1412",
+    "poster_url": "https://image.tmdb.org/t/p/w500/3yEYmvKsJVdVDNfewThIIk6QhPJ.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 3 poster (tv/1412/season/3); season rated 16 (episodes 12-16)"
+  },
+  "arrow_s4": {
+    "tmdb_id": "tv/1412",
+    "poster_url": "https://image.tmdb.org/t/p/w500/p8IMZu26oKcpHffTTD3qDdVIKxi.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 4 poster (tv/1412/season/4); season rated 16 (episodes 12-16)"
+  },
+  "return_of_swamp_thing": {
+    "tmdb_id": "movie/19142",
+    "poster_url": "https://image.tmdb.org/t/p/w500/df5zrjBmqNF3aEKLo9RWry9Tdsn.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "fsk.de lists two home-video releases rated 12 and 16; higher value used"
+  },
+  "steel_1997": {
+    "tmdb_id": "movie/8854",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ufA7d5LT2rGj58KaZErPhcMkJ4U.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; fsk.de entry 'Steel Man' (STEEL, 1997); title match via Wikidata German label, TMDB German title is 'Steel - Der stählerne Held'"
+  },
+  "flash_s1": {
+    "tmdb_id": "tv/60735",
+    "poster_url": "https://image.tmdb.org/t/p/w500/qGgDcrYM9HlT5dvx4Cb6lJlcshb.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 1 poster (tv/60735/season/1)"
+  },
+  "flash_s2": {
+    "tmdb_id": "tv/60735",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ixVj55YC8sGEAccGhYIslSGKKH6.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 2 poster (tv/60735/season/2)"
+  },
+  "supergirl_s1": {
+    "tmdb_id": "tv/62688",
+    "poster_url": "https://image.tmdb.org/t/p/w500/kVnruTRha04d2rpTQiymKTfWz44.jpg",
+    "poster_lang": "de",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "season 1 poster (tv/62688/season/1)"
+  },
+  "legends_s1": {
+    "tmdb_id": "tv/62643",
+    "poster_url": "https://image.tmdb.org/t/p/w500/y6A6Xy8hwAxoRzowCpXIvXPMRLR.jpg",
+    "poster_lang": "de",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "season 1 poster (tv/62643/season/1); season box rated 16 (episodes 12-16)"
+  },
+  "batman_forever": {
+    "tmdb_id": "movie/414",
+    "poster_url": "https://image.tmdb.org/t/p/w500/i0fJS8M5UKoETjjJ0zwUiKaR8tr.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used"
+  },
+  "batman_robin": {
+    "tmdb_id": "movie/415",
+    "poster_url": "https://image.tmdb.org/t/p/w500/i7hEUpDuMN2LOrCEifFyGSHZQSY.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used"
+  },
+  "batman_1966_series": {
+    "tmdb_id": "tv/2287",
+    "poster_url": "https://image.tmdb.org/t/p/w500/1ZEJuuDh0Zpi5ELM3Zev0GBhQ3R.jpg",
+    "poster_lang": "en",
+    "fsk": 6,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; series-level: German complete-series DVD seasons 1-3 all rated 6"
+  },
+  "swamp_thing_1982": {
+    "tmdb_id": "movie/17918",
+    "poster_url": "https://image.tmdb.org/t/p/w500/hRgpTV76cAs4gkTADSjtmbD0smT.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "wikidata (P1981)",
+    "note": "no German poster on TMDB; English poster used; film not found in fsk.de search"
+  },
+  "flash_1990": {
+    "tmdb_id": "tv/236",
+    "poster_url": "https://image.tmdb.org/t/p/w500/fi1GEdCbyWRDHpyJcB25YYK7fh4.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; FSK unknown: not found in fsk.de search, de.wikipedia or Wikidata"
+  },
+  "lois_clark": {
+    "tmdb_id": "tv/4515",
+    "poster_url": "https://image.tmdb.org/t/p/w500/veNiZIiBsSWSAfVcJzudcuD7N0e.jpg",
+    "poster_lang": "en",
+    "fsk": 12,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; series-level: highest of the German season DVD ratings (seasons 2-4 rated 12, single episodes 0-6)"
+  },
+  "smallville": {
+    "tmdb_id": "tv/4604",
+    "poster_url": "https://image.tmdb.org/t/p/w500/pUhJGETy2sec4vEkiqJ9eGeIywc.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; series-level highest: most seasons rated 12; seasons 7 and 10 (and one S6 episode) rated 16"
+  },
+  "birds_of_prey_2002": {
+    "tmdb_id": "tv/1469",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gXeFSST0xqy5XNgrbuEaa5BxvDM.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; German season DVD rated 16 (episodes 12-16)"
+  },
+  "gotham": {
+    "tmdb_id": "tv/60708",
+    "poster_url": "https://image.tmdb.org/t/p/w500/zLpSNnVoL2bjQdc1PcaHUPUzttP.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; series-level: all seasons rated 16 (episodes 12-16)"
+  },
+  "constantine_2014": {
+    "tmdb_id": "tv/60743",
+    "poster_url": "https://image.tmdb.org/t/p/w500/gQ3bA1DBKyZwkDCHJFEAT0MkKpu.jpg",
+    "poster_lang": "en",
+    "fsk": null,
+    "fsk_source": null,
+    "note": "no German poster on TMDB; English poster used; FSK unknown: not found in fsk.de search, de.wikipedia or Wikidata"
+  },
+  "lucifer": {
+    "tmdb_id": "tv/63174",
+    "poster_url": "https://image.tmdb.org/t/p/w500/ekZobS8isE6mA53RAiGDG93hBxL.jpg",
+    "poster_lang": "en",
+    "fsk": 16,
+    "fsk_source": "fsk.de",
+    "note": "no German poster on TMDB; English poster used; series-level highest: seasons 1-2 rated 12, seasons 3-6 rated 16"
+  }
+}

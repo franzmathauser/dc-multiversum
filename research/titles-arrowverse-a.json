@@ -1,0 +1,1930 @@
+{
+ "part": "arrowverse-a",
+ "universes": [
+  {
+   "id": "e1",
+   "label": "Erde-1",
+   "description": "Arrowverse bis zur Crisis",
+   "color": null,
+   "designation": "Erde-1",
+   "number": 1,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Heimat von Arrow, The Flash, Legends; geht in der Crisis on Infinite Earths (2019/20) in Erde-Prime auf. Die NBC-Serie Constantine wurde nachträglich hier verortet.",
+   "branch": null,
+   "ends_at": "arrow_s8"
+  },
+  {
+   "id": "prime",
+   "label": "Erde-Prime",
+   "description": "Arrowverse nach der Crisis",
+   "color": null,
+   "designation": "Erde-Prime",
+   "number": null,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Neu entstandene Erde aus Erde-1, Erde-38 und der Welt von Black Lightning.",
+   "branch": {
+    "from_universe": "e1",
+    "at_title": "arrow_s8",
+    "event": "Crisis on Infinite Earths Teil 4: Das Multiversum wird neu erschaffen, Erde-1, Erde-38 und Black Lightnings Welt verschmelzen"
+   },
+   "ends_at": null
+  },
+  {
+   "id": "e38",
+   "label": "Erde-38",
+   "description": "Supergirl bis zur Crisis",
+   "color": null,
+   "designation": "Erde-38",
+   "number": 38,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Nummer erstmals in Crisis on Earth-X genannt; geht in der Crisis in Erde-Prime auf.",
+   "branch": null,
+   "ends_at": "arrow_s8"
+  },
+  {
+   "id": "e2a",
+   "label": "Erde-2 · Arrowverse",
+   "description": "Zooms Erde aus The Flash S2",
+   "color": null,
+   "designation": "Erde-2",
+   "number": 2,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Vor-Crisis-Erde-2 (Harrison Wells, Zoom, Black Siren); in Arrow S8 Folge 1 zerstört. Nicht identisch mit der Nach-Crisis-Erde-2 von Stargirl.",
+   "branch": null,
+   "ends_at": "arrow_s8"
+  },
+  {
+   "id": "ex",
+   "label": "Erde-X",
+   "description": "Nazi-Welt aus Crisis on Earth-X",
+   "color": null,
+   "designation": "Erde-X",
+   "number": null,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Freedom Fighters, Overgirl, Dark Arrow; ohne eigene Serie (Animationsserie Freedom Fighters: The Ray nicht erfasst).",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e90",
+   "label": "Erde-90",
+   "description": "The Flash (1990)",
+   "color": null,
+   "designation": "Erde-90",
+   "number": 90,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "In Elseworlds (2018) benannt; John Wesley Shipp als Barry Allen der Serie von 1990.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e66",
+   "label": "Erde-66",
+   "description": "Batman (1966)",
+   "color": null,
+   "designation": "Erde-66",
+   "number": 66,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Cameo in Crisis on Infinite Earths Teil 1.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e89",
+   "label": "Erde-89",
+   "description": "Burton-Batman",
+   "color": null,
+   "designation": "Erde-89",
+   "number": 89,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Cameo in Crisis on Infinite Earths Teil 1 (Alexander Knox).",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e96",
+   "label": "Erde-96",
+   "description": "Reeve-Superman / Superman Returns",
+   "color": null,
+   "designation": "Erde-96",
+   "number": 96,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Brandon Routhʼs Kingdom-Come-Superman in Crisis on Infinite Earths; Daily-Planet-Schlagzeilen verweisen auf Superman Returns.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e167",
+   "label": "Erde-167",
+   "description": "Smallville",
+   "color": null,
+   "designation": "Erde-167",
+   "number": 167,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Cameo in Crisis on Infinite Earths Teil 2.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e203",
+   "label": "Erde-203",
+   "description": "Birds of Prey (2002)",
+   "color": null,
+   "designation": "Erde-203",
+   "number": 203,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Cameo in Crisis on Infinite Earths Teil 3.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e666",
+   "label": "Erde-666",
+   "description": "Lucifer",
+   "color": null,
+   "designation": "Erde-666",
+   "number": 666,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Cameo in Crisis on Infinite Earths Teil 2.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e9",
+   "label": "Erde-9",
+   "description": "Titans",
+   "color": null,
+   "designation": "Erde-9",
+   "number": 9,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Cameo in Crisis on Infinite Earths Teil 1.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e2",
+   "label": "Erde-2",
+   "description": "Stargirl (nach der Crisis)",
+   "color": null,
+   "designation": "Erde-2",
+   "number": 2,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Im Wiedergeburts-Montage der Crisis gezeigt, Monate vor dem Serienstart.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e19",
+   "label": "Erde-19",
+   "description": "Swamp Thing (2019)",
+   "color": null,
+   "designation": "Erde-19",
+   "number": 19,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Im Montage der Crisis gezeigt. Die Vor-Crisis-Erde-19 aus The Flash S3/S4 (H. R. Wells, Gypsy) ist nicht als eigene Spur erfasst.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e21",
+   "label": "Erde-21",
+   "description": "Doom Patrol",
+   "color": null,
+   "designation": "Erde-21",
+   "number": 21,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Im Montage der Crisis gezeigt.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "dceu",
+   "label": "DCEU",
+   "description": "DC Extended Universe",
+   "color": null,
+   "designation": null,
+   "number": null,
+   "designation_source": null,
+   "kind": "universe",
+   "note": "Ezra Millers Flash trifft in der Crisis (Teil 4) in der Speed Force auf den Arrowverse-Barry; dort keine Erd-Nummer genannt.",
+   "branch": null,
+   "ends_at": null
+  }
+ ],
+ "titles": [
+  {
+   "id": "arrow_s1",
+   "order": null,
+   "sort_date": "2012-10-10",
+   "section": null,
+   "title_de": "Arrow – Staffel 1",
+   "title_original": "Arrow (S1)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2012,
+   "release_date": "2012-10-10",
+   "status": "released",
+   "setting": {
+    "label": "2012–2013 · Rückblenden 2007–2008",
+    "year_from": 2007,
+    "year_to": 2013
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Start des Arrowverse",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "arrow_s2",
+   "order": null,
+   "sort_date": "2013-10-09",
+   "section": null,
+   "title_de": "Arrow – Staffel 2",
+   "title_original": "Arrow (S2)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2013,
+   "release_date": "2013-10-09",
+   "status": "released",
+   "setting": {
+    "label": "2013–2014 · Rückblenden 2008–2009",
+    "year_from": 2008,
+    "year_to": 2014
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Barry Allen wird eingeführt (Folgen 8 und 9)",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "arrow_s3",
+   "order": null,
+   "sort_date": "2014-10-08",
+   "section": null,
+   "title_de": "Arrow – Staffel 3",
+   "title_original": "Arrow (S3)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2014,
+   "release_date": "2014-10-08",
+   "status": "released",
+   "setting": {
+    "label": "2014–2015 · Rückblenden 2009–2010",
+    "year_from": 2009,
+    "year_to": 2015
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Crossover „Flash vs. Arrow“ (Folge 8); Ray Palmer wird eingeführt",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "arrow_s4",
+   "order": null,
+   "sort_date": "2015-10-07",
+   "section": null,
+   "title_de": "Arrow – Staffel 4",
+   "title_original": "Arrow (S4)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2015,
+   "release_date": "2015-10-07",
+   "status": "released",
+   "setting": {
+    "label": "2015–2016 · Rückblenden 2010–2011",
+    "year_from": 2010,
+    "year_to": 2016
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Constantine-Gastauftritt (Folge 5); Crossover „Heroes Join Forces“ (Folge 8)",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "arrow_s5",
+   "order": null,
+   "sort_date": "2016-10-05",
+   "section": null,
+   "title_de": "Arrow – Staffel 5",
+   "title_original": "Arrow (S5)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2016,
+   "release_date": "2016-10-05",
+   "status": "released",
+   "setting": {
+    "label": "2016–2017 · Rückblenden 2011–2012",
+    "year_from": 2011,
+    "year_to": 2017
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "e2a",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Black Siren (Laurel von Erde-2)"
+    },
+    {
+     "universe": "e38",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Kara (Erde-38) im Crossover „Invasion!“"
+    }
+   ],
+   "note": "Crossover „Invasion!“ (Folge 8)",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "arrow_s6",
+   "order": null,
+   "sort_date": "2017-10-12",
+   "section": null,
+   "title_de": "Arrow – Staffel 6",
+   "title_original": "Arrow (S6)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2017,
+   "release_date": "2017-10-12",
+   "status": "released",
+   "setting": {
+    "label": "2017–2018",
+    "year_from": 2017,
+    "year_to": 2018
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "ex",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "Crisis on Earth-X, Teil 2"
+    },
+    {
+     "universe": "e38",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Kara (Erde-38) im Crossover"
+    },
+    {
+     "universe": "e2a",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Black Siren"
+    }
+   ],
+   "note": "Crossover „Crisis on Earth-X“ (Folge 8)",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "arrow_s7",
+   "order": null,
+   "sort_date": "2018-10-15",
+   "section": null,
+   "title_de": "Arrow – Staffel 7",
+   "title_original": "Arrow (S7)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2018,
+   "release_date": "2018-10-15",
+   "status": "released",
+   "setting": {
+    "label": "2018–2019 · Vorblenden 2038–2040",
+    "year_from": 2018,
+    "year_to": 2040
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "e38",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Kara, Clark und Lois (Erde-38) im Crossover"
+    },
+    {
+     "universe": "e2a",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Black Siren"
+    }
+   ],
+   "note": "Crossover „Elseworlds“ Teil 2 (Folge 9) führt Kate Kane/Batwoman ein",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "arrow_s8",
+   "order": null,
+   "sort_date": "2019-10-15",
+   "section": null,
+   "title_de": "Arrow – Staffel 8",
+   "title_original": "Arrow (S8)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2019,
+   "release_date": "2019-10-15",
+   "status": "released",
+   "setting": {
+    "label": "2019–2020 · Vorblenden 2040",
+    "year_from": 2019,
+    "year_to": 2040
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "prime",
+     "role": "primary",
+     "certainty": "confirmed",
+     "note": "nach der Crisis (letzte Folgen)"
+    },
+    {
+     "universe": "e2a",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "Folge 1"
+    },
+    {
+     "universe": "e38",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Crisis"
+    },
+    {
+     "universe": "dceu",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Ezra Millers Flash, Crisis Teil 4"
+    },
+    {
+     "universe": "e2",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Wiedergeburts-Montage"
+    },
+    {
+     "universe": "e19",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Wiedergeburts-Montage"
+    },
+    {
+     "universe": "e21",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Wiedergeburts-Montage"
+    },
+    {
+     "universe": "e9",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Wiedergeburts-Montage"
+    },
+    {
+     "universe": "e96",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Wiedergeburts-Montage"
+    }
+   ],
+   "note": "Finale Staffel; Crisis on Infinite Earths Teil 4 (Folge 8), in dem Erde-Prime entsteht",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "flash_s1",
+   "order": null,
+   "sort_date": "2014-10-07",
+   "section": null,
+   "title_de": "The Flash – Staffel 1",
+   "title_original": "The Flash (S1)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2014,
+   "release_date": "2014-10-07",
+   "status": "released",
+   "setting": {
+    "label": "2014–2015 · Rückblenden 2000",
+    "year_from": 2000,
+    "year_to": 2015
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Crossover „Flash vs. Arrow“ (Folge 8)",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "flash_s2",
+   "order": null,
+   "sort_date": "2015-10-06",
+   "section": null,
+   "title_de": "The Flash – Staffel 2",
+   "title_original": "The Flash (S2)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2015,
+   "release_date": "2015-10-06",
+   "status": "released",
+   "setting": {
+    "label": "2015–2016",
+    "year_from": 2015,
+    "year_to": 2016
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "e2a",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "Zoom, Harrison Wells von Erde-2; Barry reist nach Erde-2"
+    }
+   ],
+   "note": "Crossover „Heroes Join Forces“ (Folge 8); Erde-3 (Jay Garrick) nur als Notiz, keine eigene Spur",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "flash_s3",
+   "order": null,
+   "sort_date": "2016-10-04",
+   "section": null,
+   "title_de": "The Flash – Staffel 3",
+   "title_original": "The Flash (S3)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2016,
+   "release_date": "2016-10-04",
+   "status": "released",
+   "setting": {
+    "label": "2016–2017",
+    "year_from": 2016,
+    "year_to": 2017
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "e38",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "Kara in „Invasion!“ und im Musical „Duet“"
+    },
+    {
+     "universe": "e2a",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Harry und Jesse Wells"
+    }
+   ],
+   "note": "Flashpoint; Crossover „Invasion!“ (Folge 8) und Musical-Crossover „Duet“ (Folge 17). H. R. Wells stammt von der Vor-Crisis-Erde-19 (keine eigene Spur).",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "flash_s4",
+   "order": null,
+   "sort_date": "2017-10-10",
+   "section": null,
+   "title_de": "The Flash – Staffel 4",
+   "title_original": "The Flash (S4)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2017,
+   "release_date": "2017-10-10",
+   "status": "released",
+   "setting": {
+    "label": "2017–2018",
+    "year_from": 2017,
+    "year_to": 2018
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "ex",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "Crisis on Earth-X, Teil 3"
+    },
+    {
+     "universe": "e38",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Kara (Erde-38) im Crossover"
+    },
+    {
+     "universe": "e2a",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Harrison „Harry“ Wells"
+    }
+   ],
+   "note": "Crossover „Crisis on Earth-X“ (Folge 8)",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "flash_s5",
+   "order": null,
+   "sort_date": "2018-10-09",
+   "section": null,
+   "title_de": "The Flash – Staffel 5",
+   "title_original": "The Flash (S5)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2018,
+   "release_date": "2018-10-09",
+   "status": "released",
+   "setting": {
+    "label": "2018–2019 · Besucherin aus 2049",
+    "year_from": 2018,
+    "year_to": 2019
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "e90",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Barry Allen von Erde-90 (John Wesley Shipp)"
+    },
+    {
+     "universe": "e38",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Elseworlds"
+    }
+   ],
+   "note": "Crossover „Elseworlds“ Teil 1 (Folge 9)",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "flash_s6",
+   "order": null,
+   "sort_date": "2019-10-08",
+   "section": null,
+   "title_de": "The Flash – Staffel 6",
+   "title_original": "The Flash (S6)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2019,
+   "release_date": "2019-10-08",
+   "status": "released",
+   "setting": {
+    "label": "2019–2020",
+    "year_from": 2019,
+    "year_to": 2020
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "prime",
+     "role": "primary",
+     "certainty": "confirmed",
+     "note": "nach der Crisis (ab Folge 10)"
+    },
+    {
+     "universe": "e90",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Crisis Teil 3"
+    },
+    {
+     "universe": "e203",
+     "role": "cameo",
+     "certainty": "confirmed",
+     "note": "Crisis Teil 3"
+    }
+   ],
+   "note": "Crisis on Infinite Earths Teil 3 (Folge 9)",
+   "multiverse_relevant": true
+  },
+  {
+   "id": "flash_s7",
+   "order": null,
+   "sort_date": "2021-02-23",
+   "section": null,
+   "title_de": "The Flash – Staffel 7",
+   "title_original": "The Flash (S7)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2021,
+   "release_date": "2021-02-23",
+   "status": "released",
+   "setting": {
+    "label": "2020–2021",
+    "year_from": 2020,
+    "year_to": 2021
+   },
+   "appearances": [
+    {
+     "universe": "prime",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false
+  },
+  {
+   "id": "flash_s8",
+   "order": null,
+   "sort_date": "2021-11-16",
+   "section": null,
+   "title_de": "The Flash – Staffel 8",
+   "title_original": "The Flash (S8)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2021,
+   "release_date": "2021-11-16",
+   "status": "released",
+   "setting": {
+    "label": "2021–2022",
+    "year_from": 2021,
+    "year_to": 2022
+   },
+   "appearances": [
+    {
+     "universe": "prime",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Fünfteiliges Event „Armageddon“ (Folgen 1–5) mit Gästen aus anderen Arrowverse-Serien",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "flash_s9",
+   "order": null,
+   "sort_date": "2023-02-08",
+   "section": null,
+   "title_de": "The Flash – Staffel 9",
+   "title_original": "The Flash (S9)",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "the_cw",
+   "release_year": 2023,
+   "release_date": "2023-02-08",
+   "status": "released",
+   "setting": {
+    "label": "2022–2023",
+    "year_from": 2022,
+    "year_to": 2023
+   },
+   "appearances": [
+    {
+     "universe": "prime",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Finale Staffel (13 Folgen); letzte Arrowverse-Staffel",
+   "multiverse_relevant": false
+  },
+  {
+   "id": "constantine_2014",
+   "order": null,
+   "sort_date": "2014-10-24",
+   "section": null,
+   "title_de": "Constantine",
+   "title_original": "Constantine",
+   "type": "series",
+   "franchise": "arrowverse",
+   "studio": "Warner Bros. Television",
+   "platform": "tv_other",
+   "release_year": 2014,
+   "release_date": "2014-10-24",
+   "status": "released",
+   "setting": {
+    "label": "2014–2015",
+    "year_from": 2014,
+    "year_to": 2015
+   },
+   "appearances": [
+    {
+     "universe": "e1",
+     "role": "primary",
+     "certainty": "confirmed",
+     "note": "nachträglich durch Arrow S4 und Legends of Tomorrow ins Arrowverse übernommen"
+    }
+   ],
+   "note": "NBC-Serie, eine Staffel (bis 13.02.2015); Matt Ryan spielt Constantine später in Arrow und Legends of Tomorrow",
+   "multiverse_relevant": false
+  }
+ ],
+ "relations": [
+  {
+   "id": "arrowverse-a-001",
+   "type": "continuation",
+   "from": "arrow_s1",
+   "to": "arrow_s2",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 2 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-002",
+   "type": "continuation",
+   "from": "arrow_s2",
+   "to": "arrow_s3",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 3 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-003",
+   "type": "continuation",
+   "from": "arrow_s3",
+   "to": "arrow_s4",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 4 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-004",
+   "type": "continuation",
+   "from": "arrow_s4",
+   "to": "arrow_s5",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 5 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-005",
+   "type": "continuation",
+   "from": "arrow_s5",
+   "to": "arrow_s6",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 6 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-006",
+   "type": "continuation",
+   "from": "arrow_s6",
+   "to": "arrow_s7",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 7 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-007",
+   "type": "continuation",
+   "from": "arrow_s7",
+   "to": "arrow_s8",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 8 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-008",
+   "type": "continuation",
+   "from": "flash_s1",
+   "to": "flash_s2",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 2 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-009",
+   "type": "continuation",
+   "from": "flash_s2",
+   "to": "flash_s3",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 3 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-010",
+   "type": "continuation",
+   "from": "flash_s3",
+   "to": "flash_s4",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 4 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-011",
+   "type": "continuation",
+   "from": "flash_s4",
+   "to": "flash_s5",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 5 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-012",
+   "type": "continuation",
+   "from": "flash_s5",
+   "to": "flash_s6",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 6 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-013",
+   "type": "continuation",
+   "from": "flash_s6",
+   "to": "flash_s7",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 7 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-014",
+   "type": "continuation",
+   "from": "flash_s7",
+   "to": "flash_s8",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 8 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-015",
+   "type": "continuation",
+   "from": "flash_s8",
+   "to": "flash_s9",
+   "from_universe": null,
+   "to_universe": null,
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Staffel 9 setzt fort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-016",
+   "type": "continuation",
+   "from": "arrow_s2",
+   "to": "flash_s1",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Barry Allen"
+   ],
+   "description": "Barry Allen wird in Arrow eingeführt; Flash-Pilotfolge knüpft an",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-017",
+   "type": "continuation",
+   "from": "flash_s1",
+   "to": "arrow_s3",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Barry Allen",
+    "Oliver Queen"
+   ],
+   "description": "Crossover „Flash vs. Arrow“: The Flash S1 F8 → Arrow S3 F8",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-018",
+   "type": "continuation",
+   "from": "arrow_s3",
+   "to": "legends_s1",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Ray Palmer"
+   ],
+   "description": "Ray Palmer/The Atom wird eingeführt",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-019",
+   "type": "continuation",
+   "from": "flash_s1",
+   "to": "legends_s1",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Firestorm",
+    "Captain Cold",
+    "Heat Wave"
+   ],
+   "description": "Spätere Legends-Mitglieder werden eingeführt",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-020",
+   "type": "continuation",
+   "from": "flash_s2",
+   "to": "arrow_s4",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Vandal Savage",
+    "Hawkgirl",
+    "Hawkman"
+   ],
+   "description": "Crossover „Heroes Join Forces“: The Flash S2 F8 → Arrow S4 F8",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-021",
+   "type": "continuation",
+   "from": "arrow_s4",
+   "to": "legends_s1",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Vandal Savage",
+    "Hawkgirl",
+    "Hawkman",
+    "Sara Lance"
+   ],
+   "description": "„Heroes Join Forces“ dient als Vorgeschichte zu Legends of Tomorrow",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-022",
+   "type": "crossover",
+   "from": "flash_s2",
+   "to": "supergirl_s1",
+   "from_universe": "e1",
+   "to_universe": "e38",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Barry Allen",
+    "Kara Danvers"
+   ],
+   "description": "„World’s Finest“ (Supergirl S1 F18): Barry landet versehentlich auf Karas Erde",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-023",
+   "type": "crossover",
+   "from": "flash_s2",
+   "to": "arrow_s5",
+   "from_universe": "e2a",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Black Siren"
+   ],
+   "description": "Laurel von Erde-2 (Black Siren) kommt nach Erde-1",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-024",
+   "type": "crossover",
+   "from": "flash_s3",
+   "to": "supergirl_s2",
+   "from_universe": "e1",
+   "to_universe": "e38",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Barry Allen",
+    "Cisco Ramon",
+    "Kara Danvers"
+   ],
+   "description": "Crossover „Invasion!“: Barry und Cisco holen Kara von Erde-38 (Ende Supergirl S2 F8)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-025",
+   "type": "continuation",
+   "from": "flash_s3",
+   "to": "arrow_s5",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Dominators"
+   ],
+   "description": "„Invasion!“ Teil 1 (The Flash S3 F8) → Teil 2 (Arrow S5 F8)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-026",
+   "type": "continuation",
+   "from": "arrow_s5",
+   "to": "legends_s2",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Dominators"
+   ],
+   "description": "„Invasion!“ Teil 2 → Teil 3 (Legends S2 F7)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-027",
+   "type": "crossover",
+   "from": "flash_s3",
+   "to": "supergirl_s2",
+   "from_universe": "e1",
+   "to_universe": "e38",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Kara Danvers",
+    "Mon-El",
+    "Music Meister"
+   ],
+   "description": "Musical-Crossover „Duet“: Supergirl S2 F16 → The Flash S3 F17, Kara kommt nach Erde-1",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-028",
+   "type": "crossover",
+   "from": "supergirl_s3",
+   "to": "arrow_s6",
+   "from_universe": "e38",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Kara Danvers",
+    "Alex Danvers"
+   ],
+   "description": "Crisis on Earth-X Teil 1 (Supergirl S3 F8) → Teil 2 (Arrow S6 F8): Kara reist zur Hochzeit nach Erde-1, Erde-X-Nazis greifen an",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-029",
+   "type": "crossover",
+   "from": "supergirl_s3",
+   "to": "flash_s4",
+   "from_universe": "e38",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Kara Danvers",
+    "Overgirl"
+   ],
+   "description": "Crisis on Earth-X Teil 3 (The Flash S4 F8)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-030",
+   "type": "continuation",
+   "from": "flash_s4",
+   "to": "legends_s3",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Citizen Cold",
+    "The Ray"
+   ],
+   "description": "Crisis on Earth-X Teil 3 → Teil 4 (Legends S3 F8)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-031",
+   "type": "crossover",
+   "from": "flash_1990",
+   "to": "flash_s5",
+   "from_universe": "e90",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Barry Allen (John Wesley Shipp)"
+   ],
+   "description": "Elseworlds Teil 1: der Flash von Erde-90 warnt vor dem Monitor",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-032",
+   "type": "crossover",
+   "from": "flash_s5",
+   "to": "supergirl_s4",
+   "from_universe": "e1",
+   "to_universe": "e38",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Barry Allen",
+    "Oliver Queen"
+   ],
+   "description": "Elseworlds Teil 1: Barry und Oliver suchen Kara auf Erde-38",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-033",
+   "type": "continuation",
+   "from": "flash_s5",
+   "to": "arrow_s7",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Barry Allen",
+    "Oliver Queen",
+    "John Deegan"
+   ],
+   "description": "Elseworlds Teil 1 (The Flash S5 F9) → Teil 2 (Arrow S7 F9)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-034",
+   "type": "crossover",
+   "from": "supergirl_s4",
+   "to": "arrow_s7",
+   "from_universe": "e38",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Kara Danvers",
+    "Clark Kent",
+    "Lois Lane"
+   ],
+   "description": "Elseworlds Teil 2: Kara, Clark und Lois auf Erde-1 (Gotham)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-035",
+   "type": "continuation",
+   "from": "arrow_s7",
+   "to": "batwoman_s1",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Kate Kane"
+   ],
+   "description": "Kate Kane/Batwoman wird in Elseworlds Teil 2 eingeführt",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-036",
+   "type": "continuation",
+   "from": "flash_s5",
+   "to": "flash_s6",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Monitor"
+   ],
+   "description": "Elseworlds kündigt die Crisis an",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-037",
+   "type": "reference",
+   "from": "flash_s1",
+   "to": "flash_s6",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "archive_footage",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Barry Allen"
+   ],
+   "description": "Zeitungsartikel aus 2024 im Finale von S1 deutet die Crisis an",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-038",
+   "type": "crossover",
+   "from": "supergirl_s5",
+   "to": "batwoman_s1",
+   "from_universe": "e38",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Crisis on Infinite Earths Teil 1 (Supergirl S5 F9) → Teil 2 (Batwoman S1 F9)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-039",
+   "type": "continuation",
+   "from": "batwoman_s1",
+   "to": "flash_s6",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Crisis Teil 2 → Teil 3 (The Flash S6 F9)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-040",
+   "type": "continuation",
+   "from": "flash_s6",
+   "to": "arrow_s8",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Crisis Teil 3 → Teil 4 (Arrow S8 F8)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-041",
+   "type": "continuation",
+   "from": "arrow_s8",
+   "to": "legends_s5",
+   "from_universe": "prime",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Crisis Teil 4 → Teil 5 (Legends of Tomorrow, 14.01.2020)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-042",
+   "type": "crossover",
+   "from": "supergirl_s5",
+   "to": "arrow_s8",
+   "from_universe": "e38",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": true,
+   "characters": [
+    "Kara Danvers"
+   ],
+   "description": "Erde-38 geht in Erde-Prime auf",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-043",
+   "type": "crossover",
+   "from": "flash_1990",
+   "to": "flash_s6",
+   "from_universe": "e90",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Barry Allen (John Wesley Shipp)"
+   ],
+   "description": "Der Flash von Erde-90 in Crisis Teil 1 und 3",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-044",
+   "type": "crossover",
+   "from": "black_lightning_s3",
+   "to": "flash_s6",
+   "from_universe": null,
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Jefferson Pierce"
+   ],
+   "description": "Black Lightning schließt sich in der Crisis den Helden an; seine Welt geht in Erde-Prime auf",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-045",
+   "type": "reference",
+   "from": "batman_1966_series",
+   "to": "supergirl_s5",
+   "from_universe": "e66",
+   "to_universe": "e66",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Dick Grayson (Burt Ward)"
+   ],
+   "description": "Crisis Teil 1: Cameo auf Erde-66",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-046",
+   "type": "reference",
+   "from": "batman_1989",
+   "to": "supergirl_s5",
+   "from_universe": "e89",
+   "to_universe": "e89",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Alexander Knox (Robert Wuhl)"
+   ],
+   "description": "Crisis Teil 1: Cameo auf Erde-89",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-047",
+   "type": "reference",
+   "from": "titans_s2",
+   "to": "supergirl_s5",
+   "from_universe": "e9",
+   "to_universe": "e9",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Hawk",
+    "Jason Todd"
+   ],
+   "description": "Crisis Teil 1: Cameo auf Erde-9",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-048",
+   "type": "crossover",
+   "from": "superman_returns",
+   "to": "batwoman_s1",
+   "from_universe": "e96",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Clark Kent (Brandon Routh)"
+   ],
+   "description": "Crisis Teil 2: Superman von Erde-96 („Kingdom Come“-Look) schließt sich den Helden an",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-049",
+   "type": "reference",
+   "from": "smallville",
+   "to": "batwoman_s1",
+   "from_universe": "e167",
+   "to_universe": "e167",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Clark Kent (Tom Welling)",
+    "Lois Lane (Erica Durance)"
+   ],
+   "description": "Crisis Teil 2: Besuch auf Erde-167",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-050",
+   "type": "reference",
+   "from": "lucifer",
+   "to": "batwoman_s1",
+   "from_universe": "e666",
+   "to_universe": "e666",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Lucifer Morningstar (Tom Ellis)"
+   ],
+   "description": "Crisis Teil 2: Constantine, Mia und Diggle treffen Lucifer auf Erde-666",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-051",
+   "type": "reference",
+   "from": "birds_of_prey_2002",
+   "to": "flash_s6",
+   "from_universe": "e203",
+   "to_universe": "e203",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Helena Kyle (Ashley Scott)",
+    "Barbara Gordon (Dina Meyer)"
+   ],
+   "description": "Crisis Teil 3: Cameo auf Erde-203",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-052",
+   "type": "crossover",
+   "from": "justice_league",
+   "to": "arrow_s8",
+   "from_universe": "dceu",
+   "to_universe": "e1",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Barry Allen (Ezra Miller)"
+   ],
+   "description": "Crisis Teil 4: die beiden Barrys begegnen sich in der Speed Force",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-053",
+   "type": "reference",
+   "from": "swamp_thing_2019",
+   "to": "arrow_s8",
+   "from_universe": "e19",
+   "to_universe": "e19",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Swamp Thing"
+   ],
+   "description": "Crisis Teil 4: Erde-19 im Wiedergeburts-Montage",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-054",
+   "type": "reference",
+   "from": "doom_patrol_s1",
+   "to": "arrow_s8",
+   "from_universe": "e21",
+   "to_universe": "e21",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Doom Patrol"
+   ],
+   "description": "Crisis Teil 4: Erde-21 im Wiedergeburts-Montage",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-055",
+   "type": "reference",
+   "from": "arrow_s8",
+   "to": "stargirl_s1",
+   "from_universe": "e2",
+   "to_universe": "e2",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Stargirl",
+    "JSA"
+   ],
+   "description": "Erde-2 von Stargirl erscheint im Wiedergeburts-Montage, Monate vor Serienstart",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-056",
+   "type": "reference",
+   "from": "flash_s2",
+   "to": "arrow_s8",
+   "from_universe": "e2a",
+   "to_universe": "e2a",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [],
+   "description": "Erde-2 aus The Flash S2 wird in Arrow S8 Folge 1 zerstört",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-057",
+   "type": "continuation",
+   "from": "arrow_s8",
+   "to": "flash_s8",
+   "from_universe": "prime",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Mia Queen"
+   ],
+   "description": "Armageddon: Mia Queen kehrt zurück",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-058",
+   "type": "continuation",
+   "from": "legends_s5",
+   "to": "flash_s8",
+   "from_universe": "prime",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Ray Palmer",
+    "Ryan Choi",
+    "Damien Darhk"
+   ],
+   "description": "Armageddon: Gäste aus Legends/Crisis",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-059",
+   "type": "continuation",
+   "from": "batwoman_s3",
+   "to": "flash_s8",
+   "from_universe": "prime",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Ryan Wilder"
+   ],
+   "description": "Armageddon: Batwoman hilft Team Flash",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-060",
+   "type": "continuation",
+   "from": "black_lightning_s4",
+   "to": "flash_s8",
+   "from_universe": "prime",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Jefferson Pierce"
+   ],
+   "description": "Armageddon: Black Lightning hilft Team Flash",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-061",
+   "type": "continuation",
+   "from": "supergirl_s6",
+   "to": "flash_s8",
+   "from_universe": "prime",
+   "to_universe": "prime",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Alex Danvers"
+   ],
+   "description": "Armageddon: Alex Danvers als Sentinel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-062",
+   "type": "reference",
+   "from": "arrow_s8",
+   "to": "flash_s9",
+   "from_universe": "prime",
+   "to_universe": "prime",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Oliver Queen"
+   ],
+   "description": "Stephen Amell kehrt in der letzten Staffel ein letztes Mal als Oliver zurück",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-063",
+   "type": "continuation",
+   "from": "constantine_2014",
+   "to": "arrow_s4",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "John Constantine"
+   ],
+   "description": "Arrow S4 F5 „Haunted“: Constantine hilft bei Saras Seele, holt ihn ins Arrowverse",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "arrowverse-a-064",
+   "type": "continuation",
+   "from": "constantine_2014",
+   "to": "legends_s3",
+   "from_universe": "e1",
+   "to_universe": "e1",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "John Constantine"
+   ],
+   "description": "Constantines Schuld wegen Astra (aus der NBC-Serie) wird in Legends fortgeführt; ab S4 Hauptfigur",
+   "certainty": "confirmed"
+  }
+ ]
+}

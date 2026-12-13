@@ -1,0 +1,177 @@
+{
+  "part": "klassik",
+  "corrections": [
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_title",
+      "target": "wonder_woman_1975",
+      "patch": {
+        "id": "wonder_woman_1975", "insert_after": "batman_1966", "section": 1,
+        "title_de": "Wonder Woman", "title_original": "Wonder Woman",
+        "type": "series", "franchise": "other_series", "studio": "Douglas S. Cramer Company / Warner Bros. Television",
+        "platform": "abc", "release_year": 1975, "release_date": "1975-11-07", "status": "released",
+        "setting": {"label": "1942–1945 (Staffel 1), 1977–1979 (Staffel 2–3)", "year_from": 1942, "year_to": 1979},
+        "appearances": [{"universe": "solo", "role": "primary", "certainty": "confirmed"}],
+        "note": "Pilotfilm 07.11.1975, 3 Staffeln bis 1979. Staffel 1 auf ABC, Staffel 2–3 auf CBS als 'The New Adventures of Wonder Woman'. Keine offizielle Erd-Nummer.",
+        "multiverse_relevant": false,
+        "links_hint": {"imdb_id": "tt0074074"},
+        "characters_hint": ["Diana Prince / Wonder Woman (Lynda Carter)", "Steve Trevor (Lyle Waggoner)", "Etta Candy (Beatrice Colen, Staffel 1)"]
+      },
+      "reason": "Große, langlebige DC-Realserie (60 Folgen) im Zeitraum der Sektion 'Klassiker' fehlt komplett, obwohl Steel, Birds of Prey und Flash 1990 drin sind. Zudem Bezug zu Wonder Woman 1984 (Lynda-Carter-Cameo, siehe add_relation).",
+      "confidence": "high",
+      "source": "https://en.wikipedia.org/wiki/Wonder_Woman_(TV_series)"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_relation",
+      "target": "wonder_woman_1975->wonder_woman_1984",
+      "patch": {
+        "type": "reference", "from": "wonder_woman_1975", "to": "wonder_woman_1984",
+        "from_universe": "solo", "to_universe": "dceu", "mechanism": "post_credit", "strength": "helpful", "spoiler": true,
+        "characters": ["Asteria (Lynda Carter)"],
+        "description": "Mid-Credit-Szene: Lynda Carter, die Wonder Woman der 70er-Serie, hat einen Gastauftritt (als andere Figur).",
+        "certainty": "confirmed"
+      },
+      "reason": "Bekanntester Brückenschlag der 70er-Serie ins DCEU; nur sinnvoll, wenn wonder_woman_1975 aufgenommen wird.",
+      "confidence": "high",
+      "source": "https://www.thewrap.com/wonder-woman-1984-mid-credits-scene-explained-who-is-asteria/"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_title",
+      "target": "superboy_1988",
+      "patch": {
+        "id": "superboy_1988", "insert_after": "superman_iv", "section": 1,
+        "title_de": "Superboy", "title_original": "Superboy",
+        "type": "series", "franchise": "other_series", "studio": "Alexander & Ilya Salkind / Viacom",
+        "platform": "tv_other", "release_year": 1988, "release_date": "1988-10-08", "status": "released",
+        "setting": {"label": "1988–1992 (Shuster University, später Bureau for Extra-Normal Matters)", "year_from": 1988, "year_to": 1992},
+        "appearances": [{"universe": "solo", "role": "primary", "certainty": "confirmed"}],
+        "note": "4 Staffeln, 100 Folgen, US-Syndication (ab Staffel 3 als 'The Adventures of Superboy'). Salkind-Produktion, aber keine Kontinuität mit den Reeve-Filmen. Deutscher Titel nicht verifiziert.",
+        "multiverse_relevant": false,
+        "characters_hint": ["Clark Kent / Superboy (John Haymes Newton, Staffel 1; Gerard Christopher ab Staffel 2)", "Lana Lang (Stacy Haiduk)", "Lex Luthor (Scott James Wells; Sherman Howard)"]
+      },
+      "reason": "100-Folgen-Realserie zwischen Superman IV und Lois & Clark fehlt; im Scope 'große Realserien bis 2012'.",
+      "confidence": "high",
+      "source": "https://en.wikipedia.org/wiki/Superboy_(TV_series)"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_title",
+      "target": "swamp_thing_1990",
+      "patch": {
+        "id": "swamp_thing_1990", "insert_after": "batman_1989", "section": 1,
+        "title_de": "Swamp Thing", "title_original": "Swamp Thing",
+        "type": "series", "franchise": "standalone", "studio": "BBK Productions / Batfilm Productions",
+        "platform": "tv_other", "release_year": 1990, "release_date": "1990-07-27", "status": "released",
+        "setting": {"label": "1990–1993 (Sümpfe von Louisiana)", "year_from": 1990, "year_to": 1993},
+        "appearances": [{"universe": "solo", "role": "primary", "certainty": "confirmed"}],
+        "note": "3 Staffeln, 72 Folgen auf USA Network. Dick Durock spielt wie in den beiden Filmen Swamp Thing. Deutscher Titel nicht verifiziert.",
+        "multiverse_relevant": false
+      },
+      "reason": "Langlebige DC-Realserie (72 Folgen) fehlt; inhaltlich lose Fortführung der Kinofilme mit demselben Swamp-Thing-Darsteller. Optional zusätzlich relation return_of_swamp_thing -> swamp_thing_1990 (reference, plot, helpful, certainty unconfirmed, characters ['Swamp Thing (Dick Durock)']).",
+      "confidence": "high",
+      "source": "https://en.wikipedia.org/wiki/Swamp_Thing_(1990_TV_series)"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_title",
+      "target": "adventures_of_superman",
+      "patch": {
+        "id": "adventures_of_superman", "insert_before": "batman_1966_series", "section": 1,
+        "title_de": "Adventures of Superman", "title_original": "Adventures of Superman",
+        "type": "series", "franchise": "other_series", "studio": "Lippert Pictures / National Comics",
+        "platform": "tv_other", "release_year": 1952, "release_date": "1952-09-19", "status": "released",
+        "setting": {"label": "1950er (Metropolis)", "year_from": 1952, "year_to": 1958},
+        "appearances": [{"universe": "solo", "role": "primary", "certainty": "confirmed"}],
+        "note": "6 Staffeln, 104 Folgen, US-Syndication. George Reeves' Superman ist im Chronobowl von The Flash (2023) zu sehen. Deutscher Titel nicht verifiziert.",
+        "multiverse_relevant": true
+      },
+      "reason": "Erste große DC-Realserie fehlt, obwohl sie (wie Reeve, West, Slater) im Chronobowl von The Flash 2023 auftaucht. Falls bewusst erst ab 1966 erfasst wird: Sektion-1-Beschreibung so lassen und diesen Punkt verwerfen, aber dann im meta-Hinweis den Scope-Beginn 1966 nennen. Bei Aufnahme passende relation adventures_of_superman -> flash_2023 (crossover, cameo, helpful, spoiler true, characters ['Superman (George Reeves)'], certainty confirmed) und Sektion 1 auf 'Klassiker (1952–1997)' anpassen.",
+      "confidence": "medium",
+      "source": "https://en.wikipedia.org/wiki/Adventures_of_Superman_(TV_series)"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_title",
+      "target": "shazam_1974",
+      "patch": {
+        "id": "shazam_1974", "insert_after": "batman_1966", "section": 1,
+        "title_de": "Shazam!", "title_original": "Shazam!",
+        "type": "series", "franchise": "other_series", "studio": "Filmation",
+        "platform": "cbs", "release_year": 1974, "release_date": "1974-09-07", "status": "released",
+        "setting": {"label": "1970er", "year_from": 1974, "year_to": 1977},
+        "appearances": [{"universe": "solo", "role": "primary", "certainty": "confirmed"}],
+        "note": "3 Staffeln, 28 Folgen (Samstagvormittag-Realserie). Deutscher Titel nicht verifiziert.",
+        "multiverse_relevant": false
+      },
+      "reason": "Live-Action-DC-Serie im Klassik-Zeitraum fehlt (kleiner als Wonder Woman/Superboy, daher nur medium).",
+      "confidence": "medium",
+      "source": "https://en.wikipedia.org/wiki/Shazam!_(TV_series)"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_title",
+      "target": "v_for_vendetta",
+      "patch": {
+        "id": "v_for_vendetta", "insert_after": "batman_begins", "section": 2,
+        "title_de": "V wie Vendetta", "title_original": "V for Vendetta",
+        "type": "film", "franchise": "standalone", "studio": "Warner Bros. / Virtual Studios / Silver Pictures",
+        "platform": "cinema", "release_year": 2006, "release_date": "2006-03-17", "status": "released",
+        "setting": {"label": "Dystopisches Großbritannien, um 2020", "year_from": 2020, "year_to": 2020},
+        "appearances": [{"universe": "solo", "role": "primary", "certainty": "confirmed"}],
+        "note": "Nach dem DC/Vertigo-Comic von Alan Moore und David Lloyd.",
+        "multiverse_relevant": false,
+        "links_hint": {"imdb_id": "tt0434409"}
+      },
+      "reason": "Inkonsistenter Scope: Constantine (Vertigo) und Watchmen (Alan Moore) sind drin, V for Vendetta (DC/Vertigo, Alan Moore) fehlt. Falls Vertigo-/Nicht-Superhelden-Verfilmungen bewusst ausgeschlossen sind, müsste Constantine konsequenterweise raus; sonst gehört V wie Vendetta rein (RED 2010 und The Losers 2010 wären dann ebenfalls zu prüfen).",
+      "confidence": "medium",
+      "source": "https://en.wikipedia.org/wiki/V_for_Vendetta_(film)"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "add_appearance",
+      "target": "batwoman_s1",
+      "patch": {"universe": "e96", "role": "cameo", "certainty": "confirmed", "note": "Brandon Rouths Superman von Erde-96 (Superman Returns), Crisis Teil 2"},
+      "reason": "Relation r067 (superman_returns -> batwoman_s1) behauptet den Erde-96-Superman in Crisis Teil 2, aber batwoman_s1 hat keine e96-Appearance; Erde-96 wurde genau in dieser Folge eingeführt (Clark, Lois und Iris reisen nach Erde-96). Sonst fehlt die Lane-Markierung auf der Zeitleiste.",
+      "confidence": "high",
+      "source": "https://comicbook.com/dc/news/crisis-on-infinite-earths-part-2-brandon-routh-superman"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "fix_relation",
+      "target": "r072",
+      "patch": {"characters": ["Helena Kyle (Ashley Scott)"], "description": "Crisis Teil 3: Cameo der Huntress auf Erde-203"},
+      "reason": "Nur Ashley Scott (Huntress) kehrte für den Cameo zurück; Dina Meyer (Oracle) war nicht dabei. Die Szene zeigt nur Huntress auf den Dächern von New Gotham.",
+      "confidence": "medium",
+      "source": "https://comicbook.com/dc/news/all-the-crisis-on-infinite-earths-cameos-so-far-/"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "fix_relation",
+      "target": "r071",
+      "patch": {"description": "Crisis Teil 3: der Flash von Erde-90 kehrt zurück"},
+      "reason": "Der Erde-90-Flash tritt in Crisis Teil 3 (The Flash S6E9) auf, nicht in Teil 1 (Supergirl S5E9); IMDb führt John Wesley Shipp nur für Teil 3. Die alte Beschreibung verweist zudem auf eine Folge außerhalb von flash_s6. Das Opfer des Erde-90-Barry bleibt aus dem Text heraus (spoiler: true bleibt).",
+      "confidence": "medium",
+      "source": "https://tvline.com/2019/12/10/crisis-on-infinite-earths-recap-part-3-earth-one-destroyed-lucifer-cameo/"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "fix_title",
+      "target": "superman_ii",
+      "patch": {"release_date": "1980-12-04", "note": "Weltpremiere 04.12.1980 (Australien/Europa), US-Kinostart 19.06.1981, deutscher Kinostart Anfang April 1981. 2006 erschien zusätzlich der Richard Donner Cut."},
+      "reason": "release_year (1980) und release_date (1981-06-19) widersprechen sich; es ist der einzige Titel im Datensatz mit dieser Abweichung. Entweder Datum auf den Erststart 1980-12-04 setzen (empfohlen, passt zum üblichen Titeljahr 1980), oder release_year auf 1981 ändern. Die Reihenfolge bleibt in beiden Fällen gleich.",
+      "confidence": "medium",
+      "source": "https://en.wikipedia.org/wiki/Superman_II"
+    },
+    {
+      "file": "dc-multiverse.json",
+      "op": "fix_title",
+      "target": "steel_1997",
+      "patch": {"title_de": "Steel – Der stählerne Held", "note": "Deutscher Titel laut Moviepilot/TMDB; die FSK führt den Film als 'Steel Man'."},
+      "reason": "title_de 'Steel' ist als unverifiziert markiert; der deutsche Verleih-/Videotitel ist 'Steel – Der stählerne Held' (media-a.json nennt diesen TMDB-DE-Titel bereits).",
+      "confidence": "medium",
+      "source": "https://www.moviepilot.de/movies/steel-man"
+    }
+  ]
+}

@@ -1,0 +1,6758 @@
+{
+  "meta": {
+    "title": "DC-Multiversum – Watch-Zeitleiste",
+    "version": "1.0",
+    "as_of": "2026-12-13",
+    "language": "de",
+    "order_field": "order = empfohlene Schaureihenfolge (1 = zuerst); Serien je Staffel nach Staffelstart",
+    "enums": {
+      "type": [
+        "film",
+        "series",
+        "short",
+        "animated_series",
+        "special"
+      ],
+      "franchise": [
+        "reeve_superman",
+        "batman_66",
+        "burton_schumacher",
+        "nolan",
+        "dceu",
+        "arrowverse",
+        "smallville",
+        "elseworlds_reeves",
+        "joker",
+        "dcu",
+        "dc_streaming",
+        "standalone",
+        "other_series"
+      ],
+      "platform": [
+        "cinema",
+        "the_cw",
+        "fox",
+        "cbs",
+        "abc",
+        "wb_network",
+        "max",
+        "dc_universe",
+        "netflix",
+        "tv_other"
+      ],
+      "appearance.role": [
+        "primary",
+        "secondary",
+        "cameo",
+        "reference"
+      ],
+      "certainty": [
+        "confirmed",
+        "unconfirmed",
+        "disputed",
+        "announced"
+      ],
+      "relation.type": [
+        "continuation",
+        "crossover",
+        "reference"
+      ],
+      "relation.mechanism": [
+        "plot",
+        "post_credit",
+        "cameo",
+        "dialogue",
+        "archive_footage",
+        "re_release_scene"
+      ],
+      "relation.strength": [
+        "essential",
+        "helpful"
+      ],
+      "universe.kind": [
+        "universe",
+        "timeline",
+        "meta"
+      ],
+      "universe.designation_source": [
+        "official_film",
+        "official_series",
+        "official_dc",
+        "handbook",
+        null
+      ]
+    },
+    "labels": {
+      "type": {
+        "film": "Film",
+        "series": "Serie",
+        "short": "Kurzfilm",
+        "animated_series": "Animationsserie",
+        "special": "Special"
+      },
+      "platform": {
+        "cinema": "Kino",
+        "the_cw": "The CW",
+        "fox": "FOX",
+        "cbs": "CBS",
+        "abc": "ABC",
+        "wb_network": "The WB",
+        "max": "HBO/Max",
+        "dc_universe": "DC Universe",
+        "netflix": "Netflix",
+        "tv_other": "Sonstiges TV"
+      },
+      "franchise": {
+        "reeve_superman": "Reeve-Superman",
+        "batman_66": "Batman 1966",
+        "burton_schumacher": "Burton/Schumacher-Batman",
+        "nolan": "Nolan-Trilogie",
+        "dceu": "DCEU",
+        "arrowverse": "Arrowverse",
+        "smallville": "Smallville",
+        "elseworlds_reeves": "Elseworlds: The Batman",
+        "joker": "Joker",
+        "dcu": "DCU",
+        "dc_streaming": "DC-Streamingserien",
+        "standalone": "Einzelfilme",
+        "other_series": "Weitere Serien"
+      }
+    }
+  },
+  "sections": [
+    {
+      "id": 1,
+      "title": "Klassiker (1952–1997)",
+      "description": "George Reeves' und Christopher Reeves Superman, Adam Wests Batman, Lynda Carters Wonder Woman, Burtons und Schumachers Batman, The Flash von 1990."
+    },
+    {
+      "id": 2,
+      "title": "Neue Anfänge (1998–2012)",
+      "description": "Smallville, Superman Returns und Nolans Dark-Knight-Trilogie."
+    },
+    {
+      "id": 3,
+      "title": "Arrowverse & DCEU (2012–2017)",
+      "description": "Arrow, The Flash und Supergirl bauen das Arrowverse, Man of Steel startet das DCEU."
+    },
+    {
+      "id": 4,
+      "title": "Krise der Welten (2018–2021)",
+      "description": "Crisis on Infinite Earths verbindet fast alle DC-Welten; aus Erde-1 wird Erde-Prime."
+    },
+    {
+      "id": 5,
+      "title": "Neues DCU & Elseworlds (2022–2028)",
+      "description": "Das DCEU endet, The Batman und Joker laufen eigenständig, James Gunns DCU beginnt."
+    }
+  ],
+  "universes": [
+    {
+      "id": "e66",
+      "label": "Erde-66",
+      "description": "Batman 1966 (Adam West)",
+      "color": "#ffee00",
+      "designation": "Erde-66",
+      "number": 66,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "Bezeichnung aus Crisis on Infinite Earths (2019, Teil 1)."
+    },
+    {
+      "id": "e89",
+      "label": "Erde-89",
+      "description": "Burton/Schumacher-Batman",
+      "color": "#8855aa",
+      "designation": "Erde-89",
+      "number": 89,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "Bezeichnung aus Crisis on Infinite Earths (2019, Teil 1, Alexander Knox). Die Schumacher-Filme hängen lose an (gleicher Alfred, gleicher Gordon)."
+    },
+    {
+      "id": "e96",
+      "label": "Erde-96",
+      "description": "Reeve-Superman · Superman Returns",
+      "color": "#2f7bff",
+      "designation": "Erde-96",
+      "number": 96,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "Bezeichnung aus Crisis on Infinite Earths (2019, Teil 2); benannt nach Superman Returns (2006), das an Superman I/II anknüpft. Superman III/IV und Supergirl (1984) spielen in derselben Reeve-Kontinuität, werden von Superman Returns aber übergangen."
+    },
+    {
+      "id": "e90",
+      "label": "Erde-90",
+      "description": "The Flash (1990)",
+      "color": "#ff2200",
+      "designation": "Erde-90",
+      "number": 90,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "Bezeichnung aus dem Arrowverse-Crossover Elseworlds (2018)."
+    },
+    {
+      "id": "e167",
+      "label": "Erde-167",
+      "description": "Smallville",
+      "color": "#00ffff",
+      "designation": "Erde-167",
+      "number": 167,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "Bezeichnung aus Crisis on Infinite Earths (2019, Teil 2)."
+    },
+    {
+      "id": "e203",
+      "label": "Erde-203",
+      "description": "Birds of Prey (2002)",
+      "color": "#ff66dd",
+      "designation": "Erde-203",
+      "number": 203,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "Bezeichnung aus Crisis on Infinite Earths (2019, Teil 3)."
+    },
+    {
+      "id": "e2a",
+      "label": "Erde-2 · Arrowverse",
+      "description": "Zooms Erde aus The Flash S2",
+      "color": "#ffdd88",
+      "designation": "Erde-2",
+      "number": 2,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "Vor-Crisis-Erde-2 (Harrison Wells, Zoom, Black Siren); in Arrow S8 Folge 1 zerstört. Nicht identisch mit der Nach-Crisis-Erde-2 von Stargirl.",
+      "ends_at": "arrow_s8"
+    },
+    {
+      "id": "ex",
+      "label": "Erde-X",
+      "description": "Nazi-Welt aus Crisis on Earth-X",
+      "color": "#aa4466",
+      "designation": "Erde-X",
+      "number": null,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "Freedom Fighters, Overgirl, Dark Arrow; ohne eigene Serie (Animationsserie Freedom Fighters: The Ray nicht erfasst)."
+    },
+    {
+      "id": "e1",
+      "label": "Erde-1",
+      "description": "Arrowverse bis zur Crisis",
+      "color": "#11bb33",
+      "designation": "Erde-1",
+      "number": 1,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "Heimat von Arrow, The Flash, Legends (S1–S4) und Batwoman (S1 bis Folge 9); geht in der Crisis on Infinite Earths (2019/20) in Erde-Prime auf. Die NBC-Serie Constantine wurde nachträglich hier verortet.",
+      "ends_at": "arrow_s8"
+    },
+    {
+      "id": "prime",
+      "label": "Erde-Prime",
+      "description": "Arrowverse nach der Crisis",
+      "color": "#ffffff",
+      "designation": "Erde-Prime",
+      "number": null,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "Neue Hauptwelt aus Erde-1, Erde-38 und der Black-Lightning-Erde. Die Crisis läuft quer durch Supergirl S5, Batwoman S1, The Flash S6, Arrow S8 und Legends S5; diese Staffeln liegen daher auf beiden Spuren.",
+      "branch": {
+        "from_universe": "e1",
+        "at_title": "arrow_s8",
+        "event": "Crisis on Infinite Earths Teil 4: Das Multiversum wird neu erschaffen, Erde-1, Erde-38 und Black Lightnings Welt verschmelzen"
+      }
+    },
+    {
+      "id": "e38",
+      "label": "Erde-38",
+      "description": "Supergirl-Welt bis zur Crisis",
+      "color": "#22ccff",
+      "designation": "Erde-38",
+      "number": 38,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "Supergirl S1–S5 (bis Crisis Teil 1); geht in Erde-Prime auf.",
+      "ends_at": "arrow_s8"
+    },
+    {
+      "id": "bl",
+      "label": "Black-Lightning-Erde",
+      "description": "Freeland auf einer eigenen Erde",
+      "color": "#88ff00",
+      "designation": "Erde ohne Nummer",
+      "number": null,
+      "designation_source": null,
+      "kind": "universe",
+      "note": "In der Crisis nur als unbenannte Erde gezeigt; verschmilzt mit Erde-Prime.",
+      "ends_at": "arrow_s8"
+    },
+    {
+      "id": "sl",
+      "label": "Superman-&-Lois-Erde",
+      "description": "Eigene Erde der Serie Superman & Lois",
+      "color": "#dd3344",
+      "designation": null,
+      "number": null,
+      "designation_source": null,
+      "kind": "universe",
+      "note": "Anfangs als Erde-Prime gedacht; in S2 ('Waiting for Superman') als eigene Erde etabliert."
+    },
+    {
+      "id": "bizarro",
+      "label": "Bizarro-Welt",
+      "description": "Spiegel-Erde aus Superman & Lois S2",
+      "color": "#ddbbee",
+      "designation": "Bizarro-Welt",
+      "number": null,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "Gespiegelte Parallelerde mit Bizarro und Ally Allston."
+    },
+    {
+      "id": "e2",
+      "label": "Erde-2",
+      "description": "Stargirl",
+      "color": "#ffaa00",
+      "designation": "Erde-2",
+      "number": 2,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "Stargirls Welt wird in Crisis Teil 5 als Erde-2 gezeigt. Achtung: Vor Crisis war Erde-2 im Arrowverse die Welt von Harrison Wells/Zoom (The Flash S2) – andere Welt, gleiche Nummer."
+    },
+    {
+      "id": "e9",
+      "label": "Erde-9",
+      "description": "Titans",
+      "color": "#b45cff",
+      "designation": "Erde-9",
+      "number": 9,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "In Crisis on Infinite Earths (2019/20) als Erde-9 benannt."
+    },
+    {
+      "id": "e21",
+      "label": "Erde-21",
+      "description": "Doom Patrol",
+      "color": "#00eeaa",
+      "designation": "Erde-21",
+      "number": 21,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "In Crisis on Infinite Earths Teil 5 als Erde-21 benannt; damit getrennt von der Titans-Welt."
+    },
+    {
+      "id": "e19",
+      "label": "Erde-19",
+      "description": "Swamp Thing (2019)",
+      "color": "#7f9a2e",
+      "designation": "Erde-19",
+      "number": 19,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "In Crisis on Infinite Earths Teil 5 als Erde-19 benannt. Die Vor-Crisis-Erde-19 aus The Flash S3/S4 (H. R. Wells, Gypsy) ist nicht als eigene Spur erfasst."
+    },
+    {
+      "id": "e666",
+      "label": "Erde-666",
+      "description": "Lucifer",
+      "color": "#ff2288",
+      "designation": "Erde-666",
+      "number": 666,
+      "designation_source": "official_series",
+      "kind": "universe",
+      "note": "In Crisis on Infinite Earths Teil 3 (The Flash S6E9) als Erde-666 benannt."
+    },
+    {
+      "id": "dceu",
+      "label": "DCEU",
+      "description": "DC Extended Universe 2013–2023 (Snyder-Ära bis Aquaman 2)",
+      "color": "#117777",
+      "designation": null,
+      "number": null,
+      "designation_source": null,
+      "kind": "universe",
+      "note": "Keine offizielle Erd-Nummer; in Crisis on Infinite Earths (2020) nur als Welt des Ezra-Miller-Flash gezeigt. Peacemaker S1 und Teile von The Suicide Squad gelten laut James Gunn weitgehend als DCU-Kanon.",
+      "ends_at": "aquaman_lost_kingdom"
+    },
+    {
+      "id": "flashpoint",
+      "label": "Flashpoint-Zeitlinie (2023)",
+      "description": "Veränderte Zeitlinie aus The Flash (2023)",
+      "color": "#ffaaaa",
+      "designation": null,
+      "number": null,
+      "designation_source": null,
+      "kind": "timeline",
+      "note": "Entsteht, weil Barry die Vergangenheit ändert; hier leben Keatons Batman und Kara Zor-El. Bricht im Film wieder zusammen.",
+      "ends_at": "flash_2023",
+      "branch": {
+        "from_universe": "dceu",
+        "at_title": "flash_2023",
+        "event": "Barry rettet seine Mutter und verändert damit die Zeitlinie"
+      }
+    },
+    {
+      "id": "dcu",
+      "label": "DCU",
+      "description": "Neues DC Universe von DC Studios (Gunn/Safran), ab 2024",
+      "color": "#0077bb",
+      "designation": null,
+      "number": null,
+      "designation_source": null,
+      "kind": "universe",
+      "note": "Startet mit Creature Commandos (2024); Peacemaker S2 holt die Serie aus dem DCEU herüber. Keine offizielle Erdnummer."
+    },
+    {
+      "id": "reeves",
+      "label": "The Batman (Reeves)",
+      "description": "Matt Reeves' Batman-Welt (The Batman, The Penguin)",
+      "color": "#bb5500",
+      "designation": null,
+      "number": null,
+      "designation_source": null,
+      "kind": "universe",
+      "note": "Eigenständig, läuft unter dem Label „DC Elseworlds“ neben dem DCU."
+    },
+    {
+      "id": "joker",
+      "label": "Joker-Filme",
+      "description": "Todd Phillips' Joker-Dilogie",
+      "color": "#ccff77",
+      "designation": null,
+      "number": null,
+      "designation_source": null,
+      "kind": "universe",
+      "note": "Eigenständige Welt ohne Verbindung zu anderen DC-Filmen."
+    },
+    {
+      "id": "nolan",
+      "label": "Nolan-Trilogie",
+      "description": "The Dark Knight-Trilogie",
+      "color": "#99aa88",
+      "designation": null,
+      "number": null,
+      "designation_source": null,
+      "kind": "universe",
+      "note": "Keine offizielle Erd-Nummer."
+    },
+    {
+      "id": "gotham",
+      "label": "Gotham (Serie)",
+      "description": "Fox-Serie Gotham (2014–2019)",
+      "color": "#996644",
+      "designation": null,
+      "number": null,
+      "designation_source": null,
+      "kind": "universe",
+      "note": "Eigene Kontinuität, in keinem Crossover nummeriert."
+    },
+    {
+      "id": "solo",
+      "label": "Eigene Welten",
+      "description": "Einzelfilme und -serien ohne gemeinsames Universum",
+      "color": "#776677",
+      "designation": null,
+      "number": null,
+      "designation_source": null,
+      "kind": "meta",
+      "note": "Sammelspur: jeder Titel hier spielt in seiner eigenen, unverbundenen Welt."
+    }
+  ],
+  "titles": [
+    {
+      "id": "adventures_of_superman",
+      "order": 1,
+      "section": 1,
+      "title_de": "Adventures of Superman",
+      "title_original": "Adventures of Superman",
+      "type": "series",
+      "franchise": "other_series",
+      "studio": "Lippert Pictures / National Comics",
+      "platform": "tv_other",
+      "release_year": 1952,
+      "release_date": "1952-09-19",
+      "status": "released",
+      "setting": {
+        "label": "1950er (Metropolis)",
+        "year_from": 1952,
+        "year_to": 1958
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "6 Staffeln, 104 Folgen, US-Syndication. George Reeves' Superman ist im Chronobowl von The Flash (2023) zu sehen. Deutscher Titel nicht verifiziert.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "batman_1966_series",
+      "order": 2,
+      "section": 1,
+      "title_de": "Batman",
+      "title_original": "Batman",
+      "type": "series",
+      "franchise": "batman_66",
+      "studio": "Greenway Productions / 20th Century Fox Television",
+      "platform": "abc",
+      "release_year": 1966,
+      "release_date": "1966-01-12",
+      "status": "released",
+      "setting": {
+        "label": "1966–1968",
+        "year_from": 1966,
+        "year_to": 1968
+      },
+      "appearances": [
+        {
+          "universe": "e66",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "3 Staffeln, 120 Folgen (1966–1968).",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "batman_1966",
+      "order": 3,
+      "section": 1,
+      "title_de": "Batman hält die Welt in Atem",
+      "title_original": "Batman",
+      "type": "film",
+      "franchise": "batman_66",
+      "studio": "20th Century Fox",
+      "platform": "cinema",
+      "release_year": 1966,
+      "release_date": "1966-07-30",
+      "status": "released",
+      "setting": {
+        "label": "1966",
+        "year_from": 1966,
+        "year_to": 1966
+      },
+      "appearances": [
+        {
+          "universe": "e66",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Kinofilm zur Serie, gedreht zwischen Staffel 1 und 2.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "shazam_1974",
+      "order": 4,
+      "section": 1,
+      "title_de": "Shazam!",
+      "title_original": "Shazam!",
+      "type": "series",
+      "franchise": "other_series",
+      "studio": "Filmation",
+      "platform": "cbs",
+      "release_year": 1974,
+      "release_date": "1974-09-07",
+      "status": "released",
+      "setting": {
+        "label": "1970er",
+        "year_from": 1974,
+        "year_to": 1977
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "3 Staffeln, 28 Folgen (Samstagvormittag-Realserie). Deutscher Titel nicht verifiziert.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "wonder_woman_1975",
+      "order": 5,
+      "section": 1,
+      "title_de": "Wonder Woman",
+      "title_original": "Wonder Woman",
+      "type": "series",
+      "franchise": "other_series",
+      "studio": "Douglas S. Cramer Company / Warner Bros. Television",
+      "platform": "abc",
+      "release_year": 1975,
+      "release_date": "1975-11-07",
+      "status": "released",
+      "setting": {
+        "label": "1942–1945 (Staffel 1), 1977–1979 (Staffel 2–3)",
+        "year_from": 1942,
+        "year_to": 1979
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Pilotfilm 07.11.1975, 3 Staffeln bis 1979. Staffel 1 auf ABC, Staffel 2–3 auf CBS als 'The New Adventures of Wonder Woman'. Keine offizielle Erd-Nummer.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "superman_1978",
+      "order": 6,
+      "section": 1,
+      "title_de": "Superman",
+      "title_original": "Superman",
+      "type": "film",
+      "franchise": "reeve_superman",
+      "studio": "Warner Bros. / Alexander & Ilya Salkind",
+      "platform": "cinema",
+      "release_year": 1978,
+      "release_date": "1978-12-15",
+      "status": "released",
+      "setting": {
+        "label": "Krypton-Prolog, Smallville, Metropolis 1978",
+        "year_from": 1978,
+        "year_to": 1978
+      },
+      "appearances": [
+        {
+          "universe": "e96",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": true
+    },
+    {
+      "id": "superman_ii",
+      "order": 7,
+      "section": 1,
+      "title_de": "Superman II – Allein gegen alle",
+      "title_original": "Superman II",
+      "type": "film",
+      "franchise": "reeve_superman",
+      "studio": "Warner Bros. / Alexander & Ilya Salkind",
+      "platform": "cinema",
+      "release_year": 1980,
+      "release_date": "1980-12-04",
+      "status": "released",
+      "setting": {
+        "label": "um 1980",
+        "year_from": 1980,
+        "year_to": 1980
+      },
+      "appearances": [
+        {
+          "universe": "e96",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Weltpremiere 04.12.1980 (Australien/Europa), US-Kinostart 19.06.1981, deutscher Kinostart Anfang April 1981. 2006 erschien zusätzlich der Richard Donner Cut.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "swamp_thing_1982",
+      "order": 8,
+      "section": 1,
+      "title_de": "Das Ding aus dem Sumpf",
+      "title_original": "Swamp Thing",
+      "type": "film",
+      "franchise": "standalone",
+      "studio": "Embassy Pictures",
+      "platform": "cinema",
+      "release_year": 1982,
+      "release_date": "1982-02-19",
+      "status": "released",
+      "setting": {
+        "label": "um 1982",
+        "year_from": 1982,
+        "year_to": 1982
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Regie: Wes Craven.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "superman_iii",
+      "order": 9,
+      "section": 1,
+      "title_de": "Superman III – Der stählerne Blitz",
+      "title_original": "Superman III",
+      "type": "film",
+      "franchise": "reeve_superman",
+      "studio": "Warner Bros. / Alexander & Ilya Salkind",
+      "platform": "cinema",
+      "release_year": 1983,
+      "release_date": "1983-06-17",
+      "status": "released",
+      "setting": {
+        "label": "1983",
+        "year_from": 1983,
+        "year_to": 1983
+      },
+      "appearances": [
+        {
+          "universe": "e96",
+          "role": "primary",
+          "certainty": "confirmed",
+          "note": "Von Superman Returns (2006) übergangen"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "supergirl_1984",
+      "order": 10,
+      "section": 1,
+      "title_de": "Supergirl",
+      "title_original": "Supergirl",
+      "type": "film",
+      "franchise": "reeve_superman",
+      "studio": "Tri-Star Pictures / Alexander & Ilya Salkind",
+      "platform": "cinema",
+      "release_year": 1984,
+      "release_date": "1984-11-21",
+      "status": "released",
+      "setting": {
+        "label": "1984",
+        "year_from": 1984,
+        "year_to": 1984
+      },
+      "appearances": [
+        {
+          "universe": "e96",
+          "role": "primary",
+          "certainty": "confirmed",
+          "note": "Spin-off der Reeve-Filme (Jimmy Olsen, Superman wird erwähnt)"
+        }
+      ],
+      "note": "In Großbritannien schon im Juli 1984 im Kino, US-Start 21.11.1984.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "superman_iv",
+      "order": 11,
+      "section": 1,
+      "title_de": "Superman IV – Die Welt am Abgrund",
+      "title_original": "Superman IV: The Quest for Peace",
+      "type": "film",
+      "franchise": "reeve_superman",
+      "studio": "Cannon Films / Warner Bros.",
+      "platform": "cinema",
+      "release_year": 1987,
+      "release_date": "1987-07-24",
+      "status": "released",
+      "setting": {
+        "label": "1987",
+        "year_from": 1987,
+        "year_to": 1987
+      },
+      "appearances": [
+        {
+          "universe": "e96",
+          "role": "primary",
+          "certainty": "confirmed",
+          "note": "Von Superman Returns (2006) übergangen"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "superboy_1988",
+      "order": 12,
+      "section": 1,
+      "title_de": "Superboy",
+      "title_original": "Superboy",
+      "type": "series",
+      "franchise": "other_series",
+      "studio": "Alexander & Ilya Salkind / Viacom",
+      "platform": "tv_other",
+      "release_year": 1988,
+      "release_date": "1988-10-08",
+      "status": "released",
+      "setting": {
+        "label": "1988–1992 (Shuster University, später Bureau for Extra-Normal Matters)",
+        "year_from": 1988,
+        "year_to": 1992
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "4 Staffeln, 100 Folgen, US-Syndication (ab Staffel 3 als 'The Adventures of Superboy'). Salkind-Produktion, aber keine Kontinuität mit den Reeve-Filmen. Deutscher Titel nicht verifiziert.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "return_of_swamp_thing",
+      "order": 13,
+      "section": 1,
+      "title_de": "Das grüne Ding aus dem Sumpf",
+      "title_original": "The Return of Swamp Thing",
+      "type": "film",
+      "franchise": "standalone",
+      "studio": "Lightyear Entertainment",
+      "platform": "cinema",
+      "release_year": 1989,
+      "release_date": "1989-05-12",
+      "status": "released",
+      "setting": {
+        "label": "um 1989",
+        "year_from": 1989,
+        "year_to": 1989
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "batman_1989",
+      "order": 14,
+      "section": 1,
+      "title_de": "Batman",
+      "title_original": "Batman",
+      "type": "film",
+      "franchise": "burton_schumacher",
+      "studio": "Warner Bros.",
+      "platform": "cinema",
+      "release_year": 1989,
+      "release_date": "1989-06-23",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart (Ende 1980er)",
+        "year_from": 1989,
+        "year_to": 1989
+      },
+      "appearances": [
+        {
+          "universe": "e89",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": true
+    },
+    {
+      "id": "swamp_thing_1990",
+      "order": 15,
+      "section": 1,
+      "title_de": "Swamp Thing",
+      "title_original": "Swamp Thing",
+      "type": "series",
+      "franchise": "standalone",
+      "studio": "BBK Productions / Batfilm Productions",
+      "platform": "tv_other",
+      "release_year": 1990,
+      "release_date": "1990-07-27",
+      "status": "released",
+      "setting": {
+        "label": "1990–1993 (Sümpfe von Louisiana)",
+        "year_from": 1990,
+        "year_to": 1993
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "3 Staffeln, 72 Folgen auf USA Network. Dick Durock spielt wie in den beiden Filmen Swamp Thing. Deutscher Titel nicht verifiziert.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "flash_1990",
+      "order": 16,
+      "section": 1,
+      "title_de": "Flash – Der rote Blitz",
+      "title_original": "The Flash",
+      "type": "series",
+      "franchise": "other_series",
+      "studio": "Pet Fly Productions / Warner Bros. Television",
+      "platform": "cbs",
+      "release_year": 1990,
+      "release_date": "1990-09-20",
+      "status": "released",
+      "setting": {
+        "label": "1990–1991",
+        "year_from": 1990,
+        "year_to": 1991
+      },
+      "appearances": [
+        {
+          "universe": "e90",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "1 Staffel, 22 Folgen. John Wesley Shipp kehrt später im Arrowverse zurück.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "batman_returns",
+      "order": 17,
+      "section": 1,
+      "title_de": "Batmans Rückkehr",
+      "title_original": "Batman Returns",
+      "type": "film",
+      "franchise": "burton_schumacher",
+      "studio": "Warner Bros.",
+      "platform": "cinema",
+      "release_year": 1992,
+      "release_date": "1992-06-19",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart (Weihnachten)",
+        "year_from": 1992,
+        "year_to": 1992
+      },
+      "appearances": [
+        {
+          "universe": "e89",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": true
+    },
+    {
+      "id": "lois_clark",
+      "order": 18,
+      "section": 1,
+      "title_de": "Superman – Die Abenteuer von Lois & Clark",
+      "title_original": "Lois & Clark: The New Adventures of Superman",
+      "type": "series",
+      "franchise": "other_series",
+      "studio": "December 3rd Productions / Warner Bros. Television",
+      "platform": "abc",
+      "release_year": 1993,
+      "release_date": "1993-09-12",
+      "status": "released",
+      "setting": {
+        "label": "1993–1997",
+        "year_from": 1993,
+        "year_to": 1997
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "4 Staffeln, 87 Folgen. Keine offizielle Erd-Nummer.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "batman_forever",
+      "order": 19,
+      "section": 1,
+      "title_de": "Batman Forever",
+      "title_original": "Batman Forever",
+      "type": "film",
+      "franchise": "burton_schumacher",
+      "studio": "Warner Bros.",
+      "platform": "cinema",
+      "release_year": 1995,
+      "release_date": "1995-06-16",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart (Mitte 1990er)",
+        "year_from": 1995,
+        "year_to": 1995
+      },
+      "appearances": [
+        {
+          "universe": "e89",
+          "role": "primary",
+          "certainty": "confirmed",
+          "note": "Lose Fortsetzung (Alfred und Gordon gleich besetzt); Erde-89 offiziell nur über die Burton-Filme benannt"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "batman_robin",
+      "order": 20,
+      "section": 1,
+      "title_de": "Batman & Robin",
+      "title_original": "Batman & Robin",
+      "type": "film",
+      "franchise": "burton_schumacher",
+      "studio": "Warner Bros.",
+      "platform": "cinema",
+      "release_year": 1997,
+      "release_date": "1997-06-20",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart (späte 1990er)",
+        "year_from": 1997,
+        "year_to": 1997
+      },
+      "appearances": [
+        {
+          "universe": "e89",
+          "role": "primary",
+          "certainty": "confirmed",
+          "note": "Lose Fortsetzung von Batman Forever"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "steel_1997",
+      "order": 21,
+      "section": 1,
+      "title_de": "Steel – Der stählerne Held",
+      "title_original": "Steel",
+      "type": "film",
+      "franchise": "standalone",
+      "studio": "Warner Bros.",
+      "platform": "cinema",
+      "release_year": 1997,
+      "release_date": "1997-08-15",
+      "status": "released",
+      "setting": {
+        "label": "um 1997",
+        "year_from": 1997,
+        "year_to": 1997
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Deutscher Titel laut Moviepilot/TMDB; die FSK führt den Film als 'Steel Man'.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "smallville",
+      "order": 22,
+      "section": 2,
+      "title_de": "Smallville",
+      "title_original": "Smallville",
+      "type": "series",
+      "franchise": "smallville",
+      "studio": "Tollin/Robbins Productions / Millar Gough Ink / Warner Bros. Television",
+      "platform": "wb_network",
+      "release_year": 2001,
+      "release_date": "2001-10-16",
+      "status": "released",
+      "setting": {
+        "label": "2001–2011 (Finale mit Sprung 7 Jahre in die Zukunft)",
+        "year_from": 2001,
+        "year_to": 2011
+      },
+      "appearances": [
+        {
+          "universe": "e167",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "10 Staffeln, 217 Folgen. Staffel 1–5 auf The WB, ab Staffel 6 (2006) auf The CW.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "birds_of_prey_2002",
+      "order": 23,
+      "section": 2,
+      "title_de": "Birds of Prey",
+      "title_original": "Birds of Prey",
+      "type": "series",
+      "franchise": "other_series",
+      "studio": "Tollin/Robbins Productions / Warner Bros. Television",
+      "platform": "wb_network",
+      "release_year": 2002,
+      "release_date": "2002-10-09",
+      "status": "released",
+      "setting": {
+        "label": "um 2002 (New Gotham, Jahre nach Batmans Verschwinden)",
+        "year_from": 2002,
+        "year_to": 2003
+      },
+      "appearances": [
+        {
+          "universe": "e203",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "1 Staffel, 13 Folgen.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "catwoman_2004",
+      "order": 24,
+      "section": 2,
+      "title_de": "Catwoman",
+      "title_original": "Catwoman",
+      "type": "film",
+      "franchise": "standalone",
+      "studio": "Warner Bros.",
+      "platform": "cinema",
+      "release_year": 2004,
+      "release_date": "2004-07-23",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart",
+        "year_from": 2004,
+        "year_to": 2004
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "constantine_2005",
+      "order": 25,
+      "section": 2,
+      "title_de": "Constantine",
+      "title_original": "Constantine",
+      "type": "film",
+      "franchise": "standalone",
+      "studio": "Warner Bros. / Village Roadshow Pictures",
+      "platform": "cinema",
+      "release_year": 2005,
+      "release_date": "2005-02-18",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart (Los Angeles)",
+        "year_from": 2005,
+        "year_to": 2005
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Nicht verbunden mit der NBC-Serie Constantine (2014) und Matt Ryans Arrowverse-Constantine.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "batman_begins",
+      "order": 26,
+      "section": 2,
+      "title_de": "Batman Begins",
+      "title_original": "Batman Begins",
+      "type": "film",
+      "franchise": "nolan",
+      "studio": "Warner Bros. / Legendary Pictures / Syncopy",
+      "platform": "cinema",
+      "release_year": 2005,
+      "release_date": "2005-06-15",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart (Rückblenden in Bruces Kindheit)",
+        "year_from": 2005,
+        "year_to": 2005
+      },
+      "appearances": [
+        {
+          "universe": "nolan",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "v_for_vendetta",
+      "order": 27,
+      "section": 2,
+      "title_de": "V wie Vendetta",
+      "title_original": "V for Vendetta",
+      "type": "film",
+      "franchise": "standalone",
+      "studio": "Warner Bros. / Virtual Studios / Silver Pictures",
+      "platform": "cinema",
+      "release_year": 2006,
+      "release_date": "2006-03-17",
+      "status": "released",
+      "setting": {
+        "label": "Dystopisches Großbritannien, um 2020",
+        "year_from": 2020,
+        "year_to": 2020
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Nach dem DC/Vertigo-Comic von Alan Moore und David Lloyd.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "superman_returns",
+      "order": 28,
+      "section": 2,
+      "title_de": "Superman Returns",
+      "title_original": "Superman Returns",
+      "type": "film",
+      "franchise": "reeve_superman",
+      "studio": "Warner Bros. / Legendary Pictures",
+      "platform": "cinema",
+      "release_year": 2006,
+      "release_date": "2006-06-28",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart, fünf Jahre nach Supermans Abreise",
+        "year_from": 2006,
+        "year_to": 2006
+      },
+      "appearances": [
+        {
+          "universe": "e96",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Lose Fortsetzung von Superman I und II; Superman III, IV und Supergirl werden übergangen. Brandon Routh kehrt als Superman von Erde-96 in Crisis on Infinite Earths (2019) zurück.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "the_dark_knight",
+      "order": 29,
+      "section": 2,
+      "title_de": "The Dark Knight",
+      "title_original": "The Dark Knight",
+      "type": "film",
+      "franchise": "nolan",
+      "studio": "Warner Bros. / Legendary Pictures / Syncopy",
+      "platform": "cinema",
+      "release_year": 2008,
+      "release_date": "2008-07-18",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart",
+        "year_from": 2008,
+        "year_to": 2008
+      },
+      "appearances": [
+        {
+          "universe": "nolan",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "watchmen_2009",
+      "order": 30,
+      "section": 2,
+      "title_de": "Watchmen – Die Wächter",
+      "title_original": "Watchmen",
+      "type": "film",
+      "franchise": "standalone",
+      "studio": "Warner Bros. / Paramount Pictures / Legendary Pictures",
+      "platform": "cinema",
+      "release_year": 2009,
+      "release_date": "2009-03-06",
+      "status": "released",
+      "setting": {
+        "label": "Alternatives 1985 (Rückblenden ab den 1940ern)",
+        "year_from": 1985,
+        "year_to": 1985
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Die HBO-Serie Watchmen (2019) setzt den Comic fort, nicht den Film.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "jonah_hex",
+      "order": 31,
+      "section": 2,
+      "title_de": "Jonah Hex",
+      "title_original": "Jonah Hex",
+      "type": "film",
+      "franchise": "standalone",
+      "studio": "Warner Bros. / Legendary Pictures",
+      "platform": "cinema",
+      "release_year": 2010,
+      "release_date": "2010-06-18",
+      "status": "released",
+      "setting": {
+        "label": "1876 (nach dem Bürgerkrieg)",
+        "year_from": 1876,
+        "year_to": 1876
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "green_lantern_2011",
+      "order": 32,
+      "section": 2,
+      "title_de": "Green Lantern",
+      "title_original": "Green Lantern",
+      "type": "film",
+      "franchise": "standalone",
+      "studio": "Warner Bros. / DC Entertainment",
+      "platform": "cinema",
+      "release_year": 2011,
+      "release_date": "2011-06-17",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart",
+        "year_from": 2011,
+        "year_to": 2011
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Kein Teil des DCEU.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "the_dark_knight_rises",
+      "order": 33,
+      "section": 2,
+      "title_de": "The Dark Knight Rises",
+      "title_original": "The Dark Knight Rises",
+      "type": "film",
+      "franchise": "nolan",
+      "studio": "Warner Bros. / Legendary Pictures / Syncopy",
+      "platform": "cinema",
+      "release_year": 2012,
+      "release_date": "2012-07-20",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart, acht Jahre nach The Dark Knight",
+        "year_from": 2012,
+        "year_to": 2012
+      },
+      "appearances": [
+        {
+          "universe": "nolan",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "arrow_s1",
+      "order": 34,
+      "section": 3,
+      "title_de": "Arrow – Staffel 1",
+      "title_original": "Arrow (S1)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2012,
+      "release_date": "2012-10-10",
+      "status": "released",
+      "setting": {
+        "label": "2012–2013 · Rückblenden 2007–2008",
+        "year_from": 2007,
+        "year_to": 2013
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Start des Arrowverse",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "man_of_steel",
+      "order": 35,
+      "section": 3,
+      "title_de": "Man of Steel",
+      "title_original": "Man of Steel",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "Warner Bros. Pictures / DC Films",
+      "platform": "cinema",
+      "release_year": 2013,
+      "release_date": "2013-06-14",
+      "status": "released",
+      "setting": {
+        "label": "2013",
+        "year_from": 2013,
+        "year_to": 2013
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Start des DCEU",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "arrow_s2",
+      "order": 36,
+      "section": 3,
+      "title_de": "Arrow – Staffel 2",
+      "title_original": "Arrow (S2)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2013,
+      "release_date": "2013-10-09",
+      "status": "released",
+      "setting": {
+        "label": "2013–2014 · Rückblenden 2008–2009",
+        "year_from": 2008,
+        "year_to": 2014
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Barry Allen wird eingeführt (Folgen 8 und 9)",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "gotham",
+      "order": 37,
+      "section": 3,
+      "title_de": "Gotham",
+      "title_original": "Gotham",
+      "type": "series",
+      "franchise": "other_series",
+      "studio": "Warner Bros. Television",
+      "platform": "fox",
+      "release_year": 2014,
+      "release_date": "2014-09-22",
+      "status": "released",
+      "setting": {
+        "label": "Gotham vor Batman, ohne feste Jahreszahl; Finale ca. 10 Jahre später",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "gotham",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "5 Staffeln (2014–2019), eigene Kontinuität.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "flash_s1",
+      "order": 38,
+      "section": 3,
+      "title_de": "The Flash – Staffel 1",
+      "title_original": "The Flash (S1)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2014,
+      "release_date": "2014-10-07",
+      "status": "released",
+      "setting": {
+        "label": "2014–2015 · Rückblenden 2000",
+        "year_from": 2000,
+        "year_to": 2015
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Crossover „Flash vs. Arrow“ (Folge 8)",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "arrow_s3",
+      "order": 39,
+      "section": 3,
+      "title_de": "Arrow – Staffel 3",
+      "title_original": "Arrow (S3)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2014,
+      "release_date": "2014-10-08",
+      "status": "released",
+      "setting": {
+        "label": "2014–2015 · Rückblenden 2009–2010",
+        "year_from": 2009,
+        "year_to": 2015
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Crossover „Flash vs. Arrow“ (Folge 8); Ray Palmer wird eingeführt",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "constantine_2014",
+      "order": 40,
+      "section": 3,
+      "title_de": "Constantine",
+      "title_original": "Constantine",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "tv_other",
+      "release_year": 2014,
+      "release_date": "2014-10-24",
+      "status": "released",
+      "setting": {
+        "label": "2014–2015",
+        "year_from": 2014,
+        "year_to": 2015
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed",
+          "note": "nachträglich durch Arrow S4 und Legends of Tomorrow ins Arrowverse übernommen"
+        }
+      ],
+      "note": "NBC-Serie, eine Staffel (bis 13.02.2015); Matt Ryan spielt Constantine später in Arrow und Legends of Tomorrow",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "flash_s2",
+      "order": 41,
+      "section": 3,
+      "title_de": "The Flash – Staffel 2",
+      "title_original": "The Flash (S2)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2015,
+      "release_date": "2015-10-06",
+      "status": "released",
+      "setting": {
+        "label": "2015–2016",
+        "year_from": 2015,
+        "year_to": 2016
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "e2a",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "Zoom, Harrison Wells von Erde-2; Barry reist nach Erde-2"
+        }
+      ],
+      "note": "Crossover „Heroes Join Forces“ (Folge 8); Erde-3 (Jay Garrick) nur als Notiz, keine eigene Spur",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "arrow_s4",
+      "order": 42,
+      "section": 3,
+      "title_de": "Arrow – Staffel 4",
+      "title_original": "Arrow (S4)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2015,
+      "release_date": "2015-10-07",
+      "status": "released",
+      "setting": {
+        "label": "2015–2016 · Rückblenden 2010–2011",
+        "year_from": 2010,
+        "year_to": 2016
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Constantine-Gastauftritt (Folge 5); Crossover „Heroes Join Forces“ (Folge 8)",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "supergirl_s1",
+      "order": 43,
+      "section": 3,
+      "title_de": "Supergirl – Staffel 1",
+      "title_original": "Supergirl (S1)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "cbs",
+      "release_year": 2015,
+      "release_date": "2015-10-26",
+      "status": "released",
+      "setting": {
+        "label": "2015–2016",
+        "year_from": 2015,
+        "year_to": 2016
+      },
+      "appearances": [
+        {
+          "universe": "e38",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "e1",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Barry Allen in 'Worlds Finest'"
+        }
+      ],
+      "note": "Erste Staffel lief auf CBS; Crossover mit The Flash.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "legends_s1",
+      "order": 44,
+      "section": 3,
+      "title_de": "DC's Legends of Tomorrow – Staffel 1",
+      "title_original": "DC's Legends of Tomorrow (S1)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2016,
+      "release_date": "2016-01-21",
+      "status": "released",
+      "setting": {
+        "label": "Zeitreisen, Ausgangspunkt 2016",
+        "year_from": 2016,
+        "year_to": 2016
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Zeitreise-Team gegen Vandal Savage; Spin-off von Arrow und The Flash.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "lucifer",
+      "order": 45,
+      "section": 3,
+      "title_de": "Lucifer",
+      "title_original": "Lucifer",
+      "type": "series",
+      "franchise": "other_series",
+      "studio": "Warner Bros. Television / Jerry Bruckheimer Television",
+      "platform": "fox",
+      "release_year": 2016,
+      "release_date": "2016-01-25",
+      "status": "released",
+      "setting": {
+        "label": "2016–2021, Los Angeles",
+        "year_from": 2016,
+        "year_to": 2021
+      },
+      "appearances": [
+        {
+          "universe": "e666",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "6 Staffeln; S1–3 auf Fox, S4–6 auf Netflix.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "batman_v_superman",
+      "order": 46,
+      "section": 3,
+      "title_de": "Batman v Superman: Dawn of Justice",
+      "title_original": "Batman v Superman: Dawn of Justice",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "Warner Bros. Pictures / DC Films",
+      "platform": "cinema",
+      "release_year": 2016,
+      "release_date": "2016-03-25",
+      "status": "released",
+      "setting": {
+        "label": "2015",
+        "year_from": 2015,
+        "year_to": 2015
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Erster Auftritt von Afflecks Batman und Gadots Wonder Woman",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "suicide_squad_2016",
+      "order": 47,
+      "section": 3,
+      "title_de": "Suicide Squad",
+      "title_original": "Suicide Squad",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "Warner Bros. Pictures / DC Films",
+      "platform": "cinema",
+      "release_year": 2016,
+      "release_date": "2016-08-05",
+      "status": "released",
+      "setting": {
+        "label": "2016",
+        "year_from": 2016,
+        "year_to": 2016
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "flash_s3",
+      "order": 48,
+      "section": 3,
+      "title_de": "The Flash – Staffel 3",
+      "title_original": "The Flash (S3)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2016,
+      "release_date": "2016-10-04",
+      "status": "released",
+      "setting": {
+        "label": "2016–2017",
+        "year_from": 2016,
+        "year_to": 2017
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "e38",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "Kara in „Invasion!“ und im Musical „Duet“"
+        },
+        {
+          "universe": "e2a",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Harry und Jesse Wells"
+        }
+      ],
+      "note": "Flashpoint; Crossover „Invasion!“ (Folge 8) und Musical-Crossover „Duet“ (Folge 17). H. R. Wells stammt von der Vor-Crisis-Erde-19 (keine eigene Spur).",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "arrow_s5",
+      "order": 49,
+      "section": 3,
+      "title_de": "Arrow – Staffel 5",
+      "title_original": "Arrow (S5)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2016,
+      "release_date": "2016-10-05",
+      "status": "released",
+      "setting": {
+        "label": "2016–2017 · Rückblenden 2011–2012",
+        "year_from": 2011,
+        "year_to": 2017
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "e2a",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Black Siren (Laurel von Erde-2)"
+        },
+        {
+          "universe": "e38",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Kara (Erde-38) im Crossover „Invasion!“"
+        }
+      ],
+      "note": "Crossover „Invasion!“ (Folge 8)",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "supergirl_s2",
+      "order": 50,
+      "section": 3,
+      "title_de": "Supergirl – Staffel 2",
+      "title_original": "Supergirl (S2)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2016,
+      "release_date": "2016-10-10",
+      "status": "released",
+      "setting": {
+        "label": "2016–2017",
+        "year_from": 2016,
+        "year_to": 2017
+      },
+      "appearances": [
+        {
+          "universe": "e38",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "e1",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Barry & Cisco holen Kara zu 'Invasion!'"
+        }
+      ],
+      "note": "Wechsel zu The CW; Musical-Crossover mit The Flash.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "legends_s2",
+      "order": 51,
+      "section": 3,
+      "title_de": "DC's Legends of Tomorrow – Staffel 2",
+      "title_original": "DC's Legends of Tomorrow (S2)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2016,
+      "release_date": "2016-10-13",
+      "status": "released",
+      "setting": {
+        "label": "Zeitreisen, Ausgangspunkt 2016",
+        "year_from": 2016,
+        "year_to": 2016
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "e38",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Kara in 'Invasion!' Teil 3"
+        }
+      ],
+      "note": "Enthält 'Invasion!' Teil 3.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "wonder_woman_2017",
+      "order": 52,
+      "section": 3,
+      "title_de": "Wonder Woman",
+      "title_original": "Wonder Woman",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "Warner Bros. Pictures / DC Films",
+      "platform": "cinema",
+      "release_year": 2017,
+      "release_date": "2017-06-02",
+      "status": "released",
+      "setting": {
+        "label": "1918 (Rahmen: Gegenwart)",
+        "year_from": 1918,
+        "year_to": 2017
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Spielt überwiegend im Ersten Weltkrieg",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "supergirl_s3",
+      "order": 53,
+      "section": 3,
+      "title_de": "Supergirl – Staffel 3",
+      "title_original": "Supergirl (S3)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2017,
+      "release_date": "2017-10-09",
+      "status": "released",
+      "setting": {
+        "label": "2017–2018",
+        "year_from": 2017,
+        "year_to": 2018
+      },
+      "appearances": [
+        {
+          "universe": "e38",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "e1",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "Crisis on Earth-X Teil 1 (Hochzeit auf Erde-1)"
+        },
+        {
+          "universe": "ex",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "Overgirl und die Erde-X-Invasoren"
+        }
+      ],
+      "note": "Enthält 'Crisis on Earth-X' Teil 1.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "flash_s4",
+      "order": 54,
+      "section": 3,
+      "title_de": "The Flash – Staffel 4",
+      "title_original": "The Flash (S4)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2017,
+      "release_date": "2017-10-10",
+      "status": "released",
+      "setting": {
+        "label": "2017–2018",
+        "year_from": 2017,
+        "year_to": 2018
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "ex",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "Crisis on Earth-X, Teil 3"
+        },
+        {
+          "universe": "e38",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Kara (Erde-38) im Crossover"
+        },
+        {
+          "universe": "e2a",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Harrison „Harry“ Wells"
+        }
+      ],
+      "note": "Crossover „Crisis on Earth-X“ (Folge 8)",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "legends_s3",
+      "order": 55,
+      "section": 3,
+      "title_de": "DC's Legends of Tomorrow – Staffel 3",
+      "title_original": "DC's Legends of Tomorrow (S3)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2017,
+      "release_date": "2017-10-10",
+      "status": "released",
+      "setting": {
+        "label": "Zeitreisen, Ausgangspunkt 2017",
+        "year_from": 2017,
+        "year_to": 2017
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "ex",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "Crisis on Earth-X Teil 4"
+        },
+        {
+          "universe": "e38",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Kara in 'Crisis on Earth-X' Teil 4"
+        }
+      ],
+      "note": "Enthält 'Crisis on Earth-X' Teil 4.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "arrow_s6",
+      "order": 56,
+      "section": 3,
+      "title_de": "Arrow – Staffel 6",
+      "title_original": "Arrow (S6)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2017,
+      "release_date": "2017-10-12",
+      "status": "released",
+      "setting": {
+        "label": "2017–2018",
+        "year_from": 2017,
+        "year_to": 2018
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "ex",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "Crisis on Earth-X, Teil 2"
+        },
+        {
+          "universe": "e38",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Kara (Erde-38) im Crossover"
+        },
+        {
+          "universe": "e2a",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Black Siren"
+        }
+      ],
+      "note": "Crossover „Crisis on Earth-X“ (Folge 8)",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "justice_league_2017",
+      "order": 57,
+      "section": 3,
+      "title_de": "Justice League",
+      "title_original": "Justice League",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "Warner Bros. Pictures / DC Films",
+      "platform": "cinema",
+      "release_year": 2017,
+      "release_date": "2017-11-17",
+      "status": "released",
+      "setting": {
+        "label": "2017",
+        "year_from": 2017,
+        "year_to": 2017
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Kinofassung (von Joss Whedon fertiggestellt)",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "black_lightning_s1",
+      "order": 58,
+      "section": 4,
+      "title_de": "Black Lightning – Staffel 1",
+      "title_original": "Black Lightning (S1)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Akil Productions / Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2018,
+      "release_date": "2018-01-16",
+      "status": "released",
+      "setting": {
+        "label": "Freeland, 2018",
+        "year_from": 2018,
+        "year_to": 2018
+      },
+      "appearances": [
+        {
+          "universe": "bl",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Spielt zunächst auf einer eigenen Erde.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "krypton",
+      "order": 59,
+      "section": 4,
+      "title_de": "Krypton",
+      "title_original": "Krypton",
+      "type": "series",
+      "franchise": "other_series",
+      "studio": "Warner Horizon Scripted Television",
+      "platform": "tv_other",
+      "release_year": 2018,
+      "release_date": "2018-03-21",
+      "status": "released",
+      "setting": {
+        "label": "Krypton, ca. 200 Jahre vor Supermans Geburt",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Syfy, 2 Staffeln (2018–2019).",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "black_lightning_s2",
+      "order": 60,
+      "section": 4,
+      "title_de": "Black Lightning – Staffel 2",
+      "title_original": "Black Lightning (S2)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Akil Productions / Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2018,
+      "release_date": "2018-10-09",
+      "status": "released",
+      "setting": {
+        "label": "Freeland, 2018–2019",
+        "year_from": 2018,
+        "year_to": 2019
+      },
+      "appearances": [
+        {
+          "universe": "bl",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "flash_s5",
+      "order": 61,
+      "section": 4,
+      "title_de": "The Flash – Staffel 5",
+      "title_original": "The Flash (S5)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2018,
+      "release_date": "2018-10-09",
+      "status": "released",
+      "setting": {
+        "label": "2018–2019 · Besucherin aus 2049",
+        "year_from": 2018,
+        "year_to": 2019
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "e90",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Barry Allen von Erde-90 (John Wesley Shipp)"
+        },
+        {
+          "universe": "e38",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Elseworlds"
+        }
+      ],
+      "note": "Crossover „Elseworlds“ Teil 1 (Folge 9)",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "titans_s1",
+      "order": 62,
+      "section": 4,
+      "title_de": "Titans – Staffel 1",
+      "title_original": "Titans (S1)",
+      "type": "series",
+      "franchise": "dc_streaming",
+      "studio": "Warner Bros. Television",
+      "platform": "dc_universe",
+      "release_year": 2018,
+      "release_date": "2018-10-12",
+      "status": "released",
+      "setting": {
+        "label": "2018",
+        "year_from": 2018,
+        "year_to": 2018
+      },
+      "appearances": [
+        {
+          "universe": "e9",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "e21",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "Doom Patrol in Folge 4 (Backdoor-Pilot)"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": true
+    },
+    {
+      "id": "supergirl_s4",
+      "order": 63,
+      "section": 4,
+      "title_de": "Supergirl – Staffel 4",
+      "title_original": "Supergirl (S4)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2018,
+      "release_date": "2018-10-14",
+      "status": "released",
+      "setting": {
+        "label": "2018–2019",
+        "year_from": 2018,
+        "year_to": 2019
+      },
+      "appearances": [
+        {
+          "universe": "e38",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "e1",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "Elseworlds Teil 3"
+        },
+        {
+          "universe": "e90",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Abspannszene von Folge 8 ('Bunker Hill'): der verletzte Flash von Erde-90 (John Wesley Shipp) und der Monitor, Auftakt zu Elseworlds"
+        }
+      ],
+      "note": "Enthält 'Elseworlds' Teil 3.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "arrow_s7",
+      "order": 64,
+      "section": 4,
+      "title_de": "Arrow – Staffel 7",
+      "title_original": "Arrow (S7)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2018,
+      "release_date": "2018-10-15",
+      "status": "released",
+      "setting": {
+        "label": "2018–2019 · Vorblenden 2038–2040",
+        "year_from": 2018,
+        "year_to": 2040
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "e38",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Kara, Clark und Lois (Erde-38) im Crossover"
+        },
+        {
+          "universe": "e2a",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Black Siren"
+        }
+      ],
+      "note": "Crossover „Elseworlds“ Teil 2 (Folge 9) führt Kate Kane/Batwoman ein",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "legends_s4",
+      "order": 65,
+      "section": 4,
+      "title_de": "DC's Legends of Tomorrow – Staffel 4",
+      "title_original": "DC's Legends of Tomorrow (S4)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2018,
+      "release_date": "2018-10-22",
+      "status": "released",
+      "setting": {
+        "label": "Zeitreisen, Ausgangspunkt 2018",
+        "year_from": 2018,
+        "year_to": 2018
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "aquaman_2018",
+      "order": 66,
+      "section": 4,
+      "title_de": "Aquaman",
+      "title_original": "Aquaman",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "Warner Bros. Pictures / DC Films",
+      "platform": "cinema",
+      "release_year": 2018,
+      "release_date": "2018-12-21",
+      "status": "released",
+      "setting": {
+        "label": "2018",
+        "year_from": 2018,
+        "year_to": 2018
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "doom_patrol_s1",
+      "order": 67,
+      "section": 4,
+      "title_de": "Doom Patrol – Staffel 1",
+      "title_original": "Doom Patrol (S1)",
+      "type": "series",
+      "franchise": "dc_streaming",
+      "studio": "Warner Bros. Television / Berlanti Productions",
+      "platform": "dc_universe",
+      "release_year": 2019,
+      "release_date": "2019-02-15",
+      "status": "released",
+      "setting": {
+        "label": "2019, Rückblenden bis 1940er",
+        "year_from": 2019,
+        "year_to": 2019
+      },
+      "appearances": [
+        {
+          "universe": "e21",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Eigene Welt, obwohl das Team zuerst in Titans auftrat.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "shazam_2019",
+      "order": 68,
+      "section": 4,
+      "title_de": "Shazam!",
+      "title_original": "Shazam!",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "New Line Cinema / DC Films",
+      "platform": "cinema",
+      "release_year": 2019,
+      "release_date": "2019-04-05",
+      "status": "released",
+      "setting": {
+        "label": "2018 (Weihnachten)",
+        "year_from": 2018,
+        "year_to": 2018
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "swamp_thing_2019",
+      "order": 69,
+      "section": 4,
+      "title_de": "Swamp Thing",
+      "title_original": "Swamp Thing",
+      "type": "series",
+      "franchise": "dc_streaming",
+      "studio": "Atomic Monster / Warner Bros. Television",
+      "platform": "dc_universe",
+      "release_year": 2019,
+      "release_date": "2019-05-31",
+      "status": "released",
+      "setting": {
+        "label": "2019, Louisiana",
+        "year_from": 2019,
+        "year_to": 2019
+      },
+      "appearances": [
+        {
+          "universe": "e19",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Nur eine Staffel.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "pennyworth",
+      "order": 70,
+      "section": 4,
+      "title_de": "Pennyworth",
+      "title_original": "Pennyworth: The Origin of Batman's Butler",
+      "type": "series",
+      "franchise": "other_series",
+      "studio": "Warner Bros. Television",
+      "platform": "tv_other",
+      "release_year": 2019,
+      "release_date": "2019-07-28",
+      "status": "released",
+      "setting": {
+        "label": "alternatives London der 1960er",
+        "year_from": 1960,
+        "year_to": 1970
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Epix (S1–2), S3 auf HBO Max mit Zusatztitel. Nicht mit Gotham verbunden.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "titans_s2",
+      "order": 71,
+      "section": 4,
+      "title_de": "Titans – Staffel 2",
+      "title_original": "Titans (S2)",
+      "type": "series",
+      "franchise": "dc_streaming",
+      "studio": "Warner Bros. Television",
+      "platform": "dc_universe",
+      "release_year": 2019,
+      "release_date": "2019-09-06",
+      "status": "released",
+      "setting": {
+        "label": "2019",
+        "year_from": 2019,
+        "year_to": 2019
+      },
+      "appearances": [
+        {
+          "universe": "e9",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Szenen daraus erscheinen in Crisis on Infinite Earths.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "joker_2019",
+      "order": 72,
+      "section": 4,
+      "title_de": "Joker",
+      "title_original": "Joker",
+      "type": "film",
+      "franchise": "joker",
+      "studio": "Warner Bros. Pictures / DC Films",
+      "platform": "cinema",
+      "release_year": 2019,
+      "release_date": "2019-10-04",
+      "status": "released",
+      "setting": {
+        "label": "1981",
+        "year_from": 1981,
+        "year_to": 1981
+      },
+      "appearances": [
+        {
+          "universe": "joker",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "supergirl_s5",
+      "order": 73,
+      "section": 4,
+      "title_de": "Supergirl – Staffel 5",
+      "title_original": "Supergirl (S5)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2019,
+      "release_date": "2019-10-06",
+      "status": "released",
+      "setting": {
+        "label": "2019–2020",
+        "year_from": 2019,
+        "year_to": 2020
+      },
+      "appearances": [
+        {
+          "universe": "e38",
+          "role": "primary",
+          "certainty": "confirmed",
+          "note": "bis Crisis Teil 1"
+        },
+        {
+          "universe": "prime",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "ab Folge 10 nach der Crisis"
+        },
+        {
+          "universe": "e66",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Dick Grayson (Burt Ward)"
+        },
+        {
+          "universe": "e89",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Alexander Knox (Robert Wuhl)"
+        },
+        {
+          "universe": "e9",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Hawk und Robin (Titans)"
+        }
+      ],
+      "note": "Enthält 'Crisis on Infinite Earths' Teil 1.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "batwoman_s1",
+      "order": 74,
+      "section": 4,
+      "title_de": "Batwoman – Staffel 1",
+      "title_original": "Batwoman (S1)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2019,
+      "release_date": "2019-10-06",
+      "status": "released",
+      "setting": {
+        "label": "Gotham City, 2019–2020",
+        "year_from": 2019,
+        "year_to": 2020
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed",
+          "note": "bis Crisis Teil 2"
+        },
+        {
+          "universe": "prime",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "nach der Crisis"
+        },
+        {
+          "universe": "e167",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Clark & Lois (Tom Welling, Erica Durance)"
+        },
+        {
+          "universe": "e96",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Crisis Teil 2: Brandon Rouths Superman auf Erde-96"
+        }
+      ],
+      "note": "Enthält 'Crisis on Infinite Earths' Teil 2; dort auch Kevin Conroy als Bruce Wayne von Erde-99.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "black_lightning_s3",
+      "order": 75,
+      "section": 4,
+      "title_de": "Black Lightning – Staffel 3",
+      "title_original": "Black Lightning (S3)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Akil Productions / Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2019,
+      "release_date": "2019-10-07",
+      "status": "released",
+      "setting": {
+        "label": "Freeland, 2019–2020",
+        "year_from": 2019,
+        "year_to": 2020
+      },
+      "appearances": [
+        {
+          "universe": "bl",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "prime",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "nach der Crisis"
+        }
+      ],
+      "note": "Tie-in-Folge 'Earth Crisis' zur Crisis.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "flash_s6",
+      "order": 76,
+      "section": 4,
+      "title_de": "The Flash – Staffel 6",
+      "title_original": "The Flash (S6)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2019,
+      "release_date": "2019-10-08",
+      "status": "released",
+      "setting": {
+        "label": "2019–2020",
+        "year_from": 2019,
+        "year_to": 2020
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "prime",
+          "role": "primary",
+          "certainty": "confirmed",
+          "note": "nach der Crisis (ab Folge 10)"
+        },
+        {
+          "universe": "e90",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Crisis Teil 3"
+        },
+        {
+          "universe": "e203",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Crisis Teil 3"
+        },
+        {
+          "universe": "e666",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Crisis Teil 3: Besuch bei Lucifer auf Erde-666"
+        },
+        {
+          "universe": "e96",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Brandon Rouths Kal-El (Erde-96) als Paragon in Crisis Teil 3"
+        }
+      ],
+      "note": "Crisis on Infinite Earths Teil 3 (Folge 9)",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "arrow_s8",
+      "order": 77,
+      "section": 4,
+      "title_de": "Arrow – Staffel 8",
+      "title_original": "Arrow (S8)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2019,
+      "release_date": "2019-10-15",
+      "status": "released",
+      "setting": {
+        "label": "2019–2020 · Vorblenden 2040",
+        "year_from": 2019,
+        "year_to": 2040
+      },
+      "appearances": [
+        {
+          "universe": "e1",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "prime",
+          "role": "primary",
+          "certainty": "confirmed",
+          "note": "nach der Crisis (letzte Folgen)"
+        },
+        {
+          "universe": "e2a",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "Folge 1"
+        },
+        {
+          "universe": "e38",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Crisis"
+        },
+        {
+          "universe": "dceu",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Ezra Millers Flash, Crisis Teil 4"
+        },
+        {
+          "universe": "e96",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Brandon Routhʼs Superman als Paragon, Crisis Teil 4"
+        }
+      ],
+      "note": "Finale Staffel; Crisis on Infinite Earths Teil 4 (Folge 8), in dem Erde-Prime entsteht",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "watchmen_2019",
+      "order": 78,
+      "section": 4,
+      "title_de": "Watchmen",
+      "title_original": "Watchmen",
+      "type": "series",
+      "franchise": "other_series",
+      "studio": "HBO / Warner Bros. Television",
+      "platform": "max",
+      "release_year": 2019,
+      "release_date": "2019-10-20",
+      "status": "released",
+      "setting": {
+        "label": "2019, Tulsa; Rückblenden ab 1921",
+        "year_from": 2019,
+        "year_to": 2019
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Miniserie, Fortsetzung des Comics (nicht des Films von 2009).",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "legends_s5",
+      "order": 79,
+      "section": 4,
+      "title_de": "DC's Legends of Tomorrow – Staffel 5",
+      "title_original": "DC's Legends of Tomorrow (S5)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2020,
+      "release_date": "2020-01-21",
+      "status": "released",
+      "setting": {
+        "label": "Zeitreisen, Ausgangspunkt 2020",
+        "year_from": 2020,
+        "year_to": 2020
+      },
+      "appearances": [
+        {
+          "universe": "prime",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "e2",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Stargirl-Team"
+        },
+        {
+          "universe": "e19",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Swamp Thing"
+        },
+        {
+          "universe": "e9",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Titans"
+        },
+        {
+          "universe": "e21",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Doom Patrol"
+        }
+      ],
+      "note": "Startet mit 'Crisis on Infinite Earths' Teil 5 (Erde-Prime).",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "birds_of_prey_2020",
+      "order": 80,
+      "section": 4,
+      "title_de": "Birds of Prey: The Emancipation of Harley Quinn",
+      "title_original": "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn)",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "Warner Bros. Pictures / DC Films",
+      "platform": "cinema",
+      "release_year": 2020,
+      "release_date": "2020-02-07",
+      "status": "released",
+      "setting": {
+        "label": "2019/2020",
+        "year_from": 2019,
+        "year_to": 2020
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Deutscher Titel ohne den langen Originalzusatz",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "stargirl_s1",
+      "order": 81,
+      "section": 4,
+      "title_de": "Stargirl – Staffel 1",
+      "title_original": "Stargirl (S1)",
+      "type": "series",
+      "franchise": "dc_streaming",
+      "studio": "Warner Bros. Television / Berlanti Productions",
+      "platform": "dc_universe",
+      "release_year": 2020,
+      "release_date": "2020-05-18",
+      "status": "released",
+      "setting": {
+        "label": "2020, zehn Jahre nach dem Ende der JSA",
+        "year_from": 2020,
+        "year_to": 2020
+      },
+      "appearances": [
+        {
+          "universe": "e2",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Premiere auf DC Universe, am Folgetag auf The CW.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "doom_patrol_s2",
+      "order": 82,
+      "section": 4,
+      "title_de": "Doom Patrol – Staffel 2",
+      "title_original": "Doom Patrol (S2)",
+      "type": "series",
+      "franchise": "dc_streaming",
+      "studio": "Warner Bros. Television / Berlanti Productions",
+      "platform": "dc_universe",
+      "release_year": 2020,
+      "release_date": "2020-06-25",
+      "status": "released",
+      "setting": {
+        "label": "2019",
+        "year_from": 2019,
+        "year_to": 2019
+      },
+      "appearances": [
+        {
+          "universe": "e21",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Parallel auch auf HBO Max.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "wonder_woman_1984",
+      "order": 83,
+      "section": 4,
+      "title_de": "Wonder Woman 1984",
+      "title_original": "Wonder Woman 1984",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "Warner Bros. Pictures / DC Films",
+      "platform": "cinema",
+      "release_year": 2020,
+      "release_date": "2020-12-25",
+      "status": "released",
+      "setting": {
+        "label": "1984",
+        "year_from": 1984,
+        "year_to": 1984
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "In den USA zeitgleich im Kino und auf HBO Max",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "batwoman_s2",
+      "order": 84,
+      "section": 4,
+      "title_de": "Batwoman – Staffel 2",
+      "title_original": "Batwoman (S2)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2021,
+      "release_date": "2021-01-17",
+      "status": "released",
+      "setting": {
+        "label": "Gotham City, 2021",
+        "year_from": 2021,
+        "year_to": 2021
+      },
+      "appearances": [
+        {
+          "universe": "prime",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Neue Batwoman: Ryan Wilder (Javicia Leslie).",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "black_lightning_s4",
+      "order": 85,
+      "section": 4,
+      "title_de": "Black Lightning – Staffel 4",
+      "title_original": "Black Lightning (S4)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Akil Productions / Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2021,
+      "release_date": "2021-02-08",
+      "status": "released",
+      "setting": {
+        "label": "Freeland, 2021",
+        "year_from": 2021,
+        "year_to": 2021
+      },
+      "appearances": [
+        {
+          "universe": "prime",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Finale Staffel.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "superman_lois_s1",
+      "order": 86,
+      "section": 4,
+      "title_de": "Superman & Lois – Staffel 1",
+      "title_original": "Superman & Lois (S1)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2021,
+      "release_date": "2021-02-23",
+      "status": "released",
+      "setting": {
+        "label": "Smallville, 2021",
+        "year_from": 2021,
+        "year_to": 2021
+      },
+      "appearances": [
+        {
+          "universe": "sl",
+          "role": "primary",
+          "certainty": "confirmed",
+          "note": "Eigene Erde laut Showrunner bereits in S1 entschieden, im S2-Finale 'Waiting for Superman' bestätigt"
+        }
+      ],
+      "note": "Ursprünglich als Teil von Erde-Prime vermarktet.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "flash_s7",
+      "order": 87,
+      "section": 4,
+      "title_de": "The Flash – Staffel 7",
+      "title_original": "The Flash (S7)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2021,
+      "release_date": "2021-03-02",
+      "status": "released",
+      "setting": {
+        "label": "2020–2021",
+        "year_from": 2020,
+        "year_to": 2021
+      },
+      "appearances": [
+        {
+          "universe": "prime",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "zack_snyders_justice_league",
+      "order": 88,
+      "section": 4,
+      "title_de": "Zack Snyder's Justice League",
+      "title_original": "Zack Snyder's Justice League",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "Warner Bros. Pictures / DC Films",
+      "platform": "max",
+      "release_year": 2021,
+      "release_date": "2021-03-18",
+      "status": "released",
+      "setting": {
+        "label": "2017",
+        "year_from": 2017,
+        "year_to": 2017
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Vierstündige Regiefassung; Alternative zur Kinofassung von 2017",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "supergirl_s6",
+      "order": 89,
+      "section": 4,
+      "title_de": "Supergirl – Staffel 6",
+      "title_original": "Supergirl (S6)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2021,
+      "release_date": "2021-03-30",
+      "status": "released",
+      "setting": {
+        "label": "2021",
+        "year_from": 2021,
+        "year_to": 2021
+      },
+      "appearances": [
+        {
+          "universe": "prime",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Finale Staffel.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "legends_s6",
+      "order": 90,
+      "section": 4,
+      "title_de": "DC's Legends of Tomorrow – Staffel 6",
+      "title_original": "DC's Legends of Tomorrow (S6)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2021,
+      "release_date": "2021-05-02",
+      "status": "released",
+      "setting": {
+        "label": "Zeitreisen, Ausgangspunkt 2021",
+        "year_from": 2021,
+        "year_to": 2021
+      },
+      "appearances": [
+        {
+          "universe": "prime",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "the_suicide_squad",
+      "order": 91,
+      "section": 4,
+      "title_de": "The Suicide Squad",
+      "title_original": "The Suicide Squad",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "Warner Bros. Pictures / DC Films",
+      "platform": "cinema",
+      "release_year": 2021,
+      "release_date": "2021-08-06",
+      "status": "released",
+      "setting": {
+        "label": "2021",
+        "year_from": 2021,
+        "year_to": 2021
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "In den USA zeitgleich auf HBO Max; lose Fortsetzung/Neustart",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "stargirl_s2",
+      "order": 92,
+      "section": 4,
+      "title_de": "Stargirl – Staffel 2",
+      "title_original": "Stargirl: Summer School (S2)",
+      "type": "series",
+      "franchise": "dc_streaming",
+      "studio": "Warner Bros. Television / Berlanti Productions",
+      "platform": "the_cw",
+      "release_year": 2021,
+      "release_date": "2021-08-10",
+      "status": "released",
+      "setting": {
+        "label": "2020/21",
+        "year_from": 2021,
+        "year_to": 2021
+      },
+      "appearances": [
+        {
+          "universe": "e2",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "titans_s3",
+      "order": 93,
+      "section": 4,
+      "title_de": "Titans – Staffel 3",
+      "title_original": "Titans (S3)",
+      "type": "series",
+      "franchise": "dc_streaming",
+      "studio": "Warner Bros. Television",
+      "platform": "max",
+      "release_year": 2021,
+      "release_date": "2021-08-12",
+      "status": "released",
+      "setting": {
+        "label": "2021, Gotham City",
+        "year_from": 2021,
+        "year_to": 2021
+      },
+      "appearances": [
+        {
+          "universe": "e9",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "doom_patrol_s3",
+      "order": 94,
+      "section": 4,
+      "title_de": "Doom Patrol – Staffel 3",
+      "title_original": "Doom Patrol (S3)",
+      "type": "series",
+      "franchise": "dc_streaming",
+      "studio": "Warner Bros. Television / Berlanti Productions",
+      "platform": "max",
+      "release_year": 2021,
+      "release_date": "2021-09-23",
+      "status": "released",
+      "setting": {
+        "label": "2021, mit Zeitreisen",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "e21",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "batwoman_s3",
+      "order": 95,
+      "section": 4,
+      "title_de": "Batwoman – Staffel 3",
+      "title_original": "Batwoman (S3)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2021,
+      "release_date": "2021-10-13",
+      "status": "released",
+      "setting": {
+        "label": "Gotham City, 2021–2022",
+        "year_from": 2021,
+        "year_to": 2022
+      },
+      "appearances": [
+        {
+          "universe": "prime",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Finale Staffel.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "legends_s7",
+      "order": 96,
+      "section": 4,
+      "title_de": "DC's Legends of Tomorrow – Staffel 7",
+      "title_original": "DC's Legends of Tomorrow (S7)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2021,
+      "release_date": "2021-10-13",
+      "status": "released",
+      "setting": {
+        "label": "überwiegend 1925–1930er (Zeitreise)",
+        "year_from": 1925,
+        "year_to": 1930
+      },
+      "appearances": [
+        {
+          "universe": "prime",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Letzte Staffel, endet mit Cliffhanger (Serie abgesetzt).",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "flash_s8",
+      "order": 97,
+      "section": 4,
+      "title_de": "The Flash – Staffel 8",
+      "title_original": "The Flash (S8)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2021,
+      "release_date": "2021-11-16",
+      "status": "released",
+      "setting": {
+        "label": "2021–2022",
+        "year_from": 2021,
+        "year_to": 2022
+      },
+      "appearances": [
+        {
+          "universe": "prime",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Fünfteiliges Event „Armageddon“ (Folgen 1–5) mit Gästen aus anderen Arrowverse-Serien",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "naomi",
+      "order": 98,
+      "section": 5,
+      "title_de": "Naomi",
+      "title_original": "Naomi",
+      "type": "series",
+      "franchise": "other_series",
+      "studio": "Warner Bros. Television / ARRAY Filmworks",
+      "platform": "the_cw",
+      "release_year": 2022,
+      "release_date": "2022-01-11",
+      "status": "released",
+      "setting": {
+        "label": "2022",
+        "year_from": 2022,
+        "year_to": 2022
+      },
+      "appearances": [
+        {
+          "universe": "solo",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Nur eine Staffel, eigene Welt.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "superman_lois_s2",
+      "order": 99,
+      "section": 5,
+      "title_de": "Superman & Lois – Staffel 2",
+      "title_original": "Superman & Lois (S2)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2022,
+      "release_date": "2022-01-11",
+      "status": "released",
+      "setting": {
+        "label": "Smallville, 2022",
+        "year_from": 2022,
+        "year_to": 2022
+      },
+      "appearances": [
+        {
+          "universe": "sl",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "bizarro",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "Bizarro-Welt"
+        }
+      ],
+      "note": "Etabliert die eigene Erde der Serie.",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "peacemaker_s1",
+      "order": 100,
+      "section": 5,
+      "title_de": "Peacemaker – Staffel 1",
+      "title_original": "Peacemaker (Season 1)",
+      "type": "series",
+      "franchise": "dceu",
+      "studio": "Warner Bros. Television / DC Films",
+      "platform": "max",
+      "release_year": 2022,
+      "release_date": "2022-01-13",
+      "status": "released",
+      "setting": {
+        "label": "2021",
+        "year_from": 2021,
+        "year_to": 2021
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "dcu",
+          "role": "secondary",
+          "certainty": "confirmed",
+          "note": "Laut James Gunn weitgehend DCU-Kanon; nur der Justice-League-Cameo im Finale wurde in S2 ersetzt"
+        }
+      ],
+      "note": "Spin-off von The Suicide Squad",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "the_batman_2022",
+      "order": 101,
+      "section": 5,
+      "title_de": "The Batman",
+      "title_original": "The Batman",
+      "type": "film",
+      "franchise": "elseworlds_reeves",
+      "studio": "Warner Bros. Pictures / DC Films",
+      "platform": "cinema",
+      "release_year": 2022,
+      "release_date": "2022-03-04",
+      "status": "released",
+      "setting": {
+        "label": "Batmans zweites Jahr",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "reeves",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Jahr im Film nicht genannt",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "stargirl_s3",
+      "order": 102,
+      "section": 5,
+      "title_de": "Stargirl – Staffel 3",
+      "title_original": "Stargirl: Frenemies (S3)",
+      "type": "series",
+      "franchise": "dc_streaming",
+      "studio": "Warner Bros. Television / Berlanti Productions",
+      "platform": "the_cw",
+      "release_year": 2022,
+      "release_date": "2022-08-31",
+      "status": "released",
+      "setting": {
+        "label": "2021/22",
+        "year_from": 2022,
+        "year_to": 2022
+      },
+      "appearances": [
+        {
+          "universe": "e2",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Letzte Staffel.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "black_adam",
+      "order": 103,
+      "section": 5,
+      "title_de": "Black Adam",
+      "title_original": "Black Adam",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "New Line Cinema / Seven Bucks / DC Films",
+      "platform": "cinema",
+      "release_year": 2022,
+      "release_date": "2022-10-21",
+      "status": "released",
+      "setting": {
+        "label": "2022 (Rückblenden 2600 v. Chr.)",
+        "year_from": -2600,
+        "year_to": 2022
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "titans_s4",
+      "order": 104,
+      "section": 5,
+      "title_de": "Titans – Staffel 4",
+      "title_original": "Titans (S4)",
+      "type": "series",
+      "franchise": "dc_streaming",
+      "studio": "Warner Bros. Television",
+      "platform": "max",
+      "release_year": 2022,
+      "release_date": "2022-11-03",
+      "status": "released",
+      "setting": {
+        "label": "2022",
+        "year_from": 2022,
+        "year_to": 2023
+      },
+      "appearances": [
+        {
+          "universe": "e9",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Letzte Staffel, zweite Hälfte ab April 2023.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "doom_patrol_s4",
+      "order": 105,
+      "section": 5,
+      "title_de": "Doom Patrol – Staffel 4",
+      "title_original": "Doom Patrol (S4)",
+      "type": "series",
+      "franchise": "dc_streaming",
+      "studio": "Warner Bros. Television / Berlanti Productions",
+      "platform": "max",
+      "release_year": 2022,
+      "release_date": "2022-12-08",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart, mit Zeitreisen",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "e21",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Letzte Staffel, zweite Hälfte ab Oktober 2023.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "flash_s9",
+      "order": 106,
+      "section": 5,
+      "title_de": "The Flash – Staffel 9",
+      "title_original": "The Flash (S9)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2023,
+      "release_date": "2023-02-08",
+      "status": "released",
+      "setting": {
+        "label": "2022–2023",
+        "year_from": 2022,
+        "year_to": 2023
+      },
+      "appearances": [
+        {
+          "universe": "prime",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Finale Staffel (13 Folgen); letzte Arrowverse-Staffel",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "superman_lois_s3",
+      "order": 107,
+      "section": 5,
+      "title_de": "Superman & Lois – Staffel 3",
+      "title_original": "Superman & Lois (S3)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2023,
+      "release_date": "2023-03-14",
+      "status": "released",
+      "setting": {
+        "label": "Smallville, 2023",
+        "year_from": 2023,
+        "year_to": 2023
+      },
+      "appearances": [
+        {
+          "universe": "sl",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "shazam_fury_of_the_gods",
+      "order": 108,
+      "section": 5,
+      "title_de": "Shazam! Fury of the Gods",
+      "title_original": "Shazam! Fury of the Gods",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "New Line Cinema / DC Films",
+      "platform": "cinema",
+      "release_year": 2023,
+      "release_date": "2023-03-17",
+      "status": "released",
+      "setting": {
+        "label": "2023",
+        "year_from": 2023,
+        "year_to": 2023
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "flash_2023",
+      "order": 109,
+      "section": 5,
+      "title_de": "The Flash",
+      "title_original": "The Flash",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "Warner Bros. Pictures / DC Studios",
+      "platform": "cinema",
+      "release_year": 2023,
+      "release_date": "2023-06-16",
+      "status": "released",
+      "setting": {
+        "label": "2023 / veränderte Zeitlinie 2013",
+        "year_from": 2013,
+        "year_to": 2023
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "flashpoint",
+          "role": "secondary",
+          "certainty": "confirmed"
+        },
+        {
+          "universe": "e89",
+          "role": "secondary",
+          "certainty": "disputed",
+          "note": "Keatons Bruce Wayne lebt in der veränderten Zeitlinie; Gleichsetzung mit Erde-89 ist naheliegend, aber im Film nicht benannt"
+        },
+        {
+          "universe": "e96",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Chronobowl: Reeves Superman und Slaters Supergirl (digital)"
+        },
+        {
+          "universe": "e66",
+          "role": "cameo",
+          "certainty": "confirmed",
+          "note": "Chronobowl: Adam Wests Batman (digital)"
+        }
+      ],
+      "note": "Weitere Chronobowl-Cameos ohne eigene Spur: George Reeves (Superman 1952), Nicolas Cage (nie gedrehtes Superman Lives)",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "blue_beetle",
+      "order": 110,
+      "section": 5,
+      "title_de": "Blue Beetle",
+      "title_original": "Blue Beetle",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "Warner Bros. Pictures / DC Studios",
+      "platform": "cinema",
+      "release_year": 2023,
+      "release_date": "2023-08-18",
+      "status": "released",
+      "setting": {
+        "label": "2023",
+        "year_from": 2023,
+        "year_to": 2023
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Ohne Bezüge zu anderen DCEU-Filmen; Jaime Reyes soll laut Gunn ins DCU übernommen werden",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "aquaman_lost_kingdom",
+      "order": 111,
+      "section": 5,
+      "title_de": "Aquaman: Lost Kingdom",
+      "title_original": "Aquaman and the Lost Kingdom",
+      "type": "film",
+      "franchise": "dceu",
+      "studio": "Warner Bros. Pictures / DC Studios",
+      "platform": "cinema",
+      "release_year": 2023,
+      "release_date": "2023-12-22",
+      "status": "released",
+      "setting": {
+        "label": "2023",
+        "year_from": 2023,
+        "year_to": 2023
+      },
+      "appearances": [
+        {
+          "universe": "dceu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Letzter Film des DCEU",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "the_penguin",
+      "order": 112,
+      "section": 5,
+      "title_de": "The Penguin",
+      "title_original": "The Penguin",
+      "type": "series",
+      "franchise": "elseworlds_reeves",
+      "studio": "HBO / DC Studios / Warner Bros. Television",
+      "platform": "max",
+      "release_year": 2024,
+      "release_date": "2024-09-19",
+      "status": "released",
+      "setting": {
+        "label": "eine Woche nach The Batman",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "reeves",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Miniserie, 8 Folgen, lief auf HBO",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "joker_folie_a_deux",
+      "order": 113,
+      "section": 5,
+      "title_de": "Joker: Folie à Deux",
+      "title_original": "Joker: Folie à Deux",
+      "type": "film",
+      "franchise": "joker",
+      "studio": "Warner Bros. Pictures / DC Studios",
+      "platform": "cinema",
+      "release_year": 2024,
+      "release_date": "2024-10-04",
+      "status": "released",
+      "setting": {
+        "label": "1983",
+        "year_from": 1983,
+        "year_to": 1983
+      },
+      "appearances": [
+        {
+          "universe": "joker",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": null,
+      "multiverse_relevant": false
+    },
+    {
+      "id": "superman_lois_s4",
+      "order": 114,
+      "section": 5,
+      "title_de": "Superman & Lois – Staffel 4",
+      "title_original": "Superman & Lois (S4)",
+      "type": "series",
+      "franchise": "arrowverse",
+      "studio": "Berlanti Productions / Warner Bros. Television",
+      "platform": "the_cw",
+      "release_year": 2024,
+      "release_date": "2024-10-07",
+      "status": "released",
+      "setting": {
+        "label": "Smallville, 2024",
+        "year_from": 2024,
+        "year_to": 2024
+      },
+      "appearances": [
+        {
+          "universe": "sl",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Finale Staffel (10 Folgen).",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "creature_commandos_s1",
+      "order": 115,
+      "section": 5,
+      "title_de": "Creature Commandos – Staffel 1",
+      "title_original": "Creature Commandos (S1)",
+      "type": "animated_series",
+      "franchise": "dcu",
+      "studio": "DC Studios / Warner Bros. Animation",
+      "platform": "max",
+      "release_year": 2024,
+      "release_date": "2024-12-05",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart (vor Superman)",
+        "year_from": 2024,
+        "year_to": 2024
+      },
+      "appearances": [
+        {
+          "universe": "dcu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Animiert, aber offizieller DCU-Kanon; erster DCU-Titel. Staffel 2 bestätigt, aber ohne Termin.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "superman_2025",
+      "order": 116,
+      "section": 5,
+      "title_de": "Superman",
+      "title_original": "Superman",
+      "type": "film",
+      "franchise": "dcu",
+      "studio": "DC Studios",
+      "platform": "cinema",
+      "release_year": 2025,
+      "release_date": "2025-07-11",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart, 3 Jahre nach Supermans erstem Auftritt",
+        "year_from": 2025,
+        "year_to": 2025
+      },
+      "appearances": [
+        {
+          "universe": "dcu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Erster DCU-Kinofilm.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "peacemaker_s2",
+      "order": 117,
+      "section": 5,
+      "title_de": "Peacemaker – Staffel 2",
+      "title_original": "Peacemaker (S2)",
+      "type": "series",
+      "franchise": "dcu",
+      "studio": "DC Studios",
+      "platform": "max",
+      "release_year": 2025,
+      "release_date": "2025-08-21",
+      "status": "released",
+      "setting": {
+        "label": "2025, nach Superman",
+        "year_from": 2025,
+        "year_to": 2025
+      },
+      "appearances": [
+        {
+          "universe": "dcu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Brücke DCEU→DCU. Ein Gerät öffnet Wege in eine Paralleldimension (in Quellen als „Erde-X“ bezeichnet, nicht identisch mit der Arrowverse-Erde-X; hier ohne eigene Spur).",
+      "multiverse_relevant": true
+    },
+    {
+      "id": "supergirl_2026",
+      "order": 118,
+      "section": 5,
+      "title_de": "Supergirl",
+      "title_original": "Supergirl",
+      "type": "film",
+      "franchise": "dcu",
+      "studio": "DC Studios",
+      "platform": "cinema",
+      "release_year": 2026,
+      "release_date": "2026-06-26",
+      "status": "released",
+      "setting": {
+        "label": "2026, Weltraum",
+        "year_from": 2026,
+        "year_to": 2026
+      },
+      "appearances": [
+        {
+          "universe": "dcu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "Mit Milly Alcock; Superman (Corenswet) hat mehrere Szenen (u. a. Rückblenden), Lobo (Jason Momoa) eine Nebenrolle. Keine Abspannszene.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "lanterns_s1",
+      "order": 119,
+      "section": 5,
+      "title_de": "Lanterns – Staffel 1",
+      "title_original": "Lanterns (S1)",
+      "type": "series",
+      "franchise": "dcu",
+      "studio": "DC Studios / HBO",
+      "platform": "max",
+      "release_year": 2026,
+      "release_date": "2026-08-16",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart, Nebraska",
+        "year_from": 2026,
+        "year_to": 2026
+      },
+      "appearances": [
+        {
+          "universe": "dcu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "8 Folgen, Finale 04.10.2026. Staffel 2 noch nicht offiziell bestellt (Stand Dez. 2026).",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "clayface",
+      "order": 120,
+      "section": 5,
+      "title_de": "Clayface",
+      "title_original": "Clayface",
+      "type": "film",
+      "franchise": "dcu",
+      "studio": "DC Studios",
+      "platform": "cinema",
+      "release_year": 2026,
+      "release_date": "2026-10-23",
+      "status": "released",
+      "setting": {
+        "label": "Gegenwart, Gotham City",
+        "year_from": 2026,
+        "year_to": 2026
+      },
+      "appearances": [
+        {
+          "universe": "dcu",
+          "role": "primary",
+          "certainty": "confirmed"
+        }
+      ],
+      "note": "DCU-Horrorfilm; Start von 11.09. auf 23.10.2026 verschoben.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "man_of_tomorrow",
+      "order": 121,
+      "section": 5,
+      "title_de": "Man of Tomorrow",
+      "title_original": "Man of Tomorrow",
+      "type": "film",
+      "franchise": "dcu",
+      "studio": "DC Studios",
+      "platform": "cinema",
+      "release_year": 2027,
+      "release_date": "2027-07-09",
+      "status": "upcoming",
+      "setting": {
+        "label": "offen",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "dcu",
+          "role": "primary",
+          "certainty": "announced"
+        }
+      ],
+      "note": "Offiziell für den 09.07.2027 (US) angekündigt; Superman-Fortsetzung, Lex Luthor als Verbündeter.",
+      "multiverse_relevant": false
+    },
+    {
+      "id": "the_batman_part_ii",
+      "order": 122,
+      "section": 5,
+      "title_de": "The Batman Part II",
+      "title_original": "The Batman Part II",
+      "type": "film",
+      "franchise": "elseworlds_reeves",
+      "studio": "Warner Bros. Pictures / DC Studios",
+      "platform": "cinema",
+      "release_year": 2028,
+      "release_date": "2028-02-18",
+      "status": "upcoming",
+      "setting": {
+        "label": "offen",
+        "year_from": null,
+        "year_to": null
+      },
+      "appearances": [
+        {
+          "universe": "reeves",
+          "role": "primary",
+          "certainty": "announced"
+        }
+      ],
+      "note": "Kinostart mehrfach verschoben (2.10.2026 → 1.10.2027 → 18.2.2028, Stand Juli 2026); deutscher Titel noch offen",
+      "multiverse_relevant": false
+    }
+  ],
+  "relations": [
+    {
+      "id": "r001",
+      "type": "continuation",
+      "from": "batman_1966_series",
+      "to": "batman_1966",
+      "from_universe": "e66",
+      "to_universe": "e66",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Batman",
+        "Robin"
+      ],
+      "description": "Kinofilm mit Serienbesetzung",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r002",
+      "type": "continuation",
+      "from": "superman_1978",
+      "to": "superman_ii",
+      "from_universe": "e96",
+      "to_universe": "e96",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Clark Kent",
+        "Lois Lane",
+        "General Zod"
+      ],
+      "description": "Direkte Fortsetzung; Zod aus dem Prolog kehrt zurück",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r003",
+      "type": "continuation",
+      "from": "superman_ii",
+      "to": "superman_iii",
+      "from_universe": "e96",
+      "to_universe": "e96",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Clark Kent"
+      ],
+      "description": "Neues Abenteuer derselben Figuren",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r004",
+      "type": "reference",
+      "from": "superman_iii",
+      "to": "supergirl_1984",
+      "from_universe": "e96",
+      "to_universe": "e96",
+      "mechanism": "dialogue",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Jimmy Olsen"
+      ],
+      "description": "Spin-off in derselben Welt: Jimmy Olsen tritt auf, Superman wird erwähnt",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r005",
+      "type": "continuation",
+      "from": "superman_iii",
+      "to": "superman_iv",
+      "from_universe": "e96",
+      "to_universe": "e96",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Clark Kent",
+        "Lex Luthor"
+      ],
+      "description": "Letzter Reeve-Film",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r006",
+      "type": "continuation",
+      "from": "swamp_thing_1982",
+      "to": "return_of_swamp_thing",
+      "from_universe": "solo",
+      "to_universe": "solo",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Swamp Thing",
+        "Anton Arcane"
+      ],
+      "description": "Fortsetzung, Arcane kehrt zurück",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r007",
+      "type": "continuation",
+      "from": "batman_1989",
+      "to": "batman_returns",
+      "from_universe": "e89",
+      "to_universe": "e89",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Bruce Wayne",
+        "Alfred"
+      ],
+      "description": "Burtons zweiter Batman-Film",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r008",
+      "type": "continuation",
+      "from": "batman_returns",
+      "to": "batman_forever",
+      "from_universe": "e89",
+      "to_universe": "e89",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Alfred",
+        "Commissioner Gordon"
+      ],
+      "description": "Lose Fortsetzung mit neuem Batman-Darsteller",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r009",
+      "type": "continuation",
+      "from": "batman_forever",
+      "to": "batman_robin",
+      "from_universe": "e89",
+      "to_universe": "e89",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Batman",
+        "Robin"
+      ],
+      "description": "Fortsetzung mit Robin (Dick Grayson)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r010",
+      "type": "reference",
+      "from": "batman_returns",
+      "to": "catwoman_2004",
+      "from_universe": "e89",
+      "to_universe": "solo",
+      "mechanism": "archive_footage",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Selina Kyle"
+      ],
+      "description": "Unter den früheren Catwomen wird ein Foto von Michelle Pfeiffer gezeigt",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r011",
+      "type": "continuation",
+      "from": "superman_ii",
+      "to": "superman_returns",
+      "from_universe": "e96",
+      "to_universe": "e96",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Clark Kent",
+        "Lois Lane",
+        "Lex Luthor"
+      ],
+      "description": "Knüpft an Superman I/II an; III und IV werden übergangen",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r012",
+      "type": "continuation",
+      "from": "batman_begins",
+      "to": "the_dark_knight",
+      "from_universe": "nolan",
+      "to_universe": "nolan",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Bruce Wayne",
+        "Jim Gordon"
+      ],
+      "description": "Direkte Fortsetzung; Joker-Karte am Ende von Begins",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r013",
+      "type": "continuation",
+      "from": "the_dark_knight",
+      "to": "the_dark_knight_rises",
+      "from_universe": "nolan",
+      "to_universe": "nolan",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Bruce Wayne",
+        "Jim Gordon"
+      ],
+      "description": "Acht Jahre nach The Dark Knight",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r014",
+      "type": "continuation",
+      "from": "arrow_s1",
+      "to": "arrow_s2",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 2 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r015",
+      "type": "continuation",
+      "from": "arrow_s2",
+      "to": "flash_s1",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Barry Allen"
+      ],
+      "description": "Barry Allen wird in Arrow eingeführt; Flash-Pilotfolge knüpft an",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r016",
+      "type": "continuation",
+      "from": "arrow_s2",
+      "to": "arrow_s3",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 3 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r017",
+      "type": "continuation",
+      "from": "flash_s1",
+      "to": "arrow_s3",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Barry Allen",
+        "Oliver Queen"
+      ],
+      "description": "Crossover „Flash vs. Arrow“: The Flash S1 F8 → Arrow S3 F8",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r018",
+      "type": "continuation",
+      "from": "flash_s1",
+      "to": "flash_s2",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 2 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r019",
+      "type": "continuation",
+      "from": "arrow_s3",
+      "to": "arrow_s4",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 4 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r020",
+      "type": "continuation",
+      "from": "constantine_2014",
+      "to": "arrow_s4",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "John Constantine"
+      ],
+      "description": "Arrow S4 F5 „Haunted“: Constantine hilft bei Saras Seele, holt ihn ins Arrowverse",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r021",
+      "type": "continuation",
+      "from": "flash_s2",
+      "to": "arrow_s4",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Vandal Savage",
+        "Hawkgirl",
+        "Hawkman"
+      ],
+      "description": "Crossover „Heroes Join Forces“: The Flash S2 F8 → Arrow S4 F8",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r022",
+      "type": "crossover",
+      "from": "flash_s2",
+      "to": "supergirl_s1",
+      "from_universe": "e1",
+      "to_universe": "e38",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Barry Allen / The Flash"
+      ],
+      "description": "'Worlds Finest': Barry landet auf Erde-38",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r023",
+      "type": "continuation",
+      "from": "flash_s1",
+      "to": "legends_s1",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Firestorm",
+        "Captain Cold",
+        "Heat Wave"
+      ],
+      "description": "Spätere Legends-Mitglieder werden eingeführt",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r024",
+      "type": "continuation",
+      "from": "arrow_s3",
+      "to": "legends_s1",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Ray Palmer"
+      ],
+      "description": "Ray Palmer/The Atom wird eingeführt",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r025",
+      "type": "continuation",
+      "from": "flash_s2",
+      "to": "legends_s1",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Hawkgirl",
+        "Hawkman",
+        "Vandal Savage"
+      ],
+      "description": "Crossover 'Heroes Join Forces' führt Savage und die Hawks ein",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r026",
+      "type": "continuation",
+      "from": "arrow_s4",
+      "to": "legends_s1",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Hawkgirl",
+        "Hawkman",
+        "Vandal Savage"
+      ],
+      "description": "Crossover 'Legends of Yesterday' bereitet Legends vor",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r027",
+      "type": "continuation",
+      "from": "man_of_steel",
+      "to": "batman_v_superman",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Superman",
+        "Lois Lane"
+      ],
+      "description": "Folgen der Schlacht von Metropolis",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r028",
+      "type": "continuation",
+      "from": "batman_v_superman",
+      "to": "suicide_squad_2016",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Amanda Waller",
+        "Bruce Wayne"
+      ],
+      "description": "Welt nach Supermans Tod; Batman taucht auf",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r029",
+      "type": "continuation",
+      "from": "flash_s2",
+      "to": "flash_s3",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 3 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r030",
+      "type": "crossover",
+      "from": "flash_s2",
+      "to": "arrow_s5",
+      "from_universe": "e2a",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Black Siren"
+      ],
+      "description": "Laurel von Erde-2 (Black Siren) kommt nach Erde-1",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r031",
+      "type": "continuation",
+      "from": "arrow_s4",
+      "to": "arrow_s5",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 5 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r032",
+      "type": "continuation",
+      "from": "flash_s3",
+      "to": "arrow_s5",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Dominators"
+      ],
+      "description": "„Invasion!“ Teil 1 (The Flash S3 F8) → Teil 2 (Arrow S5 F8)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r033",
+      "type": "continuation",
+      "from": "supergirl_s1",
+      "to": "supergirl_s2",
+      "from_universe": "e38",
+      "to_universe": "e38",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r034",
+      "type": "crossover",
+      "from": "flash_s3",
+      "to": "supergirl_s2",
+      "from_universe": "e1",
+      "to_universe": "e38",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Barry Allen / The Flash",
+        "Cisco Ramon"
+      ],
+      "description": "'Invasion!': Barry & Cisco holen Kara; später Musical-Crossover 'Duet'",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r035",
+      "type": "continuation",
+      "from": "legends_s1",
+      "to": "legends_s2",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r036",
+      "type": "continuation",
+      "from": "arrow_s5",
+      "to": "legends_s2",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [],
+      "description": "'Invasion!' Teil 2 → Teil 3",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r037",
+      "type": "crossover",
+      "from": "supergirl_s2",
+      "to": "legends_s2",
+      "from_universe": "e38",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Kara Danvers / Supergirl"
+      ],
+      "description": "'Invasion!' Teil 3: Kara kämpft auf Erde-1",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r038",
+      "type": "continuation",
+      "from": "batman_v_superman",
+      "to": "wonder_woman_2017",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Diana Prince"
+      ],
+      "description": "Das alte Foto aus BvS führt in Dianas Vorgeschichte",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r039",
+      "type": "continuation",
+      "from": "supergirl_s2",
+      "to": "supergirl_s3",
+      "from_universe": "e38",
+      "to_universe": "e38",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r040",
+      "type": "continuation",
+      "from": "flash_s3",
+      "to": "flash_s4",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 4 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r041",
+      "type": "crossover",
+      "from": "supergirl_s3",
+      "to": "flash_s4",
+      "from_universe": "e38",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Kara Danvers",
+        "Overgirl"
+      ],
+      "description": "Crisis on Earth-X Teil 3 (The Flash S4 F8)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r042",
+      "type": "continuation",
+      "from": "constantine_2014",
+      "to": "legends_s3",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "John Constantine"
+      ],
+      "description": "Constantines Schuld wegen Astra (aus der NBC-Serie) wird in Legends fortgeführt; ab S4 Hauptfigur",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r043",
+      "type": "continuation",
+      "from": "legends_s2",
+      "to": "legends_s3",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r044",
+      "type": "continuation",
+      "from": "flash_s4",
+      "to": "legends_s3",
+      "from_universe": "e1",
+      "to_universe": "ex",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [],
+      "description": "'Crisis on Earth-X' Teil 3 → Teil 4",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r045",
+      "type": "continuation",
+      "from": "arrow_s5",
+      "to": "arrow_s6",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 6 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r046",
+      "type": "crossover",
+      "from": "supergirl_s3",
+      "to": "arrow_s6",
+      "from_universe": "e38",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Kara Danvers",
+        "Alex Danvers"
+      ],
+      "description": "Crisis on Earth-X Teil 1 (Supergirl S3 F8) → Teil 2 (Arrow S6 F8): Kara reist zur Hochzeit nach Erde-1, Erde-X-Nazis greifen an",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r047",
+      "type": "continuation",
+      "from": "batman_v_superman",
+      "to": "justice_league_2017",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Bruce Wayne",
+        "Diana Prince",
+        "Superman"
+      ],
+      "description": "Batman sammelt nach Supermans Tod ein Team",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r048",
+      "type": "continuation",
+      "from": "wonder_woman_2017",
+      "to": "justice_league_2017",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Diana Prince"
+      ],
+      "description": "Diana schließt sich dem Team an",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r049",
+      "type": "continuation",
+      "from": "black_lightning_s1",
+      "to": "black_lightning_s2",
+      "from_universe": "bl",
+      "to_universe": "bl",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r050",
+      "type": "crossover",
+      "from": "flash_1990",
+      "to": "flash_s5",
+      "from_universe": "e90",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Barry Allen (John Wesley Shipp)"
+      ],
+      "description": "Elseworlds Teil 1: der Flash von Erde-90 warnt vor dem Monitor",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r051",
+      "type": "continuation",
+      "from": "flash_s4",
+      "to": "flash_s5",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 5 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r052",
+      "type": "continuation",
+      "from": "supergirl_s3",
+      "to": "supergirl_s4",
+      "from_universe": "e38",
+      "to_universe": "e38",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r053",
+      "type": "crossover",
+      "from": "flash_s5",
+      "to": "supergirl_s4",
+      "from_universe": "e1",
+      "to_universe": "e38",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Barry Allen / The Flash",
+        "Oliver Queen / Green Arrow"
+      ],
+      "description": "'Elseworlds' Teil 1 → Teil 3",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r054",
+      "type": "continuation",
+      "from": "arrow_s6",
+      "to": "arrow_s7",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 7 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r055",
+      "type": "continuation",
+      "from": "flash_s5",
+      "to": "arrow_s7",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Barry Allen",
+        "Oliver Queen",
+        "John Deegan"
+      ],
+      "description": "Elseworlds Teil 1 (The Flash S5 F9) → Teil 2 (Arrow S7 F9)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r056",
+      "type": "crossover",
+      "from": "supergirl_s4",
+      "to": "arrow_s7",
+      "from_universe": "e38",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Kara Danvers",
+        "Clark Kent",
+        "Lois Lane"
+      ],
+      "description": "Elseworlds Teil 2: Kara, Clark und Lois auf Erde-1 (Gotham)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r057",
+      "type": "continuation",
+      "from": "legends_s3",
+      "to": "legends_s4",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r058",
+      "type": "continuation",
+      "from": "justice_league_2017",
+      "to": "aquaman_2018",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Arthur Curry"
+      ],
+      "description": "Aquaman nach den Ereignissen von Justice League",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r059",
+      "type": "reference",
+      "from": "titans_s1",
+      "to": "doom_patrol_s1",
+      "from_universe": "e9",
+      "to_universe": "e21",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Robotman",
+        "Negative Man",
+        "Elasti-Woman",
+        "Chief"
+      ],
+      "description": "Titans S1 Folge 4 ist der Backdoor-Pilot; die Serie spielt aber auf eigener Erde-21 (Robotman neu besetzt)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r060",
+      "type": "reference",
+      "from": "justice_league_2017",
+      "to": "shazam_2019",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Superman"
+      ],
+      "description": "Freddy sammelt Justice-League-Andenken; Superman erscheint kurz am Ende",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r061",
+      "type": "continuation",
+      "from": "titans_s1",
+      "to": "titans_s2",
+      "from_universe": "e9",
+      "to_universe": "e9",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r062",
+      "type": "reference",
+      "from": "batman_1966_series",
+      "to": "supergirl_s5",
+      "from_universe": "e66",
+      "to_universe": "e66",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Dick Grayson (Burt Ward)"
+      ],
+      "description": "Crisis, Teil 1: Kurzbesuch auf Erde-66",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r063",
+      "type": "reference",
+      "from": "batman_1989",
+      "to": "supergirl_s5",
+      "from_universe": "e89",
+      "to_universe": "e89",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Alexander Knox"
+      ],
+      "description": "Crisis, Teil 1: Kurzbesuch auf Erde-89 (Robert Wuhl)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r064",
+      "type": "continuation",
+      "from": "supergirl_s4",
+      "to": "supergirl_s5",
+      "from_universe": "e38",
+      "to_universe": "e38",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r065",
+      "type": "reference",
+      "from": "titans_s2",
+      "to": "supergirl_s5",
+      "from_universe": "e9",
+      "to_universe": "e9",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Hawk",
+        "Jason Todd"
+      ],
+      "description": "Crisis Teil 1: Kurzbesuch auf Erde-9 (Hawk und Jason Todd), kurz bevor die Antimaterie-Welle sie erreicht",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r066",
+      "type": "reference",
+      "from": "smallville",
+      "to": "batwoman_s1",
+      "from_universe": "e167",
+      "to_universe": "e167",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Clark Kent (Tom Welling)",
+        "Lois Lane (Erica Durance)"
+      ],
+      "description": "Crisis, Teil 2: Besuch auf Erde-167",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r067",
+      "type": "crossover",
+      "from": "superman_returns",
+      "to": "batwoman_s1",
+      "from_universe": "e96",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Clark Kent / Superman (Brandon Routh)"
+      ],
+      "description": "Crisis, Teil 2: der ältere Superman von Erde-96 schließt sich den Helden an",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r068",
+      "type": "reference",
+      "from": "arrow_s7",
+      "to": "batwoman_s1",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Kate Kane / Batwoman"
+      ],
+      "description": "'Elseworlds' Teil 2 führt Kate Kane ein",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r069",
+      "type": "crossover",
+      "from": "supergirl_s5",
+      "to": "batwoman_s1",
+      "from_universe": "e38",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Crisis on Infinite Earths Teil 1 (Supergirl S5 F9) → Teil 2 (Batwoman S1 F9)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r070",
+      "type": "continuation",
+      "from": "black_lightning_s2",
+      "to": "black_lightning_s3",
+      "from_universe": "bl",
+      "to_universe": "bl",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r071",
+      "type": "crossover",
+      "from": "flash_1990",
+      "to": "flash_s6",
+      "from_universe": "e90",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Barry Allen (John Wesley Shipp)"
+      ],
+      "description": "Crisis Teil 3: der Flash von Erde-90 kehrt zurück",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r072",
+      "type": "reference",
+      "from": "birds_of_prey_2002",
+      "to": "flash_s6",
+      "from_universe": "e203",
+      "to_universe": "e203",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Helena Kyle (Ashley Scott)"
+      ],
+      "description": "Crisis Teil 3: Cameo der Huntress auf Erde-203",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r073",
+      "type": "reference",
+      "from": "flash_s1",
+      "to": "flash_s6",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Barry Allen"
+      ],
+      "description": "Zeitungsartikel aus 2024 („Flash vermisst – verschwindet in Crisis“) ab der Pilotfolge von S1 deutet die Crisis an",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r074",
+      "type": "crossover",
+      "from": "lucifer",
+      "to": "flash_s6",
+      "from_universe": "e666",
+      "to_universe": "e666",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Lucifer Morningstar",
+        "John Constantine"
+      ],
+      "description": "Crisis Teil 3: Constantine trifft Lucifer auf Erde-666",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r075",
+      "type": "continuation",
+      "from": "flash_s5",
+      "to": "flash_s6",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 6 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r076",
+      "type": "crossover",
+      "from": "supergirl_s5",
+      "to": "flash_s6",
+      "from_universe": "e38",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Kara Danvers / Supergirl",
+        "Clark Kent / Superman",
+        "Lois Lane"
+      ],
+      "description": "'Crisis on Infinite Earths' Teil 1 → Teil 3",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r077",
+      "type": "continuation",
+      "from": "batwoman_s1",
+      "to": "flash_s6",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Crisis Teil 2 → Teil 3 (The Flash S6 F9)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r078",
+      "type": "crossover",
+      "from": "black_lightning_s3",
+      "to": "flash_s6",
+      "from_universe": "bl",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Jefferson Pierce"
+      ],
+      "description": "Black Lightning schließt sich in der Crisis den Helden an; seine Welt geht in Erde-Prime auf",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r079",
+      "type": "reference",
+      "from": "flash_s2",
+      "to": "arrow_s8",
+      "from_universe": "e2a",
+      "to_universe": "e2a",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [],
+      "description": "Erde-2 aus The Flash S2 wird in Arrow S8 Folge 1 zerstört",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r080",
+      "type": "crossover",
+      "from": "justice_league_2017",
+      "to": "arrow_s8",
+      "from_universe": "dceu",
+      "to_universe": "e1",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Barry Allen (Ezra Miller)"
+      ],
+      "description": "Crisis Teil 4: die beiden Barrys begegnen sich in der Speed Force",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r081",
+      "type": "continuation",
+      "from": "arrow_s7",
+      "to": "arrow_s8",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 8 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r082",
+      "type": "crossover",
+      "from": "supergirl_s5",
+      "to": "arrow_s8",
+      "from_universe": "e38",
+      "to_universe": "prime",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": true,
+      "characters": [
+        "Kara Danvers"
+      ],
+      "description": "Erde-38 geht in Erde-Prime auf",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r083",
+      "type": "continuation",
+      "from": "flash_s6",
+      "to": "arrow_s8",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Crisis Teil 3 → Teil 4 (Arrow S8 F8)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r084",
+      "type": "continuation",
+      "from": "legends_s4",
+      "to": "legends_s5",
+      "from_universe": "e1",
+      "to_universe": "prime",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r085",
+      "type": "crossover",
+      "from": "doom_patrol_s1",
+      "to": "legends_s5",
+      "from_universe": "e21",
+      "to_universe": "prime",
+      "mechanism": "archive_footage",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Robotman",
+        "Crazy Jane",
+        "Elasti-Woman",
+        "Cyborg",
+        "Negative Man"
+      ],
+      "description": "Crisis Teil 5: Erde-21 in der Schlussmontage",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r086",
+      "type": "crossover",
+      "from": "swamp_thing_2019",
+      "to": "legends_s5",
+      "from_universe": "e19",
+      "to_universe": "prime",
+      "mechanism": "archive_footage",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Swamp Thing"
+      ],
+      "description": "Crisis Teil 5: Erde-19 in der Schlussmontage",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r087",
+      "type": "crossover",
+      "from": "titans_s2",
+      "to": "legends_s5",
+      "from_universe": "e9",
+      "to_universe": "prime",
+      "mechanism": "archive_footage",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Dick Grayson",
+        "Rachel Roth",
+        "Starfire",
+        "Hawk",
+        "Dove",
+        "Jason Todd"
+      ],
+      "description": "Crisis Teil 5: Erde-9 in der Schlussmontage des neuen Multiversums",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r088",
+      "type": "continuation",
+      "from": "arrow_s8",
+      "to": "legends_s5",
+      "from_universe": "e1",
+      "to_universe": "prime",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": true,
+      "characters": [],
+      "description": "'Crisis on Infinite Earths' Teil 4 → Teil 5; danach gilt Erde-Prime",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r089",
+      "type": "continuation",
+      "from": "suicide_squad_2016",
+      "to": "birds_of_prey_2020",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Harley Quinn"
+      ],
+      "description": "Harley nach der Trennung vom Joker",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r090",
+      "type": "crossover",
+      "from": "legends_s5",
+      "to": "stargirl_s1",
+      "from_universe": "prime",
+      "to_universe": "e2",
+      "mechanism": "archive_footage",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Stargirl",
+        "Wildcat",
+        "Dr. Mid-Nite",
+        "Hourman"
+      ],
+      "description": "Crisis Teil 5 zeigt Stargirls Erde-2 vor dem Serienstart (Szenen aus Stargirl S1)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r091",
+      "type": "continuation",
+      "from": "doom_patrol_s1",
+      "to": "doom_patrol_s2",
+      "from_universe": "e21",
+      "to_universe": "e21",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r092",
+      "type": "continuation",
+      "from": "wonder_woman_2017",
+      "to": "wonder_woman_1984",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Diana Prince",
+        "Steve Trevor"
+      ],
+      "description": "Diana 66 Jahre später",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r093",
+      "type": "continuation",
+      "from": "batwoman_s1",
+      "to": "batwoman_s2",
+      "from_universe": "e1",
+      "to_universe": "prime",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r094",
+      "type": "continuation",
+      "from": "black_lightning_s3",
+      "to": "black_lightning_s4",
+      "from_universe": "bl",
+      "to_universe": "prime",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r095",
+      "type": "continuation",
+      "from": "flash_s6",
+      "to": "flash_s7",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 7 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r096",
+      "type": "reference",
+      "from": "supergirl_s4",
+      "to": "superman_lois_s1",
+      "from_universe": "e38",
+      "to_universe": "sl",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Clark Kent / Superman",
+        "Lois Lane"
+      ],
+      "description": "Hoechlins Clark und Tullochs Lois stammen aus Supergirl/Elseworlds; später eigene Erde",
+      "certainty": "disputed"
+    },
+    {
+      "id": "r097",
+      "type": "continuation",
+      "from": "batman_v_superman",
+      "to": "zack_snyders_justice_league",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Bruce Wayne",
+        "Diana Prince",
+        "Superman"
+      ],
+      "description": "Snyders Fassung setzt direkt an BvS an",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r098",
+      "type": "reference",
+      "from": "justice_league_2017",
+      "to": "zack_snyders_justice_league",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [],
+      "description": "Alternative Fassung derselben Geschichte; eine von beiden reicht",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r099",
+      "type": "continuation",
+      "from": "supergirl_s5",
+      "to": "supergirl_s6",
+      "from_universe": "e38",
+      "to_universe": "prime",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r100",
+      "type": "continuation",
+      "from": "legends_s5",
+      "to": "legends_s6",
+      "from_universe": "prime",
+      "to_universe": "prime",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r101",
+      "type": "continuation",
+      "from": "suicide_squad_2016",
+      "to": "the_suicide_squad",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Harley Quinn",
+        "Rick Flag",
+        "Captain Boomerang",
+        "Amanda Waller"
+      ],
+      "description": "Neue Mission mit teils bekannten Figuren",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r102",
+      "type": "continuation",
+      "from": "stargirl_s1",
+      "to": "stargirl_s2",
+      "from_universe": "e2",
+      "to_universe": "e2",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r103",
+      "type": "continuation",
+      "from": "titans_s2",
+      "to": "titans_s3",
+      "from_universe": "e9",
+      "to_universe": "e9",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r104",
+      "type": "continuation",
+      "from": "doom_patrol_s2",
+      "to": "doom_patrol_s3",
+      "from_universe": "e21",
+      "to_universe": "e21",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r105",
+      "type": "continuation",
+      "from": "batwoman_s2",
+      "to": "batwoman_s3",
+      "from_universe": "prime",
+      "to_universe": "prime",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r106",
+      "type": "continuation",
+      "from": "legends_s6",
+      "to": "legends_s7",
+      "from_universe": "prime",
+      "to_universe": "prime",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r107",
+      "type": "continuation",
+      "from": "arrow_s8",
+      "to": "flash_s8",
+      "from_universe": "prime",
+      "to_universe": "prime",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Mia Queen"
+      ],
+      "description": "Armageddon: Mia Queen kehrt zurück",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r108",
+      "type": "continuation",
+      "from": "legends_s5",
+      "to": "flash_s8",
+      "from_universe": "prime",
+      "to_universe": "prime",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Ray Palmer",
+        "Ryan Choi",
+        "Damien Darhk"
+      ],
+      "description": "Armageddon: Gäste aus Legends/Crisis",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r109",
+      "type": "continuation",
+      "from": "black_lightning_s4",
+      "to": "flash_s8",
+      "from_universe": "prime",
+      "to_universe": "prime",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Jefferson Pierce"
+      ],
+      "description": "Armageddon: Black Lightning hilft Team Flash",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r110",
+      "type": "continuation",
+      "from": "flash_s7",
+      "to": "flash_s8",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 8 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r111",
+      "type": "continuation",
+      "from": "supergirl_s6",
+      "to": "flash_s8",
+      "from_universe": "prime",
+      "to_universe": "prime",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Alex Danvers"
+      ],
+      "description": "Armageddon: Alex Danvers als Sentinel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r112",
+      "type": "continuation",
+      "from": "batwoman_s3",
+      "to": "flash_s8",
+      "from_universe": "prime",
+      "to_universe": "prime",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Ryan Wilder"
+      ],
+      "description": "Armageddon: Batwoman hilft Team Flash",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r113",
+      "type": "continuation",
+      "from": "superman_lois_s1",
+      "to": "superman_lois_s2",
+      "from_universe": "sl",
+      "to_universe": "sl",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r114",
+      "type": "reference",
+      "from": "zack_snyders_justice_league",
+      "to": "peacemaker_s1",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Aquaman",
+        "The Flash"
+      ],
+      "description": "Kurzer Justice-League-Auftritt im Staffelfinale",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r115",
+      "type": "continuation",
+      "from": "the_suicide_squad",
+      "to": "peacemaker_s1",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Peacemaker",
+        "Amanda Waller",
+        "John Economos"
+      ],
+      "description": "Peacemaker überlebt Corto Maltese",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r116",
+      "type": "continuation",
+      "from": "stargirl_s2",
+      "to": "stargirl_s3",
+      "from_universe": "e2",
+      "to_universe": "e2",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r117",
+      "type": "reference",
+      "from": "man_of_steel",
+      "to": "black_adam",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "post_credit",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Superman"
+      ],
+      "description": "Abspann: Superman trifft Black Adam",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r118",
+      "type": "reference",
+      "from": "peacemaker_s1",
+      "to": "black_adam",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Amanda Waller"
+      ],
+      "description": "Waller schickt die Justice Society",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r119",
+      "type": "continuation",
+      "from": "titans_s3",
+      "to": "titans_s4",
+      "from_universe": "e9",
+      "to_universe": "e9",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r120",
+      "type": "continuation",
+      "from": "doom_patrol_s3",
+      "to": "doom_patrol_s4",
+      "from_universe": "e21",
+      "to_universe": "e21",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r121",
+      "type": "reference",
+      "from": "arrow_s8",
+      "to": "flash_s9",
+      "from_universe": "prime",
+      "to_universe": "prime",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Oliver Queen"
+      ],
+      "description": "Stephen Amell kehrt in der letzten Staffel ein letztes Mal als Oliver zurück",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r122",
+      "type": "continuation",
+      "from": "flash_s8",
+      "to": "flash_s9",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Staffel 9 setzt fort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r123",
+      "type": "continuation",
+      "from": "superman_lois_s2",
+      "to": "superman_lois_s3",
+      "from_universe": "sl",
+      "to_universe": "sl",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r124",
+      "type": "continuation",
+      "from": "shazam_2019",
+      "to": "shazam_fury_of_the_gods",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Billy Batson",
+        "Shazam-Familie"
+      ],
+      "description": "Fortsetzung",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r125",
+      "type": "reference",
+      "from": "wonder_woman_1984",
+      "to": "shazam_fury_of_the_gods",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Diana Prince"
+      ],
+      "description": "Wonder Woman tritt kurz auf",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r126",
+      "type": "reference",
+      "from": "peacemaker_s1",
+      "to": "shazam_fury_of_the_gods",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "post_credit",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Emilia Harcourt",
+        "John Economos"
+      ],
+      "description": "Abspann: Harcourt und Economos werben Shazam an",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r127",
+      "type": "crossover",
+      "from": "batman_1966_series",
+      "to": "flash_2023",
+      "from_universe": "e66",
+      "to_universe": "dceu",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Batman (West)"
+      ],
+      "description": "Chronobowl: Adam Wests Batman",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r128",
+      "type": "crossover",
+      "from": "superman_1978",
+      "to": "flash_2023",
+      "from_universe": "e96",
+      "to_universe": "dceu",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Superman (Reeve)",
+        "Supergirl (Slater)"
+      ],
+      "description": "Chronobowl zeigt Reeves Welt",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r129",
+      "type": "crossover",
+      "from": "supergirl_1984",
+      "to": "flash_2023",
+      "from_universe": "e96",
+      "to_universe": "dceu",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Supergirl (Slater)"
+      ],
+      "description": "Chronobowl: Helen Slaters Supergirl",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r130",
+      "type": "crossover",
+      "from": "batman_returns",
+      "to": "flash_2023",
+      "from_universe": "e89",
+      "to_universe": "flashpoint",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Bruce Wayne (Keaton)"
+      ],
+      "description": "Keatons Batman kehrt zurück, lebt in der veränderten Zeitlinie",
+      "certainty": "disputed"
+    },
+    {
+      "id": "r131",
+      "type": "reference",
+      "from": "batman_robin",
+      "to": "flash_2023",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Bruce Wayne (Clooney)"
+      ],
+      "description": "Schlussgag: George Clooney als Bruce Wayne der neuen Welt",
+      "certainty": "disputed"
+    },
+    {
+      "id": "r132",
+      "type": "reference",
+      "from": "man_of_steel",
+      "to": "flash_2023",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "General Zod"
+      ],
+      "description": "Zods Invasion wiederholt sich in der veränderten Zeitlinie",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r133",
+      "type": "continuation",
+      "from": "justice_league_2017",
+      "to": "flash_2023",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Barry Allen",
+        "Bruce Wayne"
+      ],
+      "description": "Barry nach der Justice League",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r134",
+      "type": "reference",
+      "from": "aquaman_2018",
+      "to": "flash_2023",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "post_credit",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Arthur Curry"
+      ],
+      "description": "Abspann mit Aquaman",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r135",
+      "type": "reference",
+      "from": "wonder_woman_1984",
+      "to": "flash_2023",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Diana Prince"
+      ],
+      "description": "Wonder Woman hilft kurz",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r136",
+      "type": "continuation",
+      "from": "zack_snyders_justice_league",
+      "to": "flash_2023",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Barry Allen",
+        "Bruce Wayne"
+      ],
+      "description": "Speed Force und Barrys Mutter",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r137",
+      "type": "continuation",
+      "from": "aquaman_2018",
+      "to": "aquaman_lost_kingdom",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Arthur Curry",
+        "Orm",
+        "Black Manta"
+      ],
+      "description": "Fortsetzung",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r138",
+      "type": "continuation",
+      "from": "the_batman_2022",
+      "to": "the_penguin",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Oz Cobb"
+      ],
+      "description": "Setzt eine Woche nach The Batman an",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r139",
+      "type": "continuation",
+      "from": "joker_2019",
+      "to": "joker_folie_a_deux",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Arthur Fleck"
+      ],
+      "description": "Arthur zwei Jahre später in Arkham",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r140",
+      "type": "continuation",
+      "from": "superman_lois_s3",
+      "to": "superman_lois_s4",
+      "from_universe": "sl",
+      "to_universe": "sl",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [],
+      "description": "Nächste Staffel",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r141",
+      "type": "reference",
+      "from": "the_suicide_squad",
+      "to": "creature_commandos_s1",
+      "from_universe": "dceu",
+      "to_universe": "dcu",
+      "mechanism": "dialogue",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Rick Flag Sr."
+      ],
+      "description": "Rick Flag Sr. trauert um seinen Sohn aus The Suicide Squad",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r142",
+      "type": "continuation",
+      "from": "creature_commandos_s1",
+      "to": "superman_2025",
+      "from_universe": "dcu",
+      "to_universe": "dcu",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Rick Flag Sr."
+      ],
+      "description": "Rick Flag Sr. leitet in Superman die Regierungsbehörde ARGUS",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r143",
+      "type": "continuation",
+      "from": "peacemaker_s1",
+      "to": "peacemaker_s2",
+      "from_universe": "dceu",
+      "to_universe": "dcu",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Peacemaker",
+        "Vigilante",
+        "Emilia Harcourt",
+        "John Economos",
+        "Leota Adebayo"
+      ],
+      "description": "Staffel 2 setzt Staffel 1 fort, verlegt die Serie aber ins DCU (Justice-League-Cameo durch Justice Gang ersetzt)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r144",
+      "type": "continuation",
+      "from": "creature_commandos_s1",
+      "to": "peacemaker_s2",
+      "from_universe": "dcu",
+      "to_universe": "dcu",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Rick Flag Sr."
+      ],
+      "description": "Rick Flag Sr. sucht Rache an Peacemaker",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r145",
+      "type": "continuation",
+      "from": "superman_2025",
+      "to": "peacemaker_s2",
+      "from_universe": "dcu",
+      "to_universe": "dcu",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Guy Gardner",
+        "Hawkgirl",
+        "Maxwell Lord",
+        "Lex Luthor"
+      ],
+      "description": "Justice Gang aus Superman; Peacemaker bewirbt sich dort",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r146",
+      "type": "continuation",
+      "from": "superman_2025",
+      "to": "supergirl_2026",
+      "from_universe": "dcu",
+      "to_universe": "dcu",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Kara Zor-El",
+        "Krypto",
+        "Superman"
+      ],
+      "description": "Kara und Krypto aus Superman; Superman hat mehrere Szenen (u. a. Rückblenden)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r147",
+      "type": "continuation",
+      "from": "peacemaker_s2",
+      "to": "man_of_tomorrow",
+      "from_universe": "dcu",
+      "to_universe": "dcu",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Lex Luthor",
+        "Rick Flag Sr."
+      ],
+      "description": "Finale: Flag Sr. verbündet sich mit Luthor; laut James Gunn Teil der Geschichte, die u. a. in Man of Tomorrow weitergeht",
+      "certainty": "announced"
+    },
+    {
+      "id": "r148",
+      "type": "continuation",
+      "from": "lanterns_s1",
+      "to": "man_of_tomorrow",
+      "from_universe": "dcu",
+      "to_universe": "dcu",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "John Stewart",
+        "Guy Gardner"
+      ],
+      "description": "John Stewart (Aaron Pierre) und Guy Gardner sollen in Man of Tomorrow auftreten",
+      "certainty": "announced"
+    },
+    {
+      "id": "r149",
+      "type": "continuation",
+      "from": "the_batman_2022",
+      "to": "the_batman_part_ii",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Bruce Wayne"
+      ],
+      "description": "Angekündigte Fortsetzung",
+      "certainty": "announced"
+    },
+    {
+      "id": "r150",
+      "type": "continuation",
+      "from": "the_penguin",
+      "to": "the_batman_part_ii",
+      "from_universe": null,
+      "to_universe": null,
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Oz Cobb"
+      ],
+      "description": "Penguin soll in die Fortsetzung überleiten",
+      "certainty": "announced"
+    },
+    {
+      "id": "r151",
+      "type": "continuation",
+      "from": "flash_s4",
+      "to": "arrow_s6",
+      "from_universe": "e1",
+      "to_universe": "e1",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Oliver Queen",
+        "Barry Allen",
+        "Kara Danvers"
+      ],
+      "description": "Crossover „Crisis on Earth-X“: Teil 2 (Arrow S6 F8) und Teil 3 (The Flash S4 F8) gehören direkt zusammen; Teil 2 zuerst schauen",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r152",
+      "type": "reference",
+      "from": "flash_1990",
+      "to": "supergirl_s4",
+      "from_universe": "e90",
+      "to_universe": "e90",
+      "mechanism": "post_credit",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Barry Allen (John Wesley Shipp)"
+      ],
+      "description": "Abspannszene Supergirl S4 F8: der Flash von 1990 flieht vor dem Monitor",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r153",
+      "type": "reference",
+      "from": "arrow_s8",
+      "to": "superman_lois_s2",
+      "from_universe": "prime",
+      "to_universe": "sl",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "John Diggle (David Ramsey)"
+      ],
+      "description": "Staffelfinale 'Waiting for Superman': Cameo von John Diggle (Variante der Superman-&-Lois-Erde)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r154",
+      "type": "reference",
+      "from": "suicide_squad_2016",
+      "to": "zack_snyders_justice_league",
+      "from_universe": "dceu",
+      "to_universe": "dceu",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Joker (Jared Leto)"
+      ],
+      "description": "Leto-Joker trifft Batman im Epilog (Knightmare)",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r155",
+      "type": "continuation",
+      "from": "superman_2025",
+      "to": "man_of_tomorrow",
+      "from_universe": "dcu",
+      "to_universe": "dcu",
+      "mechanism": "plot",
+      "strength": "essential",
+      "spoiler": false,
+      "characters": [
+        "Superman",
+        "Lex Luthor",
+        "Lois Lane",
+        "Jimmy Olsen"
+      ],
+      "description": "Direkte Fortsetzung von Superman (2025); Superman und Luthor müssen sich gegen eine größere Bedrohung verbünden",
+      "certainty": "announced"
+    },
+    {
+      "id": "r156",
+      "type": "reference",
+      "from": "peacemaker_s1",
+      "to": "superman_2025",
+      "from_universe": "dceu",
+      "to_universe": "dcu",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Peacemaker"
+      ],
+      "description": "Peacemaker taucht in Superman kurz im Fernsehen auf",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r157",
+      "type": "reference",
+      "from": "superman_2025",
+      "to": "lanterns_s1",
+      "from_universe": "dcu",
+      "to_universe": "dcu",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Guy Gardner"
+      ],
+      "description": "Guy Gardner aus Supermans Justice Gang taucht in Lanterns auf",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r158",
+      "type": "reference",
+      "from": "wonder_woman_1975",
+      "to": "wonder_woman_1984",
+      "from_universe": "solo",
+      "to_universe": "dceu",
+      "mechanism": "post_credit",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Asteria (Lynda Carter)"
+      ],
+      "description": "Mid-Credit-Szene: Lynda Carter, die Wonder Woman der 70er-Serie, hat einen Gastauftritt (als andere Figur).",
+      "certainty": "confirmed"
+    },
+    {
+      "id": "r159",
+      "type": "reference",
+      "from": "return_of_swamp_thing",
+      "to": "swamp_thing_1990",
+      "from_universe": "solo",
+      "to_universe": "solo",
+      "mechanism": "plot",
+      "strength": "helpful",
+      "spoiler": false,
+      "characters": [
+        "Swamp Thing (Dick Durock)"
+      ],
+      "description": "Lose Fortführung der Kinofilme mit demselben Swamp-Thing-Darsteller",
+      "certainty": "unconfirmed"
+    },
+    {
+      "id": "r160",
+      "type": "crossover",
+      "from": "adventures_of_superman",
+      "to": "flash_2023",
+      "from_universe": "solo",
+      "to_universe": "dceu",
+      "mechanism": "cameo",
+      "strength": "helpful",
+      "spoiler": true,
+      "characters": [
+        "Superman (George Reeves)"
+      ],
+      "description": "Chronobowl: George Reeves' Superman (digital)",
+      "certainty": "confirmed"
+    }
+  ]
+}

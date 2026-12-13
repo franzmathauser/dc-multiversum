@@ -1,0 +1,1282 @@
+{
+ "part": "dcu-serien",
+ "universes": [
+  {
+   "id": "dcu",
+   "label": "DCU",
+   "description": "Neues DC Universe von DC Studios (Gunn/Safran), ab 2024",
+   "color": null,
+   "designation": null,
+   "number": null,
+   "designation_source": null,
+   "kind": "universe",
+   "note": "Startet mit Creature Commandos (2024); Peacemaker S2 holt die Serie aus dem DCEU herüber. Keine offizielle Erdnummer.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "dceu",
+   "label": "DCEU",
+   "description": "DC Extended Universe (2013–2023)",
+   "color": null,
+   "designation": null,
+   "number": null,
+   "designation_source": null,
+   "kind": "universe",
+   "note": "Nur als Herkunft für Peacemaker S1 / The Suicide Squad referenziert; maßgebliche Definition im DCEU-Teil.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "gotham",
+   "label": "Gotham (Serie)",
+   "description": "Fox-Serie Gotham (2014–2019)",
+   "color": null,
+   "designation": null,
+   "number": null,
+   "designation_source": null,
+   "kind": "universe",
+   "note": "Eigene Kontinuität, in keinem Crossover nummeriert.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e9",
+   "label": "Erde-9",
+   "description": "Titans",
+   "color": null,
+   "designation": "Erde-9",
+   "number": 9,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "In Crisis on Infinite Earths (2019/20) als Erde-9 benannt.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e21",
+   "label": "Erde-21",
+   "description": "Doom Patrol",
+   "color": null,
+   "designation": "Erde-21",
+   "number": 21,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "In Crisis on Infinite Earths Teil 5 als Erde-21 benannt; damit getrennt von der Titans-Welt.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e19",
+   "label": "Erde-19",
+   "description": "Swamp Thing (2019)",
+   "color": null,
+   "designation": "Erde-19",
+   "number": 19,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "In Crisis on Infinite Earths Teil 5 als Erde-19 benannt.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e2",
+   "label": "Erde-2",
+   "description": "Stargirl",
+   "color": null,
+   "designation": "Erde-2",
+   "number": 2,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Stargirls Welt wird in Crisis Teil 5 als Erde-2 gezeigt. Achtung: Vor Crisis war Erde-2 im Arrowverse die Welt von Harrison Wells/Zoom (The Flash S2) – andere Welt, gleiche Nummer.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e666",
+   "label": "Erde-666",
+   "description": "Lucifer",
+   "color": null,
+   "designation": "Erde-666",
+   "number": 666,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "In Crisis on Infinite Earths Teil 3 als Erde-666 benannt.",
+   "branch": null,
+   "ends_at": null
+  },
+  {
+   "id": "e1",
+   "label": "Erde-1",
+   "description": "Arrowverse bis Crisis",
+   "color": null,
+   "designation": "Erde-1",
+   "number": 1,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Hier nur Ziel der Crisis-Kanten; maßgebliche Definition im Arrowverse-Teil.",
+   "branch": null,
+   "ends_at": "arrow_s8"
+  },
+  {
+   "id": "e38",
+   "label": "Erde-38",
+   "description": "Supergirl bis Crisis",
+   "color": null,
+   "designation": "Erde-38",
+   "number": 38,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Hier nur Ziel der Crisis-Kante aus Teil 1; maßgebliche Definition im Arrowverse-Teil.",
+   "branch": null,
+   "ends_at": "arrow_s8"
+  },
+  {
+   "id": "prime",
+   "label": "Erde-Prime",
+   "description": "Arrowverse nach Crisis",
+   "color": null,
+   "designation": "Erde-Prime",
+   "number": null,
+   "designation_source": "official_series",
+   "kind": "universe",
+   "note": "Hier nur Ziel der Crisis-Kanten aus Teil 5; maßgebliche Definition im Arrowverse-Teil.",
+   "branch": {
+    "from_universe": "e1",
+    "at_title": "arrow_s8",
+    "event": "Crisis on Infinite Earths Teil 4: Erde-1, Erde-38 und Erde-X verschmelzen zu Erde-Prime"
+   },
+   "ends_at": null
+  },
+  {
+   "id": "solo",
+   "label": "Eigene Welten",
+   "description": "Einzeltitel in eigenen, unverbundenen Welten",
+   "color": null,
+   "designation": null,
+   "number": null,
+   "designation_source": null,
+   "kind": "meta",
+   "note": "Sammelspur für Krypton, Pennyworth, Watchmen (2019) und Naomi – jeweils eigene Kontinuität ohne Crossover.",
+   "branch": null,
+   "ends_at": null
+  }
+ ],
+ "titles": [
+  {
+   "id": "creature_commandos_s1",
+   "order": null,
+   "section": null,
+   "title_de": "Creature Commandos – Staffel 1",
+   "title_original": "Creature Commandos (S1)",
+   "type": "animated_series",
+   "franchise": "dcu",
+   "studio": "DC Studios / Warner Bros. Animation",
+   "platform": "max",
+   "release_year": 2024,
+   "release_date": "2024-12-05",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart (vor Superman)",
+    "year_from": 2024,
+    "year_to": 2024
+   },
+   "appearances": [
+    {
+     "universe": "dcu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Animiert, aber offizieller DCU-Kanon; erster DCU-Titel. Staffel 2 bestätigt, aber ohne Termin.",
+   "multiverse_relevant": false,
+   "sort_date": "2024-12-05"
+  },
+  {
+   "id": "superman_2025",
+   "order": null,
+   "section": null,
+   "title_de": "Superman",
+   "title_original": "Superman",
+   "type": "film",
+   "franchise": "dcu",
+   "studio": "DC Studios",
+   "platform": "cinema",
+   "release_year": 2025,
+   "release_date": "2025-07-11",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart, 3 Jahre nach Supermans erstem Auftritt",
+    "year_from": 2025,
+    "year_to": 2025
+   },
+   "appearances": [
+    {
+     "universe": "dcu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Erster DCU-Kinofilm.",
+   "multiverse_relevant": false,
+   "sort_date": "2025-07-11"
+  },
+  {
+   "id": "peacemaker_s2",
+   "order": null,
+   "section": null,
+   "title_de": "Peacemaker – Staffel 2",
+   "title_original": "Peacemaker (S2)",
+   "type": "series",
+   "franchise": "dcu",
+   "studio": "DC Studios",
+   "platform": "max",
+   "release_year": 2025,
+   "release_date": "2025-08-21",
+   "status": "released",
+   "setting": {
+    "label": "2025, nach Superman",
+    "year_from": 2025,
+    "year_to": 2025
+   },
+   "appearances": [
+    {
+     "universe": "dcu",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "dceu",
+     "role": "reference",
+     "certainty": "confirmed",
+     "note": "Staffel 1 stammt aus dem DCEU, gilt im DCU nur teilweise als Kanon"
+    }
+   ],
+   "note": "Brücke DCEU→DCU. Ein Gerät öffnet Wege in eine Paralleldimension (in Quellen als „Erde-X“ bezeichnet, nicht identisch mit der Arrowverse-Erde-X; hier ohne eigene Spur).",
+   "multiverse_relevant": true,
+   "sort_date": "2025-08-21"
+  },
+  {
+   "id": "supergirl_2026",
+   "order": null,
+   "section": null,
+   "title_de": "Supergirl",
+   "title_original": "Supergirl",
+   "type": "film",
+   "franchise": "dcu",
+   "studio": "DC Studios",
+   "platform": "cinema",
+   "release_year": 2026,
+   "release_date": "2026-06-26",
+   "status": "released",
+   "setting": {
+    "label": "2026, Weltraum",
+    "year_from": 2026,
+    "year_to": 2026
+   },
+   "appearances": [
+    {
+     "universe": "dcu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Mit Milly Alcock; Superman (Corenswet) hat einen Kurzauftritt, Lobo (Jason Momoa) eine Nebenrolle.",
+   "multiverse_relevant": false,
+   "sort_date": "2026-06-26"
+  },
+  {
+   "id": "lanterns_s1",
+   "order": null,
+   "section": null,
+   "title_de": "Lanterns – Staffel 1",
+   "title_original": "Lanterns (S1)",
+   "type": "series",
+   "franchise": "dcu",
+   "studio": "DC Studios / HBO",
+   "platform": "max",
+   "release_year": 2026,
+   "release_date": "2026-08-16",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart, Nebraska",
+    "year_from": 2026,
+    "year_to": 2026
+   },
+   "appearances": [
+    {
+     "universe": "dcu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "8 Folgen, Finale 04.10.2026. Staffel 2 noch nicht offiziell bestellt (Stand Dez. 2026).",
+   "multiverse_relevant": false,
+   "sort_date": "2026-08-16"
+  },
+  {
+   "id": "clayface",
+   "order": null,
+   "section": null,
+   "title_de": "Clayface",
+   "title_original": "Clayface",
+   "type": "film",
+   "franchise": "dcu",
+   "studio": "DC Studios",
+   "platform": "cinema",
+   "release_year": 2026,
+   "release_date": "2026-10-23",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart, Gotham City",
+    "year_from": 2026,
+    "year_to": 2026
+   },
+   "appearances": [
+    {
+     "universe": "dcu",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "DCU-Horrorfilm; Start von 11.09. auf 23.10.2026 verschoben.",
+   "multiverse_relevant": false,
+   "sort_date": "2026-10-23"
+  },
+  {
+   "id": "man_of_tomorrow",
+   "order": null,
+   "section": null,
+   "title_de": "Man of Tomorrow",
+   "title_original": "Man of Tomorrow",
+   "type": "film",
+   "franchise": "dcu",
+   "studio": "DC Studios",
+   "platform": "cinema",
+   "release_year": 2027,
+   "release_date": "2027-07-09",
+   "status": "upcoming",
+   "setting": null,
+   "appearances": [
+    {
+     "universe": "dcu",
+     "role": "primary",
+     "certainty": "announced"
+    }
+   ],
+   "note": "Offiziell für den 09.07.2027 (US) angekündigt; Superman-Fortsetzung, Lex Luthor als Verbündeter.",
+   "multiverse_relevant": false,
+   "sort_date": "2027-07-09"
+  },
+  {
+   "id": "gotham",
+   "order": null,
+   "section": null,
+   "title_de": "Gotham",
+   "title_original": "Gotham",
+   "type": "series",
+   "franchise": "other_series",
+   "studio": "Warner Bros. Television",
+   "platform": "fox",
+   "release_year": 2014,
+   "release_date": "2014-09-22",
+   "status": "released",
+   "setting": {
+    "label": "Gotham vor Batman, ohne feste Jahreszahl; Finale ca. 10 Jahre später",
+    "year_from": null,
+    "year_to": null
+   },
+   "appearances": [
+    {
+     "universe": "gotham",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "5 Staffeln (2014–2019), eigene Kontinuität.",
+   "multiverse_relevant": false,
+   "sort_date": "2014-09-22"
+  },
+  {
+   "id": "krypton",
+   "order": null,
+   "section": null,
+   "title_de": "Krypton",
+   "title_original": "Krypton",
+   "type": "series",
+   "franchise": "other_series",
+   "studio": "Warner Horizon Scripted Television",
+   "platform": "tv_other",
+   "release_year": 2018,
+   "release_date": "2018-03-21",
+   "status": "released",
+   "setting": {
+    "label": "Krypton, ca. 200 Jahre vor Supermans Geburt",
+    "year_from": null,
+    "year_to": null
+   },
+   "appearances": [
+    {
+     "universe": "solo",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Syfy, 2 Staffeln (2018–2019).",
+   "multiverse_relevant": false,
+   "sort_date": "2018-03-21"
+  },
+  {
+   "id": "lucifer",
+   "order": null,
+   "section": null,
+   "title_de": "Lucifer",
+   "title_original": "Lucifer",
+   "type": "series",
+   "franchise": "other_series",
+   "studio": "Warner Bros. Television / Jerry Bruckheimer Television",
+   "platform": "fox",
+   "release_year": 2016,
+   "release_date": "2016-01-25",
+   "status": "released",
+   "setting": {
+    "label": "2016–2021, Los Angeles",
+    "year_from": 2016,
+    "year_to": 2021
+   },
+   "appearances": [
+    {
+     "universe": "e666",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "6 Staffeln; S1–3 auf Fox, S4–6 auf Netflix.",
+   "multiverse_relevant": true,
+   "sort_date": "2016-01-25"
+  },
+  {
+   "id": "titans_s1",
+   "order": null,
+   "section": null,
+   "title_de": "Titans – Staffel 1",
+   "title_original": "Titans (S1)",
+   "type": "series",
+   "franchise": "dc_streaming",
+   "studio": "Warner Bros. Television",
+   "platform": "dc_universe",
+   "release_year": 2018,
+   "release_date": "2018-10-12",
+   "status": "released",
+   "setting": {
+    "label": "2018",
+    "year_from": 2018,
+    "year_to": 2018
+   },
+   "appearances": [
+    {
+     "universe": "e9",
+     "role": "primary",
+     "certainty": "confirmed"
+    },
+    {
+     "universe": "e21",
+     "role": "secondary",
+     "certainty": "confirmed",
+     "note": "Doom Patrol in Folge 4 (Backdoor-Pilot)"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": true,
+   "sort_date": "2018-10-12"
+  },
+  {
+   "id": "titans_s2",
+   "order": null,
+   "section": null,
+   "title_de": "Titans – Staffel 2",
+   "title_original": "Titans (S2)",
+   "type": "series",
+   "franchise": "dc_streaming",
+   "studio": "Warner Bros. Television",
+   "platform": "dc_universe",
+   "release_year": 2019,
+   "release_date": "2019-09-06",
+   "status": "released",
+   "setting": {
+    "label": "2019",
+    "year_from": 2019,
+    "year_to": 2019
+   },
+   "appearances": [
+    {
+     "universe": "e9",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Szenen daraus erscheinen in Crisis on Infinite Earths.",
+   "multiverse_relevant": true,
+   "sort_date": "2019-09-06"
+  },
+  {
+   "id": "titans_s3",
+   "order": null,
+   "section": null,
+   "title_de": "Titans – Staffel 3",
+   "title_original": "Titans (S3)",
+   "type": "series",
+   "franchise": "dc_streaming",
+   "studio": "Warner Bros. Television",
+   "platform": "max",
+   "release_year": 2021,
+   "release_date": "2021-08-12",
+   "status": "released",
+   "setting": {
+    "label": "2021, Gotham City",
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   "appearances": [
+    {
+     "universe": "e9",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false,
+   "sort_date": "2021-08-12"
+  },
+  {
+   "id": "titans_s4",
+   "order": null,
+   "section": null,
+   "title_de": "Titans – Staffel 4",
+   "title_original": "Titans (S4)",
+   "type": "series",
+   "franchise": "dc_streaming",
+   "studio": "Warner Bros. Television",
+   "platform": "max",
+   "release_year": 2022,
+   "release_date": "2022-11-03",
+   "status": "released",
+   "setting": {
+    "label": "2022",
+    "year_from": 2022,
+    "year_to": 2023
+   },
+   "appearances": [
+    {
+     "universe": "e9",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Letzte Staffel, zweite Hälfte ab April 2023.",
+   "multiverse_relevant": false,
+   "sort_date": "2022-11-03"
+  },
+  {
+   "id": "doom_patrol_s1",
+   "order": null,
+   "section": null,
+   "title_de": "Doom Patrol – Staffel 1",
+   "title_original": "Doom Patrol (S1)",
+   "type": "series",
+   "franchise": "dc_streaming",
+   "studio": "Warner Bros. Television / Berlanti Productions",
+   "platform": "dc_universe",
+   "release_year": 2019,
+   "release_date": "2019-02-15",
+   "status": "released",
+   "setting": {
+    "label": "2019, Rückblenden bis 1940er",
+    "year_from": 2019,
+    "year_to": 2019
+   },
+   "appearances": [
+    {
+     "universe": "e21",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Eigene Welt, obwohl das Team zuerst in Titans auftrat.",
+   "multiverse_relevant": true,
+   "sort_date": "2019-02-15"
+  },
+  {
+   "id": "doom_patrol_s2",
+   "order": null,
+   "section": null,
+   "title_de": "Doom Patrol – Staffel 2",
+   "title_original": "Doom Patrol (S2)",
+   "type": "series",
+   "franchise": "dc_streaming",
+   "studio": "Warner Bros. Television / Berlanti Productions",
+   "platform": "dc_universe",
+   "release_year": 2020,
+   "release_date": "2020-06-25",
+   "status": "released",
+   "setting": {
+    "label": "2019",
+    "year_from": 2019,
+    "year_to": 2019
+   },
+   "appearances": [
+    {
+     "universe": "e21",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Parallel auch auf HBO Max.",
+   "multiverse_relevant": false,
+   "sort_date": "2020-06-25"
+  },
+  {
+   "id": "doom_patrol_s3",
+   "order": null,
+   "section": null,
+   "title_de": "Doom Patrol – Staffel 3",
+   "title_original": "Doom Patrol (S3)",
+   "type": "series",
+   "franchise": "dc_streaming",
+   "studio": "Warner Bros. Television / Berlanti Productions",
+   "platform": "max",
+   "release_year": 2021,
+   "release_date": "2021-09-23",
+   "status": "released",
+   "setting": {
+    "label": "2021, mit Zeitreisen",
+    "year_from": null,
+    "year_to": null
+   },
+   "appearances": [
+    {
+     "universe": "e21",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false,
+   "sort_date": "2021-09-23"
+  },
+  {
+   "id": "doom_patrol_s4",
+   "order": null,
+   "section": null,
+   "title_de": "Doom Patrol – Staffel 4",
+   "title_original": "Doom Patrol (S4)",
+   "type": "series",
+   "franchise": "dc_streaming",
+   "studio": "Warner Bros. Television / Berlanti Productions",
+   "platform": "max",
+   "release_year": 2022,
+   "release_date": "2022-12-08",
+   "status": "released",
+   "setting": {
+    "label": "Gegenwart, mit Zeitreisen",
+    "year_from": null,
+    "year_to": null
+   },
+   "appearances": [
+    {
+     "universe": "e21",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Letzte Staffel, zweite Hälfte ab Oktober 2023.",
+   "multiverse_relevant": false,
+   "sort_date": "2022-12-08"
+  },
+  {
+   "id": "swamp_thing_2019",
+   "order": null,
+   "section": null,
+   "title_de": "Swamp Thing",
+   "title_original": "Swamp Thing",
+   "type": "series",
+   "franchise": "dc_streaming",
+   "studio": "Atomic Monster / Warner Bros. Television",
+   "platform": "dc_universe",
+   "release_year": 2019,
+   "release_date": "2019-05-31",
+   "status": "released",
+   "setting": {
+    "label": "2019, Louisiana",
+    "year_from": 2019,
+    "year_to": 2019
+   },
+   "appearances": [
+    {
+     "universe": "e19",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Nur eine Staffel.",
+   "multiverse_relevant": true,
+   "sort_date": "2019-05-31"
+  },
+  {
+   "id": "stargirl_s1",
+   "order": null,
+   "section": null,
+   "title_de": "Stargirl – Staffel 1",
+   "title_original": "Stargirl (S1)",
+   "type": "series",
+   "franchise": "dc_streaming",
+   "studio": "Warner Bros. Television / Berlanti Productions",
+   "platform": "dc_universe",
+   "release_year": 2020,
+   "release_date": "2020-05-18",
+   "status": "released",
+   "setting": {
+    "label": "2020, zehn Jahre nach dem Ende der JSA",
+    "year_from": 2020,
+    "year_to": 2020
+   },
+   "appearances": [
+    {
+     "universe": "e2",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Premiere auf DC Universe, am Folgetag auf The CW.",
+   "multiverse_relevant": true,
+   "sort_date": "2020-05-18"
+  },
+  {
+   "id": "stargirl_s2",
+   "order": null,
+   "section": null,
+   "title_de": "Stargirl – Staffel 2",
+   "title_original": "Stargirl: Summer School (S2)",
+   "type": "series",
+   "franchise": "dc_streaming",
+   "studio": "Warner Bros. Television / Berlanti Productions",
+   "platform": "the_cw",
+   "release_year": 2021,
+   "release_date": "2021-08-10",
+   "status": "released",
+   "setting": {
+    "label": "2020/21",
+    "year_from": 2021,
+    "year_to": 2021
+   },
+   "appearances": [
+    {
+     "universe": "e2",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": null,
+   "multiverse_relevant": false,
+   "sort_date": "2021-08-10"
+  },
+  {
+   "id": "stargirl_s3",
+   "order": null,
+   "section": null,
+   "title_de": "Stargirl – Staffel 3",
+   "title_original": "Stargirl: Frenemies (S3)",
+   "type": "series",
+   "franchise": "dc_streaming",
+   "studio": "Warner Bros. Television / Berlanti Productions",
+   "platform": "the_cw",
+   "release_year": 2022,
+   "release_date": "2022-08-31",
+   "status": "released",
+   "setting": {
+    "label": "2021/22",
+    "year_from": 2022,
+    "year_to": 2022
+   },
+   "appearances": [
+    {
+     "universe": "e2",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Letzte Staffel.",
+   "multiverse_relevant": false,
+   "sort_date": "2022-08-31"
+  },
+  {
+   "id": "pennyworth",
+   "order": null,
+   "section": null,
+   "title_de": "Pennyworth",
+   "title_original": "Pennyworth: The Origin of Batman's Butler",
+   "type": "series",
+   "franchise": "other_series",
+   "studio": "Warner Bros. Television",
+   "platform": "tv_other",
+   "release_year": 2019,
+   "release_date": "2019-07-28",
+   "status": "released",
+   "setting": {
+    "label": "alternatives London der 1960er",
+    "year_from": 1960,
+    "year_to": 1970
+   },
+   "appearances": [
+    {
+     "universe": "solo",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Epix (S1–2), S3 auf HBO Max mit Zusatztitel. Nicht mit Gotham verbunden.",
+   "multiverse_relevant": false,
+   "sort_date": "2019-07-28"
+  },
+  {
+   "id": "watchmen_2019",
+   "order": null,
+   "section": null,
+   "title_de": "Watchmen",
+   "title_original": "Watchmen",
+   "type": "series",
+   "franchise": "other_series",
+   "studio": "HBO / Warner Bros. Television",
+   "platform": "max",
+   "release_year": 2019,
+   "release_date": "2019-10-20",
+   "status": "released",
+   "setting": {
+    "label": "2019, Tulsa; Rückblenden ab 1921",
+    "year_from": 2019,
+    "year_to": 2019
+   },
+   "appearances": [
+    {
+     "universe": "solo",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Miniserie, Fortsetzung des Comics (nicht des Films von 2009).",
+   "multiverse_relevant": false,
+   "sort_date": "2019-10-20"
+  },
+  {
+   "id": "naomi",
+   "order": null,
+   "section": null,
+   "title_de": "Naomi",
+   "title_original": "Naomi",
+   "type": "series",
+   "franchise": "other_series",
+   "studio": "Warner Bros. Television / ARRAY Filmworks",
+   "platform": "the_cw",
+   "release_year": 2022,
+   "release_date": "2022-01-11",
+   "status": "released",
+   "setting": {
+    "label": "2022",
+    "year_from": 2022,
+    "year_to": 2022
+   },
+   "appearances": [
+    {
+     "universe": "solo",
+     "role": "primary",
+     "certainty": "confirmed"
+    }
+   ],
+   "note": "Nur eine Staffel, eigene Welt.",
+   "multiverse_relevant": false,
+   "sort_date": "2022-01-11"
+  }
+ ],
+ "relations": [
+  {
+   "id": "dcu-serien-001",
+   "type": "reference",
+   "from": "the_suicide_squad",
+   "to": "creature_commandos_s1",
+   "from_universe": "dceu",
+   "to_universe": "dcu",
+   "mechanism": "dialogue",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Rick Flag Sr."
+   ],
+   "description": "Rick Flag Sr. trauert um seinen Sohn aus The Suicide Squad",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-002",
+   "type": "continuation",
+   "from": "creature_commandos_s1",
+   "to": "superman_2025",
+   "from_universe": "dcu",
+   "to_universe": "dcu",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Rick Flag Sr."
+   ],
+   "description": "Rick Flag Sr. leitet in Superman die Regierungsbehörde ARGUS",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-003",
+   "type": "continuation",
+   "from": "creature_commandos_s1",
+   "to": "peacemaker_s2",
+   "from_universe": "dcu",
+   "to_universe": "dcu",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Rick Flag Sr."
+   ],
+   "description": "Rick Flag Sr. sucht Rache an Peacemaker",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-004",
+   "type": "continuation",
+   "from": "peacemaker_s1",
+   "to": "peacemaker_s2",
+   "from_universe": "dceu",
+   "to_universe": "dcu",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [
+    "Peacemaker",
+    "Vigilante",
+    "Emilia Harcourt",
+    "John Economos",
+    "Leota Adebayo"
+   ],
+   "description": "Staffel 2 setzt Staffel 1 fort, verlegt die Serie aber ins DCU (Justice-League-Cameo durch Justice Gang ersetzt)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-005",
+   "type": "continuation",
+   "from": "superman_2025",
+   "to": "peacemaker_s2",
+   "from_universe": "dcu",
+   "to_universe": "dcu",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Guy Gardner",
+    "Hawkgirl",
+    "Maxwell Lord",
+    "Lex Luthor"
+   ],
+   "description": "Justice Gang aus Superman; Peacemaker bewirbt sich dort",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-006",
+   "type": "continuation",
+   "from": "superman_2025",
+   "to": "supergirl_2026",
+   "from_universe": "dcu",
+   "to_universe": "dcu",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Kara Zor-El",
+    "Krypto",
+    "Superman"
+   ],
+   "description": "Kara und Krypto aus Superman; Superman hat einen Kurzauftritt",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-007",
+   "type": "continuation",
+   "from": "peacemaker_s2",
+   "to": "man_of_tomorrow",
+   "from_universe": "dcu",
+   "to_universe": "dcu",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Lex Luthor",
+    "Rick Flag Sr."
+   ],
+   "description": "Finale: Luthor hilft Flag Sr.; Kritiker sehen Vorbereitung auf Man of Tomorrow",
+   "certainty": "unconfirmed"
+  },
+  {
+   "id": "dcu-serien-008",
+   "type": "continuation",
+   "from": "lanterns_s1",
+   "to": "man_of_tomorrow",
+   "from_universe": "dcu",
+   "to_universe": "dcu",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Hal Jordan",
+    "John Stewart"
+   ],
+   "description": "Beide Lanterns sollen in Man of Tomorrow auftreten (laut Berichten)",
+   "certainty": "announced"
+  },
+  {
+   "id": "dcu-serien-009",
+   "type": "continuation",
+   "from": "titans_s1",
+   "to": "titans_s2",
+   "from_universe": "e9",
+   "to_universe": "e9",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-010",
+   "type": "continuation",
+   "from": "titans_s2",
+   "to": "titans_s3",
+   "from_universe": "e9",
+   "to_universe": "e9",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-011",
+   "type": "continuation",
+   "from": "titans_s3",
+   "to": "titans_s4",
+   "from_universe": "e9",
+   "to_universe": "e9",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-012",
+   "type": "continuation",
+   "from": "doom_patrol_s1",
+   "to": "doom_patrol_s2",
+   "from_universe": "e21",
+   "to_universe": "e21",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-013",
+   "type": "continuation",
+   "from": "doom_patrol_s2",
+   "to": "doom_patrol_s3",
+   "from_universe": "e21",
+   "to_universe": "e21",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-014",
+   "type": "continuation",
+   "from": "doom_patrol_s3",
+   "to": "doom_patrol_s4",
+   "from_universe": "e21",
+   "to_universe": "e21",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-015",
+   "type": "continuation",
+   "from": "stargirl_s1",
+   "to": "stargirl_s2",
+   "from_universe": "e2",
+   "to_universe": "e2",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-016",
+   "type": "continuation",
+   "from": "stargirl_s2",
+   "to": "stargirl_s3",
+   "from_universe": "e2",
+   "to_universe": "e2",
+   "mechanism": "plot",
+   "strength": "essential",
+   "spoiler": false,
+   "characters": [],
+   "description": "Nächste Staffel",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-017",
+   "type": "reference",
+   "from": "titans_s1",
+   "to": "doom_patrol_s1",
+   "from_universe": "e9",
+   "to_universe": "e21",
+   "mechanism": "plot",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Robotman",
+    "Negative Man",
+    "Elasti-Woman",
+    "Chief"
+   ],
+   "description": "Titans S1 Folge 4 ist der Backdoor-Pilot; die Serie spielt aber auf eigener Erde-21 (Robotman neu besetzt)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-018",
+   "type": "crossover",
+   "from": "titans_s2",
+   "to": "supergirl_s5",
+   "from_universe": "e9",
+   "to_universe": "e38",
+   "mechanism": "archive_footage",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Hawk",
+    "Jason Todd"
+   ],
+   "description": "Crisis Teil 1: Erde-9 wird von der Antimaterie-Welle vernichtet (Szenen aus Titans S2)",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-019",
+   "type": "crossover",
+   "from": "lucifer",
+   "to": "flash_s6",
+   "from_universe": "e666",
+   "to_universe": "e1",
+   "mechanism": "cameo",
+   "strength": "helpful",
+   "spoiler": false,
+   "characters": [
+    "Lucifer Morningstar",
+    "John Constantine"
+   ],
+   "description": "Crisis Teil 3: Constantine trifft Lucifer auf Erde-666",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-020",
+   "type": "crossover",
+   "from": "titans_s2",
+   "to": "legends_s5",
+   "from_universe": "e9",
+   "to_universe": "prime",
+   "mechanism": "archive_footage",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Dick Grayson",
+    "Rachel Roth",
+    "Starfire",
+    "Hawk",
+    "Dove",
+    "Jason Todd"
+   ],
+   "description": "Crisis Teil 5: Erde-9 in der Schlussmontage des neuen Multiversums",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-021",
+   "type": "crossover",
+   "from": "doom_patrol_s1",
+   "to": "legends_s5",
+   "from_universe": "e21",
+   "to_universe": "prime",
+   "mechanism": "archive_footage",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Robotman",
+    "Crazy Jane",
+    "Elasti-Woman",
+    "Cyborg",
+    "Negative Man"
+   ],
+   "description": "Crisis Teil 5: Erde-21 in der Schlussmontage",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-022",
+   "type": "crossover",
+   "from": "swamp_thing_2019",
+   "to": "legends_s5",
+   "from_universe": "e19",
+   "to_universe": "prime",
+   "mechanism": "archive_footage",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Swamp Thing"
+   ],
+   "description": "Crisis Teil 5: Erde-19 in der Schlussmontage",
+   "certainty": "confirmed"
+  },
+  {
+   "id": "dcu-serien-023",
+   "type": "crossover",
+   "from": "legends_s5",
+   "to": "stargirl_s1",
+   "from_universe": "prime",
+   "to_universe": "e2",
+   "mechanism": "archive_footage",
+   "strength": "helpful",
+   "spoiler": true,
+   "characters": [
+    "Stargirl",
+    "Wildcat",
+    "Dr. Mid-Nite",
+    "Hourman"
+   ],
+   "description": "Crisis Teil 5 zeigt Stargirls Erde-2 vor dem Serienstart (Szenen aus Stargirl S1)",
+   "certainty": "confirmed"
+  }
+ ]
+}

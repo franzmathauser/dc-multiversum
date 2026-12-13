@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "title": "Test-Fixture (kein echter Datensatz)",
+    "version": "test",
+    "as_of": "2026-12-13",
+    "language": "de",
+    "labels": {
+      "type": { "film": "Film", "series": "Serie", "special": "Special" },
+      "platform": { "cinema": "Kino", "the_cw": "The CW" },
+      "franchise": { "arrowverse": "Arrowverse" }
+    }
+  },
+  "sections": [
+    { "id": 1, "title": "Abschnitt eins", "description": "Test" },
+    { "id": 2, "title": "Abschnitt zwei", "description": "Test" }
+  ],
+  "universes": [
+    { "id": "e1", "label": "Erde-1", "description": "Test", "color": "#11bb33", "kind": "universe", "branch": null },
+    { "id": "e38", "label": "Erde-38", "description": "Test", "color": "#22ccff", "kind": "universe", "branch": null }
+  ],
+  "titles": [
+    {
+      "id": "film_a", "order": 1, "section": 1, "title_de": "Testfilm A", "title_original": "Test Film A",
+      "type": "film", "franchise": "arrowverse", "studio": "Test", "platform": "cinema",
+      "release_year": 2012, "release_date": "2012-10-10", "status": "released",
+      "setting": { "label": "2012", "year_from": 2012, "year_to": 2012 },
+      "appearances": [{ "universe": "e1", "role": "primary", "certainty": "confirmed" }],
+      "note": null, "multiverse_relevant": false
+    },
+    {
+      "id": "series_b", "order": 2, "section": 1, "title_de": "Testserie B – Staffel 1", "title_original": "Test Series B – Season 1",
+      "type": "series", "franchise": "arrowverse", "studio": "Test", "platform": "the_cw",
+      "release_year": 2014, "release_date": "2014-10-07", "status": "released",
+      "setting": { "label": "2014", "year_from": 2014, "year_to": 2015 },
+      "appearances": [
+        { "universe": "e1", "role": "primary", "certainty": "confirmed" },
+        { "universe": "e38", "role": "cameo", "certainty": "confirmed" }
+      ],
+      "note": null, "multiverse_relevant": true
+    },
+    {
+      "id": "film_c", "order": 3, "section": 2, "title_de": "Testfilm C", "title_original": "Test Film C",
+      "type": "film", "franchise": "arrowverse", "studio": "Test", "platform": "cinema",
+      "release_year": 2016, "release_date": "2016-03-01", "status": "released",
+      "setting": { "label": "2016", "year_from": 2016, "year_to": 2016 },
+      "appearances": [
+        { "universe": "e38", "role": "primary", "certainty": "confirmed" },
+        { "universe": "e1", "role": "secondary", "certainty": "confirmed" }
+      ],
+      "note": null, "multiverse_relevant": true
+    },
+    {
+      "id": "special_d", "order": 4, "section": 2, "title_de": "Test-Special D", "title_original": "Test Special D",
+      "type": "special", "franchise": "unbekannt_ohne_label", "studio": "Test", "platform": "streaming_neu",
+      "release_year": null, "release_date": null, "status": "upcoming",
+      "setting": { "label": "2019", "year_from": 2019, "year_to": 2019 },
+      "appearances": [{ "universe": "e1", "role": "primary", "certainty": "announced" }],
+      "note": null, "multiverse_relevant": false
+    }
+  ],
+  "relations": [
+    { "id": "r1", "type": "continuation", "from": "film_a", "to": "series_b", "from_universe": "e1", "to_universe": "e1",
+      "mechanism": "plot", "strength": "essential", "spoiler": false, "characters": [], "description": "Test", "certainty": "confirmed" },
+    { "id": "r2", "type": "crossover", "from": "series_b", "to": "film_c", "from_universe": "e1", "to_universe": "e38",
+      "mechanism": "plot", "strength": "essential", "spoiler": false, "characters": [], "description": "Test", "certainty": "confirmed" },
+    { "id": "r3", "type": "reference", "from": "film_a", "to": "special_d", "from_universe": "e1", "to_universe": "e1",
+      "mechanism": "post_credit", "strength": "helpful", "spoiler": true, "characters": [], "description": "Test", "certainty": "confirmed" },
+    { "id": "r4", "type": "continuation", "from": "film_c", "to": "special_d", "from_universe": "e1", "to_universe": "e1",
+      "mechanism": "plot", "strength": "essential", "spoiler": false, "characters": [], "description": "Test", "certainty": "announced" }
+  ]
+}
